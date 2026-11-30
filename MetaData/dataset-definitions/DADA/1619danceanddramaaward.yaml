@@ -1,0 +1,93 @@
+description: This dataset covers dance and drama award
+fundingStreamId: DADA
+version: '1'
+tableDefinitions:
+- id: '1783101'
+  name: 16-19 Dance and Drama Award
+  description: This dataset covers dance and drama award
+  fieldDefinitions:
+  - id: '1783102'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '1783103'
+    name: UPIN
+    identifierFieldType: 
+    matchExpression: 
+    type: Integer
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '1783104'
+    name: DADA funding total last full year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total funding for last year data including DSA
+  - id: '1783105'
+    name: DADA total spend last full year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total spend for last year data
+  - id: '1783106'
+    name: DADA funding total current year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total funding for current year data
+  - id: '1783107'
+    name: DADA disabled student allowance next year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Disabled student allowance next year
+  - id: '1783108'
+    name: DADA total exceptions
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Exceptions to total funding
+  - id: '1783109'
+    name: DADA new for funding current year
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Identifying if institution is new to DaDa funding
+id: '1783100'
+name: 16-19 Dance and Drama Award
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: No

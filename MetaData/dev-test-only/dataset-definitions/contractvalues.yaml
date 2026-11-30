@@ -1,0 +1,375 @@
+description: This dataset covers the contract values for 3 years
+fundingStreamId: ASF
+version: '1'
+tableDefinitions:
+- id: '1880301'
+  name: Contract Values
+  description: This dataset covers the contract values for 3 years
+  fieldDefinitions:
+  - id: '1880302'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '1880303'
+    name: CV Adult skills grant Curr Yr grant
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: Value taken from Contracts MAS data.
+  - id: '1880304'
+    name: CV Adult skills grant Curr Yr minus1 grant
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: Value taken from Contracts MAS data.
+  - id: '1880305'
+    name: CV Adult skills grant Curr Yr minus2 grant
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: Value taken from Contracts MAS data.
+  - id: '1880306'
+    name: CV Lnr Supp Curr Yr grant
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: Value taken from Contracts MAS data.
+  - id: '1880307'
+    name: CV Lnr Supp Curr Yr minus1 grant
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: Value taken from Contracts MAS data.
+  - id: '1880308'
+    name: CV Lnr Supp Curr Yr minus2 grant
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: Value taken from Contracts MAS data.
+  - id: '1880309'
+    name: CV CL grant Curr yr grant
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: Value taken from Contracts MAS data.
+  - id: '1880310'
+    name: CV CL grant Curr yr minus1 grant
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: Value taken from Contracts MAS data.
+  - id: '1880311'
+    name: CV CL grant Curr yr minus2 grant
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: Value taken from Contracts MAS data.
+  - id: '1880312'
+    name: CV FCFJ Curr Yr grant
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: Value taken from Contracts MAS data.
+  - id: '1880313'
+    name: CV FCFJ Curr Yr minus1 grant
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: Value taken from Contracts MAS data.
+  - id: '1880314'
+    name: CV FCFJ Curr Yr minus2 grant
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: Value taken from Contracts MAS data.
+  - id: '1880315'
+    name: CV FCFJ Lnr Supp Curr yr grant
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: Value taken from Contracts MAS data.
+  - id: '1880316'
+    name: CV FCFJ Lnr Supp Curr yr minus1 grant
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: Value taken from Contracts MAS data.
+  - id: '1880317'
+    name: CV FCFJ Lnr Supp Curr yr minus2 grant
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: Value taken from Contracts MAS data.
+  - id: '1880318'
+    name: CV Innovation Curr Yr grant
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: Value taken from Contracts MAS data.
+  - id: '1880319'
+    name: CV Adult skills grant Curr Yr CFS
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: Value taken from Contracts MAS data.
+  - id: '1880320'
+    name: CV Adult skills grant Curr Yr minus1 CFS
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: Value taken from Contracts MAS data.
+  - id: '1880321'
+    name: CV Adult skills grant Curr Yr minus2 CFS
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: Value taken from Contracts MAS data.
+  - id: '1880322'
+    name: CV Lnr Supp Curr Yr CFS
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: Value taken from Contracts MAS data.
+  - id: '1880323'
+    name: CV Lnr Supp Curr Yr minus1 CFS
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: Value taken from Contracts MAS data.
+  - id: '1880324'
+    name: CV Lnr Supp Curr Yr minus2 CFS
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: Value taken from Contracts MAS data.
+  - id: '1880325'
+    name: CV CL Curr Yr CFS
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: Value taken from Contracts MAS data.
+  - id: '1880326'
+    name: CV CL Curr Yr minus1 CFS
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: Value taken from Contracts MAS data.
+  - id: '1880327'
+    name: CV CL Curr Yr minus2 CFS
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: Value taken from Contracts MAS data.
+  - id: '1880328'
+    name: CV FCFJ Curr Yr CFS
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: Value taken from Contracts MAS data.
+  - id: '1880329'
+    name: CV FCFJ Curr Yr minus1 CFS
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: Value taken from Contracts MAS data.
+  - id: '1880330'
+    name: CV FCFJ Curr Yr minus2 CFS
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: Value taken from Contracts MAS data.
+  - id: '1880331'
+    name: CV FCFJ Lnr Supp Curr Yr CFS
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: Value taken from Contracts MAS data.
+  - id: '1880332'
+    name: CV FCFJ Lnr Supp Curr Yr minus1 CFS
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: Value taken from Contracts MAS data.
+  - id: '1880333'
+    name: CV FCFJ Lnr Supp Curr Yr minus2 CFS
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: Value taken from Contracts MAS data.
+  - id: '1880334'
+    name: CV Innovation Curr Yr CFS
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: Value taken from Contracts MAS data.
+id: '1880300'
+name: Contract Values
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: No

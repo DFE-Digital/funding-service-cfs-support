@@ -1,0 +1,18 @@
+{
+    "id": "ReprofilingOnDemandJob",
+    "messageBusQueue": "reprofiling-on-demand",
+    "messageBusTopic": "",
+    "supersedeExistingRunningJobOnEnqueue": true,
+    "requireSpecificationId": true,
+    "requireEntityId": false,
+    "requireMessageBody": true,
+    "requireMessageProperties": [
+        "specification-id"
+    ],
+    "sessionMessageProperty": "specification-id",
+    "itemCountIsPercentage": true,
+    "timeout": "01:00:00",
+    "completionOutcomeTemplateSuccess": "",
+    "completionOutcomeTemplateFailure": "",
+    "copyOutcomeFromLogWhenSingleLogReported": false
+}

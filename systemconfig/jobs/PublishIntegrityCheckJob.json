@@ -1,0 +1,20 @@
+{
+	"id": "PublishIntegrityCheckJob",
+	"messageBusQueue": "publish-integrity-check",
+	"messageBusTopic": "",
+	"supersedeExistingRunningJobOnEnqueue": true,
+	"requireSpecificationId": true,
+	"requireEntityId": false,
+	"requireMessageBody": false,
+	"requireMessageProperties": [
+		"specification-id"
+	],
+	"itemCountIsPercentage": true,
+	"timeout": "01:00:00",
+	"completionOutcomeTemplateSuccess": "",
+	"completionOutcomeTemplateFailure": "",
+	"copyOutcomeFromLogWhenSingleLogReported": false,
+	"sessionMessageProperty": "specification-id",
+	"preCompletionJobs": null,
+	"processingDelay": 5
+}

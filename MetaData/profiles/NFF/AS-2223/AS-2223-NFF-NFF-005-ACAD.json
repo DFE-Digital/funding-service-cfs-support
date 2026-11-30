@@ -1,0 +1,248 @@
+{
+  "pattern": {
+    "profilePatternDisplayName": "Employer Incentive Fund ACAD",
+    "profilePatternDescription": "Employer Incentive Fund ACAD",
+    "fundingPeriodId": "AS-2223",
+    "fundingStreamId": "NFF",
+    "fundingLineId": "NFF-005",
+    "profilePatternKey": "ACAD",
+    "fundingStreamPeriodStartDate": "2022-08-01T00:00:00",
+    "fundingStreamPeriodEndDate": "2023-08-31T23:59:59",
+    "roundingStrategy": "MidpointTwoDecimalPlaces",
+
+    "profilePattern": [
+      {
+        "periodType": "CalendarMonth",
+        "period": "September",
+        "periodStartDate": "2022-09-01T00:00:00",
+        "periodEndDate": "2022-09-30T23:59:59",
+        "periodYear": 2022,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2223",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "October",
+        "periodStartDate": "2022-10-01T00:00:00",
+        "periodEndDate": "2022-10-31T23:59:59",
+        "periodYear": 2022,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2223",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "November",
+        "periodStartDate": "2022-11-01T00:00:00",
+        "periodEndDate": "2022-11-30T23:59:59",
+        "periodYear": 2022,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2223",
+        "periodPatternPercentage": 100
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "December",
+        "periodStartDate": "2022-12-01T00:00:00",
+        "periodEndDate": "2022-12-31T23:59:59",
+        "periodYear": 2022,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2223",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "January",
+        "periodStartDate": "2023-01-01T00:00:00",
+        "periodEndDate": "2023-01-31T23:59:59",
+        "periodYear": 2023,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2223",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "February",
+        "periodStartDate": "2023-02-01T00:00:00",
+        "periodEndDate": "2023-02-28T23:59:59",
+        "periodYear": 2023,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2223",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "March",
+        "periodStartDate": "2023-03-01T00:00:00",
+        "periodEndDate": "2023-03-31T23:59:59",
+        "periodYear": 2023,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2223",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "April",
+        "periodStartDate": "2023-04-01T00:00:00",
+        "periodEndDate": "2023-04-30T23:59:59",
+        "periodYear": 2023,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2324",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "May",
+        "periodStartDate": "2023-05-01T00:00:00",
+        "periodEndDate": "2023-05-31T23:59:59",
+        "periodYear": 2023,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2324",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "June",
+        "periodStartDate": "2023-06-01T00:00:00",
+        "periodEndDate": "2023-06-30T23:59:59",
+        "periodYear": 2023,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2324",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "July",
+        "periodStartDate": "2023-07-01T00:00:00",
+        "periodEndDate": "2023-07-31T23:59:59",
+        "periodYear": 2023,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2324",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "August",
+        "periodStartDate": "2023-08-01T00:00:00",
+        "periodEndDate": "2023-08-31T23:59:59",
+        "periodYear": 2023,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2324",
+        "periodPatternPercentage": 0
+      }
+    ],
+    "reProfilingConfiguration": {
+      "reProfilingEnabled": true,
+      "increasedAmountStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "decreasedAmountStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "sameAmountStrategyKey": "ReProfileFlatDistributionWithZeroPercentProfilePatternPeriodHandling",
+      "initialFundingStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "initialFundingStrategyWithCatchupKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "initialClosureFundingStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "converterFundingStrategyKey": "ReProfileFlatDistributionWithZeroPercentProfilePatternPeriodHandling"
+    },
+    "providerTypeSubTypes": [
+      {
+        "providerType": "Acade",
+        "providerSubType": "11ACA"
+      },
+      {
+        "providerType": "Acade",
+        "providerSubType": "12FSC"
+      },
+      {
+        "providerType": "Acade",
+        "providerSubType": "13SSA"
+      },
+      {
+        "providerType": "Acade",
+        "providerSubType": "14CTC"
+      },
+      {
+        "providerType": "Acade",
+        "providerSubType": "15UTC"
+      },
+      {
+        "providerType": "Acade",
+        "providerSubType": "17NMF"
+      },
+      {
+        "providerType": "Acade",
+        "providerSubType": "19FSS"
+      },
+      {
+        "providerType": "Acade",
+        "providerSubType": "22AAP"
+      },
+      {
+        "providerType": "Acade",
+        "providerSubType": "FS1619"
+      },
+      {
+        "providerType": "Academies",
+        "providerSubType": "Academy converter"
+      },
+      {
+        "providerType": "Academies",
+        "providerSubType": "Academy sponsor led"
+      },
+      {
+        "providerType": "Academies",
+        "providerSubType": "Academy 16-19 converter"
+      },
+      {
+        "providerType": "Academies",
+        "providerSubType": "Academy alternative provision converter"
+      },
+      {
+        "providerType": "Academies",
+        "providerSubType": "Academy 16 to 19 sponsor led"
+      },
+      {
+        "providerType": "Academies",
+        "providerSubType": "Academy alternative provision sponsor led"
+      },
+      {
+        "providerType": "Academies",
+        "providerSubType": "Academy special converter"
+      },
+      {
+        "providerType": "Academies",
+        "providerSubType": "Academy special sponsor led"
+      },
+      {
+        "providerType": "Free schools",
+        "providerSubType": "University technical college"
+      },
+      {
+        "providerType": "Free schools",
+        "providerSubType": "Free schools"
+      },
+      {
+        "providerType": "Free schools",
+        "providerSubType": "Free schools 16 to 19"
+      },
+      {
+        "providerType": "Free schools",
+        "providerSubType": "Free schools alternative provision"
+      },
+      {
+        "providerType": "Free schools",
+        "providerSubType": "Free schools special"
+      },
+      {
+        "providerType": "Free schools",
+        "providerSubType": "Studio schools"
+      },
+      {
+        "providerType": "Independent schools",
+        "providerSubType": "City technology college"
+      },
+      {
+        "providerType": "Independent schools",
+        "providerSubType": "Other independent special school"
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+id: 8046
+name: AALAProforma
+description: LA Proforma
+tableDefinitions:
+- id: 8047
+  name: LA Proforma
+  description: LA Proforma
+  fieldDefinitions:
+  - id: 8047
+    name: LA Proforma
+    description: LA Proforma

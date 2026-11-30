@@ -1,0 +1,111 @@
+description: This dataset covers the delivery values for the last two years
+fundingStreamId: ALL
+version: '1'
+tableDefinitions:
+- id: '1881001'
+  name: Delivery ALL
+  description: This dataset covers the delivery values for the last two years
+  fieldDefinitions:
+  - id: '1881002'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Unique identifier linked to provider table
+  - id: '1881003'
+    name: Del Loans facility Curr Yr minus2
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: From Student loan companies Loans Dashboard
+  - id: '1881004'
+    name: Del Loans facility Curr Yr minus1
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: From Student loan companies Loans Dashboard
+  - id: '1881005'
+    name: Del Loans facility Curr Yr pre feb
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: From Student loan companies Loans Dashboard
+  - id: '1881006'
+    name: Del Loans bursary Curr Yr minus2
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: Aggregated at provider level. From CDA file which is at transaction level
+  - id: '1881007'
+    name: Del Loans bursary Curr Yr minus1
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: Aggregated at provider level. From CDA file which is at transaction level
+  - id: '1881008'
+    name: Del Loans facility Curr yr minus1 at Feb Curr year minus1
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: From Student loan companies Loans Dashboard
+  - id: '1881009'
+    name: Del Loans facility Curr yr minus1 at Feb Curr yr
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: From Student loan companies Loans Dashboard
+  - id: '1881010'
+    name: Del Loans Liabilities Curr Yr
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: 
+id: '1881000'
+name: Delivery ALL
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: No

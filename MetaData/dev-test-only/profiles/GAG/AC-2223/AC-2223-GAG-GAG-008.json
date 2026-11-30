@@ -1,0 +1,144 @@
+{
+  "pattern": {
+    "profilePatternDisplayName": "Start up Grant Part A",
+    "profilePatternDescription": "Start up Grant Part A",
+    "fundingPeriodId": "AC-2223",
+    "fundingStreamId": "GAG",
+    "fundingLineId": "GAG-008",
+    "fundingStreamPeriodStartDate": "2022-09-01T00:00:00",
+    "fundingStreamPeriodEndDate": "2023-08-31T23:59:59",
+    "roundingStrategy": "MidpointTwoDecimalPlaces",
+    "reProfilingConfiguration": {
+      "reProfilingEnabled": true,
+      "increasedAmountStrategyKey": "ReProfileStartUpGrant",
+      "decreasedAmountStrategyKey": "ReProfileStartUpGrant",
+      "sameAmountStrategyKey": "SkipReProfilingStrategy",
+      "initialFundingStrategyKey": "ReProfileStartUpGrant",
+	  "initialFundingStrategyWithCatchupKey": "ReProfileStartUpGrant",
+	  "initialClosureFundingStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+	  "converterFundingStrategyKey": "ReProfileFlatDistributionWithZeroPercentProfilePatternPeriodHandling"
+    },
+    "profilePattern": [
+      {
+        "periodType": "CalendarMonth",
+        "period": "September",
+        "periodStartDate": "2022-09-01T00:00:00",
+        "periodEndDate": "2022-09-30T23:59:59",
+        "periodYear": 2022,
+        "occurrence": 1,
+        "distributionPeriod": "AC-2223",
+        "periodPatternPercentage": 50
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "October",
+        "periodStartDate": "2022-10-01T00:00:00",
+        "periodEndDate": "2022-10-31T23:59:59",
+        "periodYear": 2022,
+        "occurrence": 1,
+        "distributionPeriod": "AC-2223",
+        "periodPatternPercentage": 25
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "November",
+        "periodStartDate": "2022-11-01T00:00:00",
+        "periodEndDate": "2022-11-30T23:59:59",
+        "periodYear": 2022,
+        "occurrence": 1,
+        "distributionPeriod": "AC-2223",
+        "periodPatternPercentage": 25
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "December",
+        "periodStartDate": "2022-12-01T00:00:00",
+        "periodEndDate": "2022-12-31T23:59:59",
+        "periodYear": 2022,
+        "occurrence": 1,
+        "distributionPeriod": "AC-2223",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "January",
+        "periodStartDate": "2023-01-01T00:00:00",
+        "periodEndDate": "2023-01-31T23:59:59",
+        "periodYear": 2023,
+        "occurrence": 1,
+        "distributionPeriod": "AC-2223",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "February",
+        "periodStartDate": "2023-02-01T00:00:00",
+        "periodEndDate": "2023-02-28T23:59:59",
+        "periodYear": 2023,
+        "occurrence": 1,
+        "distributionPeriod": "AC-2223",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "March",
+        "periodStartDate": "2023-03-01T00:00:00",
+        "periodEndDate": "2023-03-31T23:59:59",
+        "periodYear": 2023,
+        "occurrence": 1,
+        "distributionPeriod": "AC-2223",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "April",
+        "periodStartDate": "2023-04-01T00:00:00",
+        "periodEndDate": "2023-04-30T23:59:59",
+        "periodYear": 2023,
+        "occurrence": 1,
+        "distributionPeriod": "AC-2223",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "May",
+        "periodStartDate": "2023-05-01T00:00:00",
+        "periodEndDate": "2023-05-31T23:59:59",
+        "periodYear": 2023,
+        "occurrence": 1,
+        "distributionPeriod": "AC-2223",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "June",
+        "periodStartDate": "2023-06-01T00:00:00",
+        "periodEndDate": "2023-06-30T23:59:59",
+        "periodYear": 2023,
+        "occurrence": 1,
+        "distributionPeriod": "AC-2223",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "July",
+        "periodStartDate": "2023-07-01T00:00:00",
+        "periodEndDate": "2023-07-31T23:59:59",
+        "periodYear": 2023,
+        "occurrence": 1,
+        "distributionPeriod": "AC-2223",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "August",
+        "periodStartDate": "2023-08-01T00:00:00",
+        "periodEndDate": "2023-08-31T23:59:59",
+        "periodYear": 2023,
+        "occurrence": 1,
+        "distributionPeriod": "AC-2223",
+        "periodPatternPercentage": 0
+      }
+    ]
+  }
+}

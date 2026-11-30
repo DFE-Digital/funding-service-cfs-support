@@ -1,0 +1,110 @@
+academicYear:
+  id: 1718
+  name: 1718
+fundingStream:
+  id: YPLRA
+  name: 16-19 Learner Responsive
+description: TODO - add description for YP 201718 16-19 Learner Responsive
+policies:
+- description: TODO - add description for 1619 High Needs
+  calculations:
+  - description: TODO - add description for F4_2 High Needs 1619
+    allocationLine:
+      id: YPA16
+      name: 16-19 High Needs Element 2
+    name: F4_2 High Needs 1619
+  subPolicies: &o0 []
+  name: 1619 High Needs
+- description: TODO - add description for 1619 Learner Support
+  calculations:
+  - description: TODO - add description for F4_3 Bursary Fund 1619
+    allocationLine:
+      id: YPA12
+      name: 16-19 Bursary Funds
+    name: F4_3 Bursary Fund 1619
+  subPolicies: *o0
+  name: 1619 Learner Support
+- description: TODO - add description for 1619 Free Meals Funding
+  calculations:
+  - description: TODO - add description for F4_3d Free Meals Funding 1619
+    allocationLine:
+      id: YPA23
+      name: 16-19 Free Meals in FE
+    name: F4_3d Free Meals Funding 1619
+  subPolicies: *o0
+  name: 1619 Free Meals Funding
+- description: TODO - add description for FPF 1619
+  calculations:
+  - description: TODO - add description for F4_5 Formula Protection Funding 1619
+    allocationLine:
+      id: YPA15
+      name: 16-19 Formula Protection Funding
+    name: F4_5 Formula Protection Funding 1619
+  subPolicies: *o0
+  name: FPF 1619
+- description: TODO - add description for 1619 R04 Volumes
+  calculations:
+  - description: TODO - add description for V1_9g 1617 16_19 students inc exceptions BC
+    allocationLine:
+      id: YPA14
+      name: 16-19 Total Programme Funding
+    name: V1_9g 1617 16_19 students inc exceptions BC
+  subPolicies: *o0
+  name: 1619 R04 Volumes
+- description: TODO - add description for 19 plus continuing
+  calculations:
+  - description: TODO - add description for F1_25 19 plus discretionary bursary fund
+    allocationLine:
+      id: YPA12
+      name: 16-19 Bursary Funds
+    name: F1_25 19 plus discretionary bursary fund
+  subPolicies: *o0
+  name: 19 plus continuing
+- description: TODO - add description for Continuing Students Free Meals Funding
+  calculations:
+  - description: TODO - add description for F1_26a 19 plus Free Meals inc BC excl de minimus
+    allocationLine:
+      id: YPA23
+      name: 16-19 Free Meals in FE
+    name: F1_26a 19 plus Free Meals inc BC excl de minimus
+  subPolicies: *o0
+  name: Continuing Students Free Meals Funding
+- description: TODO - add description for 1619FE Programme Funding
+  calculations:
+  - description: TODO - add description for F4_1d Programme funding _ excluding SPIs
+    allocationLine:
+      id: YPA14
+      name: 16-19 Total Programme Funding
+    name: F4_1d Programme funding _ excluding SPIs
+  - description: TODO - add description for F4_1e Programme funding _ SPI only
+    allocationLine:
+      id: YPA24
+      name: 16-19 SPI Element 1
+    name: F4_1e Programme funding _ SPI only
+  subPolicies: *o0
+  name: 1619FE Programme Funding
+- description: TODO - add description for 1416 Funding
+  calculations:
+  - description: TODO - add description for F1_7_14to16_PP Service Child
+    allocationLine:
+      id: YPA22
+      name: 14-16 service child premium
+    name: F1_7_14to16_PP Service Child
+  - description: TODO - add description for F1_6_14to16_PP Free Meals Funding
+    allocationLine:
+      id: YPA21
+      name: 14-16 Pupil Premium
+    name: F1_6_14to16_PP Free Meals Funding
+  - description: TODO - add description for F1_5_14to16_PP Care Funding
+    allocationLine:
+      id: YPA21
+      name: 14-16 Pupil Premium
+    name: F1_5_14to16_PP Care Funding
+  - description: TODO - add description for F1_10_14to16 Total Programme Funding
+    allocationLine:
+      id: YPA20
+      name: 14-16 Programme Funding
+    name: F1_10_14to16 Total Programme Funding
+  subPolicies: *o0
+  name: 1416 Funding
+name: YP 201718 16-19 Learner Responsive

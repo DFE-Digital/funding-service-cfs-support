@@ -1,0 +1,173 @@
+description: DSG Schools Census Data for use in Schools Block and CSSB
+fundingStreamId: DSG
+version: '1'
+tableDefinitions:
+- id: '0001300'
+  name: School Census												
+  description: DSG Schools Census Data for use in Schools Block and CSSB
+  fieldDefinitions:
+  - id: '0001304'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    description: UKPRN
+    type: Integer
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001305'
+    name: YG R
+    identifierFieldType:
+    matchExpression: 
+    description: YG R
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001306'
+    name: YG 1
+    identifierFieldType:
+    matchExpression: 
+    description: YG 1
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001307'
+    name: YG 2
+    identifierFieldType:
+    matchExpression: 
+    description: YG 2
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001308'
+    name: YG 3
+    identifierFieldType:
+    matchExpression: 
+    description: YG 3
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch:
+  - id: '0001309'
+    name: YG 4
+    identifierFieldType:
+    matchExpression: 
+    description: YG 4
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001310'
+    name: YG 5
+    identifierFieldType:
+    matchExpression: 
+    description: YG 5
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001311'
+    name: YG 6
+    identifierFieldType:
+    matchExpression: 
+    description: YG 6
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001312'
+    name: YG 7
+    identifierFieldType:
+    matchExpression: 
+    description: YG 7
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001313'
+    name: YG 8
+    identifierFieldType:
+    matchExpression: 
+    description: YG 8
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001314'
+    name: YG 9
+    identifierFieldType:
+    matchExpression: 
+    description: YG 9
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001315'
+    name: YG 10
+    identifierFieldType:
+    matchExpression: 
+    description: YG 10
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001316'
+    name: YG 11
+    identifierFieldType:
+    matchExpression: 
+    description: YG 11
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001317'
+    name: YG X aged 4
+    identifierFieldType:
+    matchExpression: 
+    description: YG 5YG X aged 4
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001318'
+    name: YG X aged 5 to 10
+    identifierFieldType:
+    matchExpression: 
+    description: YG 5YG X aged 5 to 10
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001319'
+    name: YG X aged 11 to 15
+    identifierFieldType:
+    matchExpression: 
+    description: YG X aged 11 to 15
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+id: '0001299'
+name: School Census
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: No

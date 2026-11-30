@@ -1,0 +1,78 @@
+description: Contract Value v1
+tableDefinitions:
+- id: '1221000'
+  name: Contract Value v1
+  description: Contract Value v1
+  fieldDefinitions:
+  - id: '1221001'
+    name: 'Variation?'
+    identifierFieldType:  
+    matchExpression: 
+    description: 'Variation?'
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1221002'
+    name: 'Issue Contract?'
+    identifierFieldType:  
+    matchExpression: 
+    description: 'Issue Contract?'
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1221003'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    description: UKPRN
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '1221004'
+    name: Provider Name
+    identifierFieldType:  
+    matchExpression: 
+    description: Name of the provider
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1221005'
+    name: Total (Aug 17 - Mar 18)
+    identifierFieldType: 
+    matchExpression: 
+    description: Total (Aug 17 - Mar 18)
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1221006'
+    name: Total (Apr 18 - Jul 18)
+    identifierFieldType:  
+    matchExpression: 
+    description: Total (Apr 18 - Jul 18)
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1221007'
+    name: Full funding year contract value
+    identifierFieldType:  
+    matchExpression: 
+    description: Full funding year contract value
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+id: '1220999'
+name: Contract Value v1

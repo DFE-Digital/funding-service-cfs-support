@@ -1,0 +1,183 @@
+description: This dataset covers all the factors for 16-19 providers
+fundingStreamId: 1619
+version: '1'
+tableDefinitions:
+- id: '1780301'
+  name: 16-19 Factors
+  description: This dataset covers all the factors for 16-19 providers
+  fieldDefinitions:
+  - id: '1780302'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '1780303'
+    name: UPIN
+    identifierFieldType: 
+    matchExpression: 
+    type: Integer
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '1780304'
+    name: Factors Programme Cost Weighting
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Programme cost weightings provide an uplift for subjects that cost more to deliver.
+  - id: '1780305'
+    name: Factors Retention
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The retention factor recognises the number of students who are continuing on their programme or are �retained� to their planned end date. Each student who is not retained attracts 50% of the full funding rate.
+  - id: '1780306'
+    name: Factors Disadvantage Block 1 
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Disadvantage block 1  supports students from areas of economic deprivation based on the index of multiple deprivation (IMD). The factor is an average across the whole institution, weighted by the funded hours for each student
+  - id: '1780307'
+    name: Factors Disadvantage Block 2
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The number of instances per student when a student does not have at least a grade 4 or C in GCSE maths or English at the end of year 11
+  - id: '1780308'
+    name: Factors Area Cost
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The area cost uplift varies from 20% to 1%. Area cost uplift is not applied outside London and the South East. Rounded to 5dp
+  - id: '1780309'
+    name: Financial Disadvantage Instances
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The number of instances per student where students home postcode is in the top 27% most deprived areas according to the Index of Multiple Deprivation 2015 (IMD) at provider level.
+  - id: '1780310'
+    name: Travel Instances
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The number of instances per student where students where their home postcodes are in the top 60% most deprived areas, according to the Index of Multiple Deprivation 2015 (IMD) at provider level.
+  - id: '1780311'
+    name: Industry Placement Instances
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Number of instances of students in the top 60% most deprived areas according to the Index of Multiple Deprivation 2015 (IMD) undertaking an industry placement.
+  - id: '1780312'
+    name: Comment Factors
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1780313'
+    name: MSS Financial Disadvantage Instances
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The number of instances per student for Maintained Special Schools aggregated to LA level
+  - id: '1780314'
+    name: MSS Travel Instances
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The number of instances per student for Maintained Special Schools aggregated to LA level
+  - id: '1780315'
+    name: Final Lagged Methodology
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Final lagged method for institution ILR R04, Ratio etc
+  - id: '1780316'
+    name: New Institution Year 1/2
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Year 1 or Year 2
+  - id: '1780317'
+    name: FE Free Meals Eligible
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: To identify FE institutions eligible for free meals (Yes or No)
+  - id: '1780318'
+    name: T level Industry Placement Proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of students in the top 60% most deprived areas
+id: '1780300'
+name: 16-19 Factors
+validateProviders: Yes
+validateProvidersByYearRange: 2
+converterEligible: Yes

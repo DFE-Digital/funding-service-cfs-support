@@ -1,0 +1,23 @@
+{
+    "id": "MapScopedDatasetJobWithAggregation",
+	"messageBusQueue": "",
+	"messageBusTopic": "",
+	"supersedeExistingRunningJobOnEnqueue": false,
+	"requireSpecificationId": true,
+	"requireEntityId": false,
+	"requireMessageBody": false,
+	"requireMessageProperties": [
+		"specification-id",
+		"provider-cache-key",
+		"specification-summary-cache-key"
+	],
+	"itemCountIsPercentage": true,
+	"timeout": "00:15:00",
+	"completionOutcomeTemplateSuccess": "",
+	"completionOutcomeTemplateFailure": "",
+	"copyOutcomeFromLogWhenSingleLogReported": false,
+	"sessionMessageProperty": null,
+	"preCompletionJobs": [
+		"CreateInstructGenerateAggregationsAllocationJob"
+	]
+}

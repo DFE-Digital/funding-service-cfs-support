@@ -1,0 +1,693 @@
+description: This dataset covers the student ILR, Census and POG data returns
+fundingStreamId: 1619
+version: '1'
+tableDefinitions:
+- id: '1780201'
+  name: 16-19 Students
+  description: This dataset covers the student ILR, Census and POG data returns
+  fieldDefinitions:
+  - id: '1780202'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '1780203'
+    name: UPIN
+    identifierFieldType: 
+    matchExpression: 
+    type: Integer
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '1780204'
+    name: Students R04 Total for RATIO
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total number of eligible students with a reference date of 1 November
+  - id: '1780205'
+    name: Students R46 Total for RATIO
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The total number of eligible students with an R04 reference date of 1 November at R06
+  - id: '1780206'
+    name: Students R14 S05 Band 1 Total
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The number of eligible students with timetabled hours up to 279
+  - id: '1780207'
+    name: Students R14 S05 Band 2 Total
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The number of eligible students with timetabled hours from 280 to 359
+  - id: '1780208'
+    name: Students R14 S05 Band 3 Total
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The number of eligible students with timetabled hours from 360 to 449
+  - id: '1780209'
+    name: Students R14 S05 Band 4a Total
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The number of eligible students aged 18+ without high needs with timetabled hours of 450+
+  - id: '1780210'
+    name: Students R14 S05 Band 4b Total
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The number of eligible students aged 16 and 17 year olds and students aged 18+ with high needs with timetabled hours of 450+
+  - id: '1780211'
+    name: Students R14 S05 Band 5 Total
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The number of eligible students with timetabled hours of 540+ except students aged 18+ who are not high needs
+  - id: '1780212'
+    name: Students R14 S05 Band 1 FTEs
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The total full time equivalents (FTEs) from student numbers within band 1
+  - id: '1780213'
+    name: Students R04 S02 Total for LAGGED
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The total number of eligible students with a reference date of 1 November for R04 or October census date (1st Thursday of the month) for S02
+  - id: '1780214'
+    name: Students R06 Total for LAGGED
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The total number of eligible students with a reference date of 1 January
+  - id: '1780215'
+    name: Students R46 Total for LAGGED
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The total number of eligible students with an R04 reference date of 1 November at R06
+  - id: '1780216'
+    name: Students Data Source
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: ILR or Census
+  - id: '1780217'
+    name: T Level Band 9 Total
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The number of eligible students with timetabled hours of 1650+
+  - id: '1780218'
+    name: T Level Band 8 Total
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The number of eligible students with timetabled hours from 1500-1649
+  - id: '1780219'
+    name: T Level Band 7 Total
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The number of eligible students with timetabled hours from 1350-1499
+  - id: '1780220'
+    name: T Level Band 6 Total
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The number of eligible students with timetabled hours from 1150-1349
+  - id: '1780221'
+    name: High Needs Students 16-19
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The number of high needs students aged 16-19
+  - id: '1780222'
+    name: High Needs Students 19-24
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The number of high needs students aged 19-24
+  - id: '1780223'
+    name: High Needs Maint Sp SSF
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total number of high needs places for maintained special schools aggreated to local authority level. Used to calculate the MSS bursary allocation
+  - id: '1780224'
+    name: Comment High Needs Students
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1780225'
+    name: Care Leavers
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The number of successful 16 to 19 Bursary Fund claims for vulnerable students who were �in care� or �care leavers�
+  - id: '1780226'
+    name: Comment Care Leavers
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1780227'
+    name: Care Standards Students
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The total number of eligible students (>=12) aged under 18 at a eligible specialist college in residence primarily because similar provision is not available locally 
+  - id: '1780228'
+    name: Comment Care Standards Students
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1780229'
+    name: Free Meals Students
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The total number of students recorded as accessing free meals at R14
+  - id: '1780230'
+    name: Comment Free Meals Students
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1780231'
+    name: R14 Total Students(Exc 14-16)
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: R14 Total Students (excluding students aged 14-16)
+  - id: '1780232'
+    name: Comment R14 Total Students(Exc 14-16)
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1780233'
+    name: Advanced Maths Baseline
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Average number of students studying an eligible level 3 maths qualification in two historic academic years
+  - id: '1780234'
+    name: Advanced Maths Eligible Students
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Number of students studying an eligible level 3 maths qualification
+  - id: '1780235'
+    name: Level 3 English and Maths Instances - 1 Year Programme
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The number of instances per student where a student on a level 3 study programme does not hold a GCSE grade C / 4 (or above) in GCSE maths or English as their highest prior attainment and are on a 1 year study programme
+  - id: '1780236'
+    name: Level 3 English and Maths Instances - 2 Year Programme
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The number of instances per student where a student on a level 3 study programme does not hold a GCSE grade C / 4 (or above) in GCSE maths or English as their highest prior attainment and are on a 2 year study programme
+  - id: '1780237'
+    name: High Value Courses Premium Students
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The total number of eligible students studying selected substantial level 3 study programmes
+  - id: '1780268'
+    name: HVC school and college leavers students
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The number of eligible students enrolled on a 16 to 19 qualifying study programme meeting the criteria published for the high value courses for school and college leavers policy. The students are identified by the ILR R14 and autumn census end year data
+  - id: '1780269'
+    name: HVC school and college leavers baseline
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The student baseline taken from 2019 to 2020 full year data identifying the number of eligible students who have started their 16 to 19 study programme on or before the 1 November 2019
+  - id: '1780271'
+    name: HVC school and leavers college funded
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Additional students identified and funded in the previous academic year
+  - id: '1780238'
+    name: Capacity Delivery Qualifying Students
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The number of students on vocational and technical study programmes at level 2 and level 3
+  - id: '1780239'
+    name: Capacity Delivery Funded Students
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The number of funded students may differ from the number of qualifying students. 1 to 10 qualifying students, we will fund 10 students. 11 to 20 qualifying students, we will fund 20 students.
+  - id: '1780244'
+    name: Large programmes 10 perc students
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The number of students that have studied high quality large programmes, providing additional stretch and challenge, and have achieved meeting the criteria for 10% uplift
+  - id: '1780245'
+    name: Large programmes 20 perc students
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The number of students that have studied high quality large programmes, providing additional stretch and challenge, and have achieved meeting the criteria for 20% uplift
+  - id: '1780246'
+    name: Comment Large Programmes
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1780247'
+    name: Cof non comp R14 S05 Band 1 Total
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The number of students not meeting the maths and English condition of funding in Band 1
+  - id: '1780248'
+    name: Cof non comp R14 S05 Band 2 Total
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The number of students not meeting the maths and English condition of funding in Band 2
+  - id: '1780249'
+    name: Cof non comp R14 S05 Band 3 Total
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The number of students not meeting the maths and English condition of funding in Band 3
+  - id: '1780250'
+    name: Cof non comp R14 S05 Band 4a Total
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The number of students not meeting the maths and English condition of funding in Band 4a
+  - id: '1780251'
+    name: Cof non comp R14 S05 Band 4b Total
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The number of students not meeting the maths and English condition of funding in Band 4b
+  - id: '1780252'
+    name: Cof non comp R14 S05 Band 5 Total
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The number of students not meeting the maths and English condition of funding in Band 5
+  - id: '1780253'
+    name: Cof non comp R14 S05 Band 1 FTEs
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The number of students not meeting the maths and English condition of funding in Band 1 FTEs
+  - id: '1780254'
+    name: Comment Cof non comp
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1780255'
+    name: Cof non comp Data Source
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: ILR or Census
+  - id: '1780256'
+    name: Cof Comp R14 S05 Band 1
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The total number of eligible students excluding students aged 19+ in Band 1
+  - id: '1780257'
+    name: Cof Comp R14 S05 Band 2
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The total number of eligible students excluding students aged 19+ in Band 2
+  - id: '1780258'
+    name: Cof Comp R14 S05 Band 3
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The total number of eligible students excluding students aged 19+ Band 3
+  - id: '1780259'
+    name: Cof Comp R14 S05 Band 4a
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The total number of eligible students excluding students aged 19+ Band 4a
+  - id: '1780260'
+    name: Cof Comp R14 S05 Band 4b
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The total number of eligible students excluding students aged 19+ Band 4b
+  - id: '1780261'
+    name: Cof Comp R14 S05 Band 5
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The total number of eligible students excluding students aged 19+ Band 5
+  - id: '1780262'
+    name: Cof Comp R14 S05 Band 1 FTEs
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The total number of eligible students excluding students aged 19+ Band 1 FTEs
+  - id: '1780263'
+    name: Comment Cof Comp
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '1780264'
+    name: Cof Comp Data Source
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: ILR or Census
+  - id: '1780265'
+    name: POG Number on Roll
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Number on roll used to calculate post opening grant
+  - id: '1780267'
+    name: Comment POG
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1780270'
+    name: ILR Rolling 12 Months
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1780272'
+    name: SUG Capacity
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Capacity figures for SUG calculation
+  - id: '1780273'
+    name: Students R14 Total for RATIO
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total number of students from the ILR R14 bands 1-5 which includes T Level students
+  - id: '1780274'
+    name: RSS Total Students
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total number of eligible students following successful application
+id: '1780200'
+name: 16-19 Students
+validateProviders: Yes
+validateProvidersByYearRange: 2
+converterEligible: Yes

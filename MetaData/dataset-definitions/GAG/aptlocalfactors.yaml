@@ -1,0 +1,203 @@
+description: Inputs calculated offline by local authority relating to current year
+fundingStreamId: GAG
+version: '1'
+tableDefinitions:
+- id: '1782001'
+  name: APT Local Factors
+  description: Inputs calculated offline by local authority relating to current year
+  fieldDefinitions:
+  - id: '1782002'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Unique reference number
+  - id: '1782003'
+    name: Opening/ Closing
+    identifierFieldType: 
+    matchExpression: 
+    type: Integer
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Indicator of proportion of the year that establishment is open
+  - id: '1782004'
+    name: New and growing school
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Indicator for any establishements opened within the last 7 academic years
+  - id: '1782005'
+    name: Number of Primary current and main registered pupils in the school occupying High Needs places in prior year
+    identifierFieldType: 
+    matchExpression: 
+    type: Integer
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Number of Primary pupils who occupied a High Needs place in the previous academic year
+  - id: '1782006'
+    name: Number of KS3 current and main registered pupils occupying High Needs places in prior year
+    identifierFieldType: 
+    matchExpression: 
+    type: Integer
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Number of KS3 pupils who occupied a High Needs place in the previous academic year
+  - id: '1782007'
+    name: Number of KS4 current and main registered pupils occupying High Needs places in prior year
+    identifierFieldType: 
+    matchExpression: 
+    type: Integer
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Number of KS4 pupils who occupied a High Needs place in the previous academic year
+  - id: '1782008'
+    name: Current year rates
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: National Non Domestic Rates
+  - id: '1782009'
+    name: Other adjustments to prior year budget shares
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Any adjustments (actuals) determined to be made to the previous year's budget after it was set.
+  - id: '1782010'
+    name: 'Current year approved exceptional circumstances 3 to 7: total of entries not relating to premises costs'
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Approved exceptional circumstances for funding not related to premises costs
+  - id: '1782011'
+    name: Current year approved exceptional circumstances total additional premises costs to exclude from MPPF calculation
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Approved exceptional circumstances for funding related to premises costs
+  - id: '1782012'
+    name: Current year approved MFG exemptions 1
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Approved funding exempt from MFG calculations
+  - id: '1782013'
+    name: Current year approved MFG exemptions 2
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Approved funding exempt from MFG calculations
+  - id: '1782014'
+    name: Current year approved MFG exemptions 3
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Approved funding exempt from MFG calculations
+  - id: '1782015'
+    name: Current year approved MFG exemptions 4
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Approved funding exempt from MFG calculations
+  - id: '1782016'
+    name: Current year approved MFG exemptions 5
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Approved funding exempt from MFG calculations
+  - id: '1782017'
+    name: 'Current year technical adjustments 1: reserved for new delegation'
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Technical adjustment to the current year funding to ensure the correct protection is calculated through MFG (reserved for newly delegated funds being excluded)
+  - id: '1782018'
+    name: 'Current year technical adjustments 2: reserbed for removing premises costs (excluding rates) from the MFG calculation'
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Technical adjustment to the current year funding to ensure the correct protection is calculated through MFG
+  - id: '1782019'
+    name: Current year technical adjustments 3
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Technical adjustment to the current year funding to ensure the correct protection is calculated through MFG
+  - id: '1782020'
+    name: Current year technical adjustments 4
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Technical adjustment to the current year funding to ensure the correct protection is calculated through MFG
+id: '1782000'
+name: APT Local Factors
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: Yes

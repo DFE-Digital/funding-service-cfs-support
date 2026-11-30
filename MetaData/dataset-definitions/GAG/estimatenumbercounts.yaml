@@ -1,0 +1,203 @@
+description: Estimated number of pupils for academies funded on an estimate basis
+fundingStreamId: GAG
+version: '1'
+tableDefinitions:
+- id: '1781601'
+  name: Estimate Number Counts
+  description: Estimated number of pupils for academies funded on an estimate basis
+  fieldDefinitions:
+  - id: '1781602'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Unique reference number
+  - id: '1781603'
+    name: Est Reception Difference
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Estimated additional pupils on roll in reception between start of the school year and following summer
+  - id: '1781604'
+    name: Est NOR Reception
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Estimated number on roll in Reception
+  - id: '1781605'
+    name: Est NOR Y1
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Estimated number on roll in Y1
+  - id: '1781606'
+    name: Est NOR Y2
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Estimated number on roll in Y2
+  - id: '1781607'
+    name: Est NOR Y3
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Estimated number on roll in Y3
+  - id: '1781608'
+    name: Est NOR Y4
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Estimated number on roll in Y4
+  - id: '1781609'
+    name: Est NOR Y5
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Estimated number on roll in Y5
+  - id: '1781610'
+    name: Est NOR Y6
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Estimated number on roll in Y6
+  - id: '1781611'
+    name: Est NOR Y7
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Estimated number on roll in Y7
+  - id: '1781612'
+    name: Est NOR Y8
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Estimated number on roll in Y8
+  - id: '1781613'
+    name: Est NOR Y9
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Estimated number on roll in Y9
+  - id: '1781614'
+    name: Est NOR Y10
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Estimated number on roll in Y10
+  - id: '1781615'
+    name: Est NOR Y11
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Estimated number on roll in Y11
+  - id: '1781616'
+    name: Est NOR Y12
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Estimated number on roll in Y12
+  - id: '1781617'
+    name: Est NOR Y13
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Estimated number on roll in Y13
+  - id: '1781618'
+    name: Est NOR Y14
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Estimated number on roll in Y14
+  - id: '1781619'
+    name: Estimate Funding
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Field to determine whether provider is funded on estimates for allocations QA
+  - id: '1781620'
+    name: Estimate GAG Hold
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Field to determine whether provider can be released for allocations
+id: '1781600'
+name: Estimate Number Counts
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: Yes

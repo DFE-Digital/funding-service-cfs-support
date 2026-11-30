@@ -1,0 +1,52 @@
+description: Dance and Drama Award Test
+fundingStreamId: DADA
+tableDefinitions:
+- id: '2781112'
+  name: Dance and Drama Award Test
+  description: Dance and Drama Award
+  fieldDefinitions:
+  - id: '2781113'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Unique reference number
+  - id: '2781114'
+    name: UPIN
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '2781115'
+    name: Provider Name
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '2781116'
+    name: Total Allocation
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+id: '2781111'
+name: Dance and Drama Award Test
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: No

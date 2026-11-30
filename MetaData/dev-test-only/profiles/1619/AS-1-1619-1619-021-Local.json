@@ -1,0 +1,46 @@
+{
+  "pattern": {
+    "fundingPeriodId": "AS-1",
+    "fundingStreamId": "1619",
+    "fundingLineId": "1619-021",
+    "profilePatternKey": "Local",
+    "profilePatternDisplayName": "Alternative completions - creative sector",
+    "profilePatternDescription": "Alternative completions creative sector payments for the period August-July Local Authority providers",
+    "fundingStreamPeriodStartDate": "2022-08-01T00:00:00",
+    "fundingStreamPeriodEndDate": "2023-08-31T23:59:59",
+    "allowUserToEditProfilePattern": false,
+    "roundingStrategy": "MidpointTwoDecimalPlaces",
+    "profilePattern": [
+      {
+        "periodType": "CalendarMonth",
+        "period": "September",
+        "periodStartDate": "2022-09-01T00:00:00",
+        "periodEndDate": "2022-09-30T23:59:59",
+        "periodYear": 2022,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2223",
+        "periodPatternPercentage": 100.0
+      }
+    ],
+    "reProfilingConfiguration": {
+      "reProfilingEnabled": true,
+      "increasedAmountStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "decreasedAmountStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "sameAmountStrategyKey": "ReProfileFlatDistributionForRemainingPeriods",
+      "initialFundingStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+	  "initialFundingStrategyWithCatchupKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+	  "initialClosureFundingStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+	  "converterFundingStrategyKey": "ReProfileFlatDistributionForRemainingPeriods"
+    },
+    "providerTypeSubTypes": [
+      {
+        "providerType": "Local Authority",
+        "providerSubType": "Local Authority"
+      },
+      {
+        "providerType": "Local",
+        "providerSubType": "10LAU"
+      }
+    ]
+  }
+}

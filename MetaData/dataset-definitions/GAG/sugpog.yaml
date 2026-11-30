@@ -1,0 +1,253 @@
+description: Data required for calculation of Start Up and Post Opening Grants
+fundingStreamId: GAG
+version: '1'
+tableDefinitions:
+- id: '1782401'
+  name: SUG POG Master
+  description: Data required for calculation of Start Up and Post Opening Grants
+  fieldDefinitions:
+  - id: '1782402'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Unique reference number
+  - id: '1782403'
+    name: Academy Phase
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Planned phase of education for academy
+  - id: '1782404'
+    name: SUG NOR
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The projected number of pupils on roll upon opening
+  - id: '1782405'
+    name: Max Cap
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Maximum capacity of the academy
+  - id: '1782406'
+    name: Year Groups
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Number of planned year groups
+  - id: '1782407'
+    name: Year 1 Intake NOR Primary
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Expected primary pupil intake in year 1 of opening
+  - id: '1782408'
+    name: Year 2 Intake NOR Primary
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Expected primary pupil intake in year 2 of opening
+  - id: '1782409'
+    name: Year 3 Intake NOR Primary
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Expected primary pupil intake in year 3 of opening
+  - id: '1782410'
+    name: Year 4 Intake NOR Primary
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Expected primary pupil intake in year 4 of opening
+  - id: '1782411'
+    name: Year 5 Intake NOR Primary
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Expected primary pupil intake in year 5 of opening
+  - id: '1782412'
+    name: Year 6 Intake NOR Primary
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Expected primary pupil intake in year 6 of opening
+  - id: '1782413'
+    name: Year 7 Intake NOR Primary
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Expected primary pupil intake in year 7 of opening
+  - id: '1782414'
+    name: Year 8 Intake NOR Primary
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Expected primary pupil intake in year 8 of opening
+  - id: '1782415'
+    name: Year 1 Intake NOR Secondary
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Expected secondary pupil intake in year 1 of opening
+  - id: '1782416'
+    name: Year 2 Intake NOR Secondary
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Expected secondary pupil intake in year 2 of opening
+  - id: '1782417'
+    name: Year 3 Intake NOR Secondary
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Expected secondary pupil intake in year 3 of opening
+  - id: '1782418'
+    name: Year 4 Intake NOR Secondary
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Expected secondary pupil intake in year 4 of opening
+  - id: '1782419'
+    name: Year 5 Intake NOR Secondary
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Expected secondary pupil intake in year 5 of opening
+  - id: '1782420'
+    name: Year 6 Intake NOR Secondary
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Expected secondary pupil intake in year 6 of opening
+  - id: '1782421'
+    name: Year 7 Intake NOR Secondary
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Expected secondary pupil intake in year 7 of opening
+  - id: '1782422'
+    name: Year 8 Intake NOR Secondary
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Expected secondary pupil intake in year 8 of opening
+  - id: '1782423'
+    name: Empty Cohorts on Open
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Expected number of empty cohorts upon opening
+  - id: '1782424'
+    name: Presumption Free School?
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Is the academy a presumption free school?
+  - id: '1782425'
+    name: Original Open Date
+    identifierFieldType: 
+    matchExpression: 
+    type: DateTime
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Original open date of provider
+id: '1782400'
+name: SUG POG Master
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: Yes

@@ -1,0 +1,22 @@
+{
+    "id": "DetectObsoleteFundingLinesJob",
+    "messageBusQueue": "detect-obsolete-funding-lines",
+    "messageBusTopic": "",
+    "supersedeExistingRunningJobOnEnqueue": false,
+    "requireSpecificationId": true,
+    "requireEntityId": false,
+    "requireMessageBody": false,
+    "requireMessageProperties": [
+        "specification-id",
+        "funding-stream-id",
+        "funding-period-id",
+        "previous-template-version-id",
+        "template-version-id"
+    ],
+    "sessionMessageProperty": "specification-id",
+    "itemCountIsPercentage": false,
+    "timeout": "00:15:00",
+    "completionOutcomeTemplateSuccess": "",
+    "completionOutcomeTemplateFailure": "",
+    "copyOutcomeFromLogWhenSingleLogReported": false
+}

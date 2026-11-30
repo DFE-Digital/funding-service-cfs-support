@@ -1,0 +1,73 @@
+description: LA Recoupment positive and negative anomalies and the reasons for those anomalies
+fundingStreamId: LAREC
+version: '1'
+tableDefinitions:
+- id: '1784401'
+  name: LA Recoupment Anomalies
+  description: LA Recoupment positive and negative anomalies and the reasons for those anomalies
+  fieldDefinitions:
+  - id: '1784402'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1784403'
+    name: Provider Name
+    identifierFieldType:
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Name of the provider
+  - id: '1784404'
+    name: Positive Anomalies
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Positive Anomalies
+  - id: '1784405'
+    name: Positive Anomalies Comment
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Positive Anomalies Reason
+  - id: '1784406'
+    name: Negative Anomalies
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Negative Anomalies
+  - id: '1784407'
+    name: Negative Anomalies Comment
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Negative Anomalies Reason
+id: '1784400'
+name: LA Recoupment Anomalies
+validateProviders: Yes
+validateProvidersByYearRange: 2
+converterEligible: No

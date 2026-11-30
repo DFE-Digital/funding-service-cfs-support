@@ -1,0 +1,93 @@
+description: This dataset covers all 14-16 data
+fundingStreamId: 1416
+version: '1'
+tableDefinitions:
+- id: '1782701'
+  name: 14-16 Data
+  description: This dataset covers all 14-16 data
+  fieldDefinitions:
+  - id: '1782702'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '1782703'
+    name: UPIN
+    identifierFieldType: 
+    matchExpression: 
+    type: Integer
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details 
+  - id: '1782704'
+    name: Funded Students
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The total number of students aged 14 to 16 years old at eligible colleges
+  - id: '1782705'
+    name: Pupil Premium Care
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Students who were looked after by an English or Welsh local authority immediately before being adopted, or who left local authority care on a special guardianship order or child arrangements order
+  - id: '1782706'
+    name: Pupil Premium Free Meals
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Students who are known to have been eligible for FSM in the last 6 years, as well as those first known to be eligible in January
+  - id: '1782707'
+    name: Pupil Premium Service Child
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Students who have been eligible for the Service Child Premium in the last 6 years, as well as those first known to be eligible in January. Includes any pupil whose parent has died in Service where the pupil is now in receipt of pensions under the Armed Forces, Compensation Scheme (AFCS) and the War Pensions Scheme (WPS).
+  - id: '1782708'
+    name: Factors Block 2 % on IMD
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Block 2 funding accounts for the additional costs incurred for teaching students who have low prior attainment. This is the proportion of students attracting block 2 funding
+  - id: '1782709'
+    name: Comment 1416 data
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+id: '1782700'
+name: 14-16 Data
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: No

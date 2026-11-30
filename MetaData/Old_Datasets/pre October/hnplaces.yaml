@@ -1,0 +1,88 @@
+description: HN places 
+tableDefinitions:
+- id: '1205000'
+  name: HN Places 
+  description: HN Places 
+  fieldDefinitions:
+  - id: '1205001'
+    name: UPIN
+    identifierFieldType: UPIN
+    matchExpression: 
+    description: The UPIN identifier 
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1205002'
+    name: URN
+    identifierFieldType:  
+    matchExpression: 
+    description: URN
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1205003'
+    name: LAEstab
+    identifierFieldType: 
+    matchExpression: 
+    description: Local authority establishement number
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1205004'
+    name: Provider Name
+    identifierFieldType:  
+    matchExpression: 
+    description: Name of the provider
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1205005'
+    name: Total pre-16 HNs places
+    identifierFieldType: 
+    matchExpression: 
+    description:  Total pre-16 HNs places
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '1205006'
+    name: Total pre-16 AP places
+    identifierFieldType:  
+    matchExpression: 
+    description: Total pre-16 AP places
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1205007'
+    name: Hospital provision funding
+    identifierFieldType:  
+    matchExpression: 
+    description: Hospital provision funding
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1205008'
+    name: Hospital provision places
+    identifierFieldType:  
+    matchExpression: 
+    description: Hospital provision places
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+id: '1204999'
+name: HN places

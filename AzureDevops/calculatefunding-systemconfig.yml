@@ -1,0 +1,34 @@
+name: $(rev:.r)
+
+pool:
+  vmImage: ubuntu-latest
+
+trigger:
+  batch: true
+  branches:
+    include:
+      - providers
+      - fdps
+      - releases/*
+  paths:
+    include:
+      - /systemconfig
+
+variables:
+- name: BuildConfiguration
+  value: 'release'
+- name: BuildPlatform 
+  value: 'any cpu'
+
+steps:
+- task: PublishBuildArtifacts@1
+  displayName: 'Publish Metadata Artifact'
+  inputs:
+    PathtoPublish: systemconfig
+    ArtifactName: systemconfig
+
+- task: PublishBuildArtifacts@1
+  displayName: 'Publish Artifact: scripts'
+  inputs:
+    PathtoPublish: deployMetadata.ps1
+    ArtifactName: scripts

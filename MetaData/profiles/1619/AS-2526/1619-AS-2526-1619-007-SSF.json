@@ -1,0 +1,176 @@
+{
+  "pattern": {
+    "fundingPeriodId": "AS-2526",
+    "fundingStreamId": "1619",
+    "fundingLineId": "1619-007",
+    "profilePatternKey": "SSF",
+    "profilePatternDisplayName": "Capacity and Delivery SSF",
+    "profilePatternDescription": "Industry placements payments for the period August-July to school sixth forms",
+    "fundingStreamPeriodStartDate": "2025-08-01T00:00:00",
+    "fundingStreamPeriodEndDate": "2026-08-31T23:59:59",
+    "allowUserToEditProfilePattern": false,
+    "roundingStrategy": "MidpointTwoDecimalPlaces",
+    "profilePattern": [
+      {
+        "periodType": "CalendarMonth",
+        "period": "August",
+        "periodStartDate": "2025-08-01T00:00:00",
+        "periodEndDate": "2025-08-31T23:59:59",
+        "periodYear": 2025,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2526",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "September",
+        "periodStartDate": "2025-09-01T00:00:00",
+        "periodEndDate": "2025-09-30T23:59:59",
+        "periodYear": 2025,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2526",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "October",
+        "periodStartDate": "2025-10-01T00:00:00",
+        "periodEndDate": "2025-10-31T23:59:59",
+        "periodYear": 2025,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2526",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "November",
+        "periodStartDate": "2025-11-01T00:00:00",
+        "periodEndDate": "2025-11-30T23:59:59",
+        "periodYear": 2025,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2526",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "December",
+        "periodStartDate": "2025-12-01T00:00:00",
+        "periodEndDate": "2025-12-31T23:59:59",
+        "periodYear": 2025,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2526",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "January",
+        "periodStartDate": "2026-01-01T00:00:00",
+        "periodEndDate": "2026-01-31T23:59:59",
+        "periodYear": 2026,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2526",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "February",
+        "periodStartDate": "2026-02-01T00:00:00",
+        "periodEndDate": "2026-02-28T23:59:59",
+        "periodYear": 2026,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2526",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "March",
+        "periodStartDate": "2026-03-01T00:00:00",
+        "periodEndDate": "2026-03-31T23:59:59",
+        "periodYear": 2026,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2526",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "April",
+        "periodStartDate": "2026-04-01T00:00:00",
+        "periodEndDate": "2026-04-30T23:59:59",
+        "periodYear": 2026,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2627",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "May",
+        "periodStartDate": "2026-05-01T00:00:00",
+        "periodEndDate": "2026-05-31T23:59:59",
+        "periodYear": 2026,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2627",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "June",
+        "periodStartDate": "2026-06-01T00:00:00",
+        "periodEndDate": "2026-06-30T23:59:59",
+        "periodYear": 2026,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2627",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "July",
+        "periodStartDate": "2026-07-01T00:00:00",
+        "periodEndDate": "2026-07-31T23:59:59",
+        "periodYear": 2026,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2627",
+        "periodPatternPercentage": 8.33337
+      }
+    ],
+    "reProfilingConfiguration": {
+      "reProfilingEnabled": true,
+      "increasedAmountStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "decreasedAmountStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "sameAmountStrategyKey": "ReProfileFlatDistributionForRemainingPeriods",
+      "initialFundingStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+	  "initialFundingStrategyWithCatchupKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+	  "initialClosureFundingStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+	  "converterFundingStrategyKey": "ReProfileFlatDistributionForRemainingPeriods"
+    },
+    "providerTypeSubTypes": [
+      {
+        "providerType": "Local authority maintained schools",
+        "providerSubType": "Pupil referral unit"
+      },
+      {
+        "providerType": "Local authority maintained schools",
+        "providerSubType": "Community school"
+      },
+      {
+        "providerType": "Local authority maintained schools",
+        "providerSubType": "Voluntary controlled school"
+      },
+      {
+        "providerType": "Local authority maintained schools",
+        "providerSubType": "Foundation school"
+      },
+      {
+        "providerType": "Local authority maintained schools",
+        "providerSubType": "Voluntary aided school"
+      },
+      {
+        "providerType": "Schoo",
+        "providerSubType": "08SSF"
+      },
+      {
+        "providerType": "Schoo",
+        "providerSubType": "20MSS"
+      }
+    ]
+  }
+}

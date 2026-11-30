@@ -1,0 +1,20 @@
+{
+    "id": "BatchPublishedProviderValidationJob",
+    "messageBusQueue": "publishing-batch-published-provider-validation",
+    "messageBusTopic": "",
+    "supersedeExistingRunningJobOnEnqueue": false,
+    "requireSpecificationId": false,
+    "requireEntityId": false,
+    "requireMessageBody": false,
+    "requireMessageProperties": [
+        "batch-id",
+        "funding-stream-id",
+        "funding-period-id"
+    ],
+    "sessionMessageProperty": "batch-id",
+    "itemCountIsPercentage": true,
+    "timeout": "01:00:00",
+    "completionOutcomeTemplateSuccess": "",
+    "completionOutcomeTemplateFailure": "",
+    "copyOutcomeFromLogWhenSingleLogReported": false
+}

@@ -1,0 +1,51 @@
+description: Teachers Pay Grant
+fundingStreamId: TPG
+tableDefinitions:
+- id: '1789101'
+  name: Teachers Pay Grant
+  description: Teachers Pay Grant
+  fieldDefinitions:
+  - id: '1789102'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Unique reference number
+  - id: '1789103'
+    name: UPIN
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1789104'
+    name: Provider Name
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1789105'
+    name: Total Allocation
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+id: '1789100'
+name: Teachers Pay Grant
+validateProviders: No
+validateProvidersByYearRange: 0

@@ -1,0 +1,311 @@
+description: This dataset covers all adjustments (business cases or converter) for a NMSS allocation at student level data or at funding payment line level
+fundingStreamId: NMSS
+tableDefinitions:
+- id: '1783601'
+  name: 16-19 NMSS Adjustments
+  description: This dataset covers all adjustments (business cases or converter) for a NMSS allocation at student level data or at funding payment line level
+  fieldDefinitions:
+  - id: '1783602'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '1783603'
+    name: UPIN
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '1783604'
+    name: Adj NFF Primary PE and sports premium
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Funding amount for additional and sustainable improvements to the provision of PE and sport, for the benefit of primary-aged pupils to encourage the development of healthy, active lifestyles. Pre 16 grant
+  - id: '1783605'
+    name: Adj NFF Pre 16 Universal Infant FSM
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Funding amount for all government funded schools to offer free school meals to pupils in reception, year 1 and year 2. Pre 16 grant
+  - id: '1783606'
+    name: BC NFF NMSS Total Students
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total number of pre and post-16 NMSS pupils from the October census
+  - id: '1783607'
+    name: BC NFF NMSS October Census two year prior
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total number of high needs students (pre and post 16)
+  - id: '1783608'
+    name: BC NFF NMSS January Census prior year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total number of high needs students (pre and post 16)
+  - id: '1783609'
+    name: BC NFF NMSS Pre16 October Census prior year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total number of Pre-16 high needs students
+  - id: '1783610'
+    name: BC NFF NMSS Post16 October Census prior year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total number of Post-16 high needs students
+  - id: '1783611'
+    name: BC Financial Disadvantage Instances
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The number of instances per student where students home postcode is in the top 27% most deprived areas according to the Index of Multiple Deprivation 2015 (IMD) at provider level.
+  - id: '1783612'
+    name: BC Travel Instances
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The number of instances per student where students where their home postcodes are in the top 60% most deprived areas, according to the Index of Multiple Deprivation 2015 (IMD) at provider level.
+  - id: '1783613'
+    name: BC Bursary Baseline
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Bursary baseline fixed data based on 2019/20 allocation
+  - id: '1783614'
+    name: Comment Bursary Baseline
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1783615'
+    name: BC Bursary In Year Growth
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Additional bursary funding awarded in year
+  - id: '1783616'
+    name: BC Unspent Bursary Recovery
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Bursary funding cannot be carried forward for more than one year. We will recover the unspent funds.
+  - id: '1783617'
+    name: Adj NFF Teachers Pay Grant (NMSS)
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Funding for schools to support the teachers pay award (TPG)
+  - id: '1783618'
+    name: Adj NFF Teachers Pension Scheme (NMSS)
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Funding amount to contribute to the Teachers Pension Scheme (TPS)
+  - id: '1783619'
+    name: Adj NFF Pupil Premium (NMSS)
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Grant provides additional funding for publicly funded schools in England to support disadvantaged pupils. Pre 16 grant
+  - id: '1783620'
+    name: Comment Grant Funding
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1783621'
+    name: Adj Pre 16 High Needs Funding
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment at the funding payment line level. For example for converters
+  - id: '1783622'
+    name: Adj Post 16 High Needs Funding
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment at the funding payment line level. For example for converters
+  - id: '1783623'
+    name: Adj Bursary Funding
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment at the funding payment line level. For example for converters
+  - id: '1783624'
+    name: BC NMSS Pre16 Funded Places
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Change to the pre 16 funded place number following a business case or other agreed change
+  - id: '1783625'
+    name: BC NMSS Post16 Funded Places
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Change to the post 16 funded place number following a business case or other agreed change
+  - id: '1783626'
+    name: BC TPAG Payment 1
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment relating to TPAG payment if required
+  - id: '1783627'
+    name: BC TPAG Payment 2
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment relating to TPAG payment if required
+  - id: '1783628'
+    name: BC TPAG Comments
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1783629'
+    name: BC HTPP High Needs Payment 1
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment relating to HTTP high needs payment if required
+  - id: '1783630'
+    name: BC HTPP High Needs Payment 2
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment relating to HTTP high needs payment if required
+  - id: '1783631'
+    name: BC HTPP High Needs Comments
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+id: '1783600'
+name: 16-19 NMSS Adjustments
+validateProviders: No
+validateProvidersByYearRange: 0

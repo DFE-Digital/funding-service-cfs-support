@@ -1,0 +1,183 @@
+description: This dataset allows manual overrides to support performance management
+fundingStreamId: ASFPMP
+version: '1'
+tableDefinitions:
+- id: '1999301'
+  name: Performance management manual adjustments
+  description: This dataset allows manual overrides to support performance management
+  fieldDefinitions:
+  - id: '1999302'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1999303'
+    name: ASF grant PMP growth override Aug to Mar
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: ASF grant PMP growth override Aug to Mar
+  - id: '1999304'
+    name: ASF grant PMP growth override Apr to Jul
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: ASF grant PMP growth override Apr to Jul
+  - id: '1999305'
+    name: FCFJ grant PMP growth override Aug to Mar
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: FCFJ grant PMP growth override Aug to Mar
+  - id: '1999306'
+    name: FCFJ grant PMP growth override Apr to Jul
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: FCFJ grant PMP growth override Apr to Jul
+  - id: '1999307'
+    name: ASF grant PMP reduction override Aug to Mar
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: ASF grant PMP reduction override Aug to Mar
+  - id: '1999308'
+    name: ASF grant PMP reduction override Apr to Jul
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: ASF grant PMP reduction override Apr to Jul
+  - id: '1999309'
+    name: FCFJ grant PMP reduction override Aug to Mar
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: FCFJ grant PMP reduction override Aug to Mar
+  - id: '1999310'
+    name: FCFJ grant PMP reduction override Apr to Jul
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: FCFJ grant PMP reduction override Apr to Jul
+  - id: '1999311'
+    name: ASF procured PMP growth override Aug to Mar
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: ASF procured PMP growth override Aug to Mar
+  - id: '1999312'
+    name: ASF procured PMP growth override Apr to Jul
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: ASF procured PMP growth override Apr to Jul
+  - id: '1999313'
+    name: FCFJ procured PMP growth override Aug to Mar
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: FCFJ procured PMP growth override Aug to Mar
+  - id: '1999314'
+    name: FCFJ procured PMP growth override Apr to Jul
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: FCFJ procured PMP growth override Apr to Jul
+  - id: '1999315'
+    name: ASF procured PMP reduction override Aug to Mar
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: ASF procured PMP reduction override Aug to Mar
+  - id: '1999316'
+    name: ASF procured PMP reduction override Apr to Jul
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: ASF procured PMP reduction override Apr to Jul
+  - id: '1999317'
+    name: FCFJ procured PMP reduction override Aug to Mar
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: FCFJ procured PMP reduction override Aug to Mar
+  - id: '1999318'
+    name: FCFJ procured PMP reduction override Apr to Jul
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: FCFJ procured PMP reduction override Apr to Jul
+id: '1999300'
+name: Performance management manual adjustments
+validateProviders: Yes
+validateProvidersByYearRange: 2
+converterEligible: No

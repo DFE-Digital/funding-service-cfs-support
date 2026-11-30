@@ -1,0 +1,22 @@
+{
+    "id": "GenerateCalculationAggregationsJob",
+    "messageBusQueue": "calc-events-generate-allocations-results",
+    "messageBusTopic": "",
+    "supersedeExistingRunningJobOnEnqueue": true,
+    "requireSpecificationId": true,
+    "requireEntityId": false,
+    "requireMessageBody": false,
+    "requireMessageProperties": [
+        "specification-id",
+        "provider-cache-key",
+        "provider-summaries-partition-index",
+        "provider-summaries-partition-size",
+        "session-id"
+    ],
+    "sessionMessageProperty": "session-id",
+    "itemCountIsPercentage": false,
+    "timeout": "00:05:00",
+    "completionOutcomeTemplateSuccess": "",
+    "completionOutcomeTemplateFailure": "",
+    "copyOutcomeFromLogWhenSingleLogReported": false
+}

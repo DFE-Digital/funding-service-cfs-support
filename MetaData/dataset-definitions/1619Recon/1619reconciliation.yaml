@@ -1,0 +1,323 @@
+description: This dataset covers 1619 reconciliation for 16 to 19 providers
+fundingStreamId: 1619Recon
+version: '1'
+tableDefinitions:
+- id: '1786101'
+  name: 1619 Reconciliation
+  description: This dataset covers 1619 reconciliation for 16 to 19 providers
+  fieldDefinitions:
+  - id: '1786102'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1786103'
+    name: Outturn Band 6 Students
+    identifierFieldType:
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1786104'
+    name: Outturn Band 7 Students
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1786105'
+    name: Outturn Band 8 Students
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1786106'
+    name: Outturn Band 9 Students
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1786107'
+    name: T Level Year Of Delivery
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: T Level delivery start year
+  - id: '1786108'
+    name: Actual RSS Expenditure Current AY
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation for RSS
+  - id: '1786109'
+    name: Total RBF Spent On Accommodation Support
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation for RBF
+  - id: '1786110'
+    name: Total RBF Spent On Travel Costs To And From Off Site Accommodation
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation for RBF
+  - id: '1786111'
+    name: Total RBF Spent On Administration
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation for RBF
+  - id: '1786112'
+    name: RBF Approval For Growth
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Approval for growth
+  - id: '1786113'
+    name: Total Fee Support For New Students Spent In Current AY
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: DaDa Reconciliation
+  - id: '1786114'
+    name: Total Maintenance Funding For New Students Spent In Current AY
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: DaDa Reconciliation
+  - id: '1786115'
+    name: Total Fee Support For Continuing Students In Current AY Who Started In Previous AY
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: DaDa Reconciliation
+  - id: '1786116'
+    name: Total Maintenance Funding For Continuing Students In Current AY Who Started In Previous AY
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: DaDa Reconciliation
+  - id: '1786117'
+    name: Total Fee Support For Continuing Students In Current AY Who Started 2 Years Prior
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: DaDa Reconciliation
+  - id: '1786118'
+    name: Total Maintenance Funding For Continuing Students In Current AY Who Started 2 Years Prior
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: DaDa Reconciliation
+  - id: '1786119'
+    name: Total Amount Spent On Administrative Costs
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: DaDa Reconciliation
+  - id: '1786120'
+    name: Total Funding Spent On DSA Payment Under General Allowance
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: DaDa Reconciliation
+  - id: '1786121'
+    name: Total Funding Spent On DSA Payment Under Specialist Equipment Allowance
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: DaDa Reconciliation
+  - id: '1786122'
+    name: Total Funding Spent On DSA Payment Under Non Medical Helper Allowance
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: DaDa Reconciliation
+  - id: '1786123'
+    name: Total Funding Spent On DSA Payment Under Travel Allowance
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: DaDa Reconciliation
+  - id: '1786124'
+    name: Override Band 9 Students
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Override Band 9 Students
+  - id: '1786125'
+    name: Override Band 8 Students
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Override Band 8 Students
+  - id: '1786126'
+    name: Override Band 7 Students
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Override Band 7 Students
+  - id: '1786127'
+    name: Override Band 6 Students
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Override Band 6 Students
+  - id: '1786128'
+    name: Override Band 5 Students
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Override Band 5 Students
+  - id: '1786129'
+    name: Override Band 4 Students
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Override Band 4 Students
+  - id: '1786130'
+    name: Override Band 3 Students
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Override Band 3 Students
+  - id: '1786131'
+    name: Override Band 2 Students
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Override Band 2 Students
+  - id: '1786132'
+    name: Override Band 1 Students
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Override Band 1 Students
+id: '1786100'
+name: 1619 Reconciliation
+validateProviders: Yes
+validateProvidersByYearRange: 2
+converterEligible: No

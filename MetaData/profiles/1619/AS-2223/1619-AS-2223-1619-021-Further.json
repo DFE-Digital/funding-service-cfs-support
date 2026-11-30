@@ -1,0 +1,244 @@
+{
+  "pattern": {
+    "fundingPeriodId": "AS-2223",
+    "fundingStreamId": "1619",
+    "fundingLineId": "1619-021",
+    "profilePatternKey": "Further",
+    "profilePatternDisplayName": "Alternative completions - creative sector",
+    "profilePatternDescription": "Alternative completions creative sector payments for the period August-July to school sixth forms, colleges, Special Post-16 Institutions, Independent Learning Providers and Local Authority providers",
+    "fundingStreamPeriodStartDate": "2022-08-01T00:00:00",
+    "fundingStreamPeriodEndDate": "2023-08-31T23:59:59",
+    "allowUserToEditProfilePattern": false,
+    "roundingStrategy": "MidpointTwoDecimalPlaces",
+    "profilePattern": [
+      {
+        "periodType": "CalendarMonth",
+        "period": "August",
+        "periodStartDate": "2022-08-01T00:00:00",
+        "periodEndDate": "2022-08-31T23:59:59",
+        "periodYear": 2022,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2223",
+        "periodPatternPercentage": 0.0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "September",
+        "periodStartDate": "2022-09-01T00:00:00",
+        "periodEndDate": "2022-09-30T23:59:59",
+        "periodYear": 2022,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2223",
+        "periodPatternPercentage": 100.0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "October",
+        "periodStartDate": "2022-10-01T00:00:00",
+        "periodEndDate": "2022-10-31T23:59:59",
+        "periodYear": 2022,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2223",
+        "periodPatternPercentage": 0.0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "November",
+        "periodStartDate": "2022-11-01T00:00:00",
+        "periodEndDate": "2022-11-30T23:59:59",
+        "periodYear": 2022,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2223",
+        "periodPatternPercentage": 0.0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "December",
+        "periodStartDate": "2022-12-01T00:00:00",
+        "periodEndDate": "2022-12-31T23:59:59",
+        "periodYear": 2022,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2223",
+        "periodPatternPercentage": 0.0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "January",
+        "periodStartDate": "2023-01-01T00:00:00",
+        "periodEndDate": "2023-01-31T23:59:59",
+        "periodYear": 2023,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2223",
+        "periodPatternPercentage": 0.0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "February",
+        "periodStartDate": "2023-02-01T00:00:00",
+        "periodEndDate": "2023-02-28T23:59:59",
+        "periodYear": 2023,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2223",
+        "periodPatternPercentage": 0.0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "March",
+        "periodStartDate": "2023-03-01T00:00:00",
+        "periodEndDate": "2023-03-31T23:59:59",
+        "periodYear": 2023,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2223",
+        "periodPatternPercentage": 0.0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "April",
+        "periodStartDate": "2023-04-01T00:00:00",
+        "periodEndDate": "2023-04-30T23:59:59",
+        "periodYear": 2023,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2324",
+        "periodPatternPercentage": 0.0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "May",
+        "periodStartDate": "2023-05-01T00:00:00",
+        "periodEndDate": "2023-05-31T23:59:59",
+        "periodYear": 2023,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2324",
+        "periodPatternPercentage": 0.0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "June",
+        "periodStartDate": "2023-06-01T00:00:00",
+        "periodEndDate": "2023-06-30T23:59:59",
+        "periodYear": 2023,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2324",
+        "periodPatternPercentage": 0.0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "July",
+        "periodStartDate": "2023-07-01T00:00:00",
+        "periodEndDate": "2023-07-31T23:59:59",
+        "periodYear": 2023,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2324",
+        "periodPatternPercentage": 0.0
+      }
+    ],
+    "reProfilingConfiguration": {
+      "reProfilingEnabled": true,
+      "increasedAmountStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "decreasedAmountStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "sameAmountStrategyKey": "ReProfileFlatDistributionWithZeroPercentProfilePatternPeriodHandling",
+      "initialFundingStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+	  "initialFundingStrategyWithCatchupKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+	  "initialClosureFundingStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+	  "converterFundingStrategyKey": "ReProfileFlatDistributionWithZeroPercentProfilePatternPeriodHandling"
+    },
+    "providerTypeSubTypes": [
+      {
+        "providerType": "16-19 provider",
+        "providerSubType": "Other"
+      },
+      {
+        "providerType": "16-19 provider",
+        "providerSubType": "Independent Learning Provider"
+      },
+      {
+        "providerType": "Colleges",
+        "providerSubType": "Further education"
+      },
+      {
+        "providerType": "Colleges",
+        "providerSubType": "Sixth form centres"
+      },
+      {
+        "providerType": "Other types",
+        "providerSubType": "Special post 16 institution"
+      },
+      {
+        "providerType": "Universities",
+        "providerSubType": "Higher education institutions"
+      },
+      {
+        "providerType": "Non Programme Funded Provider",
+        "providerSubType": "Non Programme Funded Provider"
+      },
+      {
+        "providerType": "Local authority maintained schools",
+        "providerSubType": "Pupil referral unit"
+      },
+      {
+        "providerType": "Local authority maintained schools",
+        "providerSubType": "Community school"
+      },
+      {
+        "providerType": "Local authority maintained schools",
+        "providerSubType": "Voluntary controlled school"
+      },
+      {
+        "providerType": "Local authority maintained schools",
+        "providerSubType": "Foundation school"
+      },
+      {
+        "providerType": "Local authority maintained schools",
+        "providerSubType": "Voluntary aided school"
+      },
+      {
+        "providerType": "Furth",
+        "providerSubType": "01GFE"
+      },
+      {
+        "providerType": "Furth",
+        "providerSubType": "02IPP"
+      },
+      {
+        "providerType": "Furth",
+        "providerSubType": "03SFC"
+      },
+      {
+        "providerType": "Furth",
+        "providerSubType": "04AHC"
+      },
+      {
+        "providerType": "Furth",
+        "providerSubType": "05ADC"
+      },
+      {
+        "providerType": "Furth",
+        "providerSubType": "06SDC"
+      },
+      {
+        "providerType": "Furth",
+        "providerSubType": "07HEP"
+      },
+      {
+        "providerType": "Furth",
+        "providerSubType": "18ISP"
+      },
+      {
+        "providerType": "Furth",
+        "providerSubType": "22OTH"
+      },
+      {
+        "providerType": "Schoo",
+        "providerSubType": "08SSF"
+      },
+      {
+        "providerType": "Schoo",
+        "providerSubType": "20MSS"
+      },
+      {
+        "providerType": "N1618",
+        "providerSubType": "16NPF"
+      }
+    ]
+  }
+}

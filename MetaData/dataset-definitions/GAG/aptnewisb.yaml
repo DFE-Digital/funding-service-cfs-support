@@ -1,0 +1,493 @@
+description: Individual School Budget funding totals calculated by the local authority
+fundingStreamId: GAG
+version: '1'
+tableDefinitions:
+- id: '1782101'
+  name: APT New ISB
+  description: Individual School Budget funding totals calculated by the local authority
+  fieldDefinitions:
+  - id: '1782102'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Unique reference number
+  - id: '1782103'
+    name: Basic entitlement (Primary)
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total funding for Primary basic entitlement
+  - id: '1782104'
+    name: Basic entitlement (KS3)
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total funding for KS3 basic entitlement
+  - id: '1782105'
+    name: Basic entitlement (KS4)
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total funding for KS4 basic entitlement
+  - id: '1782106'
+    name: Free school meals (Primary)
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total funding for Primary pupils eligible for free school meals
+  - id: '1782107'
+    name: Free school meals (Secondary)
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total funding for Secondary pupils eligible for free school meals
+  - id: '1782108'
+    name: Free school meals ever 6 (Primary)
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total funding for Primary pupils eligible for free school meals at any point in the last 6 years
+  - id: '1782109'
+    name: Free school meals ever 6 (Secondary)
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total funding for Secondary pupils eligible for free school meals at any point in the last 6 years
+  - id: '1782110'
+    name: Primary IDACI F
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total funding for Primary pupils in IDACI band F
+  - id: '1782111'
+    name: Primary IDACI E
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total funding for Primary pupils in IDACI band E
+  - id: '1782112'
+    name: Primary IDACI D
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total funding for Primary pupils in IDACI band D
+  - id: '1782113'
+    name: Primary IDACI C
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total funding for Primary pupils in IDACI band C
+  - id: '1782114'
+    name: Primary IDACI B
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total funding for Primary pupils in IDACI band B
+  - id: '1782115'
+    name: Primary IDACI A
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total funding for Primary pupils in IDACI band A
+  - id: '1782116'
+    name: Secondary IDACI F
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total funding for Secondary pupils in IDACI band F
+  - id: '1782117'
+    name: Secondary IDACI E
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total funding for Secondary pupils in IDACI band E
+  - id: '1782118'
+    name: Secondary IDACI D
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total funding for Secondary pupils in IDACI band D
+  - id: '1782119'
+    name: Secondary IDACI C
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total funding for Secondary pupils in IDACI band C
+  - id: '1782120'
+    name: Secondary IDACI B
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total funding for Secondary pupils in IDACI band B
+  - id: '1782121'
+    name: Secondary IDACI A
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total funding for Secondary pupils in IDACI band A
+  - id: '1782122'
+    name: Primary EAL
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total funding for Primary pupils with English as an additional language
+  - id: '1782123'
+    name: Secondary EAL
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total funding for Secondary pupils with English as an additional language
+  - id: '1782124'
+    name: LAC
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total funding for pupils recorded as looked after for one day or more as at 31 March
+  - id: '1782125'
+    name: Primary low attainment
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total funding for Primary pupils who did not achieve a good level of development in EYSFP
+  - id: '1782126'
+    name: Secondary low attainment
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total funding for Secondary pupils who did not achieve a good level of development in key stage 2 tests
+  - id: '1782127'
+    name: Primary mobility
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total funding for Primary pupils whose first census entry was in the previous 3 years and was not in the October census
+  - id: '1782128'
+    name: Secondary mobility
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total funding for Secondary pupils whose first census entry was in the previous 3 years and was not in the October census
+  - id: '1782129'
+    name: Lump sum
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total lump sum funding
+  - id: '1782130'
+    name: Sparsity funding
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total sparsity funding
+  - id: '1782131'
+    name: London Fringe
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total funding for London Fringe
+  - id: '1782132'
+    name: Split sites
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total split sites funding
+  - id: '1782133'
+    name: Rates
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total rates funding
+  - id: '1782134'
+    name: PFI
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total Private Finance Initiative funding
+  - id: '1782135'
+    name: Additional lump sum for schools amalgamated during prior year (current year approved exceptional circumstance 1)
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total additional lump sum funding for schools amalgamated during prior year
+  - id: '1782136'
+    name: Additional sparsity lump sum (current year approved exceptional circumstance 2)
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total additional sparsity lunding for schools amalgamated during prior year
+  - id: '1782137'
+    name: Current year approved exceptional circumstance 3
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total funding for exceptional circumstance 3
+  - id: '1782138'
+    name: Current year approved exceptional circumstance 4
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total funding for exceptional circumstance 4
+  - id: '1782139'
+    name: Current year approved exceptional circumstance 5
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total funding for exceptional circumstance 5
+  - id: '1782140'
+    name: Current year approved exceptional circumstance 6
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total funding for exceptional circumstance 6
+  - id: '1782141'
+    name: Current year approved exceptional circumstance 7
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total funding for exceptional circumstance 7
+  - id: '1782142'
+    name: Notional SEN budget
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total funding for Notional SEN budget
+  - id: '1782143'
+    name: Current year MFG adjustment
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total funding for Current year MFG adjustment
+  - id: '1782144'
+    name: De-delegation
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total de-delegation funding
+  - id: '1782145'
+    name: Additional funding to meet the Primary minimum per pupil funding level
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total additional funding to meet the Primary minimum per pupil funding level
+  - id: '1782146'
+    name: Additional funding to meet the Secondary minimum per pupil funding level
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total additional funding to meet the Secondary minimum per pupil funding level
+  - id: '1782147'
+    name: Total allocation including minimum funding level adjustment
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total final allocation including minimum funding level adjustment
+  - id: '1782148'
+    name: APT Data Hold
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Field to determine whether provider can be released for allocations
+  - id: '1782149'
+    name: APT Data Hold Description
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reason for APT Data Hold
+id: '1782100'
+name: APT New ISB
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: Yes

@@ -1,0 +1,15 @@
+{
+    "repositoryType": "Specifications",
+    "baseRequestUnits": 600,
+    "maxRequestUnits": 50000,
+    "jobRequestUnitConfigs": [
+        {
+            "jobDefinitionId": "DeleteSpecificationJob",
+            "jobRequestUnits": 50000
+        },
+        {
+            "jobDefinitionId": "DeleteSpecificationCleanUpJob",
+            "jobRequestUnits": 50000
+        }  
+    ]
+}

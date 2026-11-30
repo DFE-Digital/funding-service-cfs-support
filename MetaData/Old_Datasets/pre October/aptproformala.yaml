@@ -1,0 +1,2238 @@
+description: APT Proforma LA
+tableDefinitions:
+- id: '1007000'
+  name: APT Proforma LA
+  description: APT Proforma LA
+  fieldDefinitions:
+  - id: '1007001'
+    name: LA_Code
+    identifierFieldType:   
+    matchExpression: 
+    description: LA_Code
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007002'
+    name: Mobilty exclude?
+    identifierFieldType:  
+    matchExpression: 
+    description: Mobilty exclude?
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007003'
+    name: Rates exclude?
+    identifierFieldType:  
+    matchExpression: 
+    description: Rates exclude?
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007004'
+    name: PFI exclude?
+    identifierFieldType:  
+    matchExpression: 
+    description: PFI exclude?
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007005'
+    name: Split Sites Exclude?
+    identifierFieldType:  
+    matchExpression: 
+    description: Split Sites Exclude?
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '1007006'
+    name: Pri min funding level
+    identifierFieldType: 
+    matchExpression: 
+    description: Pri min funding level
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007007'
+    name: Middle min funding level
+    identifierFieldType:  
+    matchExpression: 
+    description: Middle min funding level
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007008'
+    name: Sec min funding level
+    identifierFieldType:  
+    matchExpression: 
+    description: Sec min funding level
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007009'
+    name: Reception Uplift YesNo
+    identifierFieldType:  
+    matchExpression: 
+    description: Reception Uplift YesNo
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007010'
+    name: Reception Uplift Pupil Units
+    identifierFieldType:  
+    matchExpression: 
+    description: Reception Uplift Pupil Units
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007011'
+    name: Basic Entitlement Primary Amount Per Pupil
+    identifierFieldType:  
+    matchExpression: 
+    description: Basic Entitlement Primary Amount Per Pupil
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007012'
+    name: Basic Entitlement Primary Pupil Units
+    identifierFieldType:  
+    matchExpression: 
+    description: Basic Entitlement Primary Pupil Units
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007013'
+    name: Basic Entitlement Primary Subtotal
+    identifierFieldType:  
+    matchExpression: 
+    description: Basic Entitlement Primary Subtotal
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007014'
+    name: Basic Entitlement Primary Proportion
+    identifierFieldType:  
+    matchExpression: 
+    description: Basic Entitlement Primary Proportion
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007015'
+    name: Basic Entitlement Primary Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: Basic Entitlement Primary Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007016'
+    name: Basic Entitlement KS3 Amount Per Pupil
+    identifierFieldType:  
+    matchExpression: 
+    description: Basic Entitlement KS3 Amount Per Pupil
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007017'
+    name: Basic Entitlement KS3 Pupil Units
+    identifierFieldType:  
+    matchExpression: 
+    description: Basic Entitlement KS3 Pupil Units
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007018'
+    name: Basic Entitlement KS3 Subtotal
+    identifierFieldType:  
+    matchExpression: 
+    description: Basic Entitlement KS3 Subtotal
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007019'
+    name: Basic Entitlement KS3 Proportion
+    identifierFieldType:  
+    matchExpression: 
+    description: Basic Entitlement KS3 Proportion
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007020'
+    name: Basic Entitlement KS3 Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: Basic Entitlement KS3 Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007021'
+    name: Basic Entitlement KS4 Amount Per Pupil
+    identifierFieldType:  
+    matchExpression: 
+    description: Basic Entitlement KS4 Amount Per Pupil
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007022'
+    name: Basic Entitlement KS4 Pupil Units
+    identifierFieldType:  
+    matchExpression: 
+    description: Basic Entitlement KS4 Pupil Units
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007023'
+    name: Basic Entitlement KS4 Subtotal
+    identifierFieldType:  
+    matchExpression: 
+    description: Basic Entitlement KS4 Subtotal
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007024'
+    name: Basic Entitlement KS4 Proportion
+    identifierFieldType:  
+    matchExpression: 
+    description: Basic Entitlement KS4 Proportion
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007025'
+    name: Basic Entitlement KS4 Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: Basic Entitlement KS4 Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007026'
+    name: Basic Entitlement Total
+    identifierFieldType:  
+    matchExpression: 
+    description: Basic Entitlement Total
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007027'
+    name: FSM Primary Amount Per Pupil
+    identifierFieldType:  
+    matchExpression: 
+    description: FSM Primary Amount Per Pupil
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:  
+  - id: '1007028'
+    name: FSM Secondary Amount Per Pupil
+    identifierFieldType:  
+    matchExpression: 
+    description: FSM Secondary Amount Per Pupil
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007029'
+    name: FSM Primary Number on Roll
+    identifierFieldType:  
+    matchExpression: 
+    description: FSM Primary Number on Roll
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007030'
+    name: FSM Secondary Number On Roll
+    identifierFieldType:  
+    matchExpression: 
+    description: FSM Secondary Number On Roll
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007031'
+    name: FSM Subtotal
+    identifierFieldType:  
+    matchExpression: 
+    description: FSM Subtotal
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007032'
+    name: FSM Primary Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: FSM Primary Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007033'
+    name: FSM Secondary Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: FSM Secondary Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+  - id: '1007034'
+    name: FSM6 Primary Amount Per Pupil
+    identifierFieldType:  
+    matchExpression: 
+    description: FSM6 Primary Amount Per Pupil
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007035'
+    name: FSM6 Secondary Amount Per Pupil
+    identifierFieldType:  
+    matchExpression: 
+    description: FSM6 Secondary Amount Per Pupil
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007036'
+    name: FSM6 Primary Number on Roll
+    identifierFieldType:  
+    matchExpression: 
+    description: FSM6 Primary Number on Roll
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007037'
+    name: FSM6 Secondary Number on Roll
+    identifierFieldType:  
+    matchExpression: 
+    description: FSM6 Secondary Number on Roll
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007038'
+    name: FSM6 Subtotal
+    identifierFieldType:  
+    matchExpression: 
+    description: FSM6 Subtotal
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007039'
+    name: FSM6 Primary Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: FSM6 Primary Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007040'
+    name: FSM6 Secondary Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: FSM6 Secondary Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007041'
+    name: IDACI Primary BF Amount Per Pupil
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Primary BF Amount Per Pupil
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007042'
+    name: IDACI Secondary BF Amount Per Pupil
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Secondary BF Amount Per Pupil
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007043'
+    name: IDACI Primary BF Number On Roll
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Primary BF Number On Roll
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007044'
+    name: IDACI Secondary BF Number on Roll
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Secondary BF Number on Roll
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+  - id: '1007045'
+    name: IDACI BF Subtotal
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI BF Subtotal
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007046'
+    name: IDACI BF Primary Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI BF Primary Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007047'
+    name: IDACI BF Secondary Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI BF Secondary Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007048'
+    name: IDACI Primary BE Amount Per Pupil
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Primary BE Amount Per Pupil
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+  - id: '1007049'
+    name: IDACI Secondary BE Amount per Pupil
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Secondary BE Amount per Pupil
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007050'
+    name: IDACI Primary BE Number on Roll
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Primary BE Number on Roll
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007051'
+    name: IDACI Secondary BE Number on Roll
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Secondary BE Number on Roll
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007052'
+    name: IDACI BE Subtotal
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI BE Subtotal
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007053'
+    name: IDACI BE Primary Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI BE Primary Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007054'
+    name: IDACI BE Secondary Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI BE Secondary Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007055'
+    name: IDACI Primary BD Amount Per Pupil
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Primary BD Amount Per Pupil
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007056'
+    name: IDACI Secondary BD Amount per Pupil
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Secondary BD Amount per Pupil
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007057'
+    name: IDACI Primary BD Number on Roll
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Primary BD Number on Roll
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007058'
+    name: IDACI Secondary BD Number on Roll
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Secondary BD Number on Roll
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007059'
+    name: IDACI BD Subtotal
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI BD Subtotal
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007060'
+    name: IDACI BD Primary Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI BD Primary Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007061'
+    name: IDACI BD Secondary Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI BD Secondary Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007062'
+    name: IDACI Primary BC Amount Per Pupil
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Primary BC Amount Per Pupil
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007063'
+    name: IDACI Secondary BC Amount per Pupil
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Secondary BC Amount per Pupil
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007064'
+    name: IDACI Primary BC Number on Roll
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Primary BC Number on Roll
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007065'
+    name: IDACI Secondary BC Number on Roll
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Secondary BC Number on Roll
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007066'
+    name: IDACI BC Subtotal
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI BC Subtotal
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007067'
+    name: IDACI BC Primary Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI BC Primary Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+  - id: '1007068'
+    name: IDACI BC Secondary Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI BC Secondary Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007069'
+    name: IDACI Primary BB Amount Per Pupil
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Primary BB Amount Per Pupil
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007070'
+    name: IDACI Secondary BB Amount per Pupil
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Secondary BB Amount per Pupil
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007071'
+    name: IDACI Primary BB Number on Roll
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Primary BB Number on Roll
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+  - id: '1007072'
+    name: IDACI Secondary BB Number on Roll
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Secondary BB Number on Roll
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007073'
+    name: IDACI BB Subtotal
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI BB Subtotal
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007074'
+    name: IDACI BB Primary Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI BB Primary Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007075'
+    name: IDACI BB Secondary Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI BB Secondary Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007076'
+    name: IDACI Primary BA Amount Per Pupil
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Primary BA Amount Per Pupil
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007077'
+    name: IDACI Secondary BA Amount per Pupil
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Secondary BA Amount per Pupil
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007078'
+    name: IDACI Primary BA Number on Roll
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Primary BA Number on Roll
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007079'
+    name: IDACI Secondary BA Number on Roll
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Secondary BA Number on Roll
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007080'
+    name: IDACI BA Subtotal
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI BA Subtotal
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007081'
+    name: IDACI BA Primary Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI BA Primary Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007082'
+    name: IDACI BA Secondary Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI BA Secondary Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '1007083'
+    name: Deprivation Total
+    identifierFieldType:  
+    matchExpression: 
+    description: Deprivation Total
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+  - id: '1007084'
+    name: Deprivation Proportion
+    identifierFieldType:  
+    matchExpression: 
+    description: Deprivation Proportion
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007085'
+    name: Looked After Children Amount Per Pupil
+    identifierFieldType:  
+    matchExpression: 
+    description: Looked After Children Amount Per Pupil
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007086'
+    name: Looked After Children Number On Roll
+    identifierFieldType:  
+    matchExpression: 
+    description: Looked After Children Number On Roll
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007087'
+    name: Looked After Children Subtotal
+    identifierFieldType:  
+    matchExpression: 
+    description: Looked After Children Subtotal
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+  - id: '1007088'
+    name: Looked After Children Proportion
+    identifierFieldType:  
+    matchExpression: 
+    description: Looked After Children Proportion
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007089'
+    name: Looked After Children Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: Looked After Children Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007090'
+    name: EAL Primary 1/2/3/NA
+    identifierFieldType:  
+    matchExpression: 
+    description: EAL Primary 1/2/3/NA
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007091'
+    name: EAL Primary Amount Per Pupil
+    identifierFieldType:  
+    matchExpression: 
+    description: EAL Primary Amount Per Pupil
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007092'
+    name: EAL Primary Number On Roll
+    identifierFieldType:  
+    matchExpression: 
+    description: EAL Primary Number On Roll
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007093'
+    name: EAL Primary Subtotal
+    identifierFieldType:  
+    matchExpression: 
+    description: EAL Primary Subtotal
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007094'
+    name: EAL Primary Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: EAL Primary Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007095'
+    name: EAL Secondary 1/2/3/NA
+    identifierFieldType:  
+    matchExpression: 
+    description: EAL Secondary 1/2/3/NA
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007096'
+    name: EAL Secondary Amount Per Pupil
+    identifierFieldType:  
+    matchExpression: 
+    description: EAL Secondary Amount Per Pupil
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007097'
+    name: EAL Secondary Number On Roll
+    identifierFieldType:  
+    matchExpression: 
+    description: EAL Secondary Number On Roll
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007098'
+    name: EAL Secondary Subtotal
+    identifierFieldType:  
+    matchExpression: 
+    description: EAL Secondary Subtotal
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007099'
+    name: EAL Secondary Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: EAL Secondary Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007100'
+    name: EAL Proportion
+    identifierFieldType:  
+    matchExpression: 
+    description: EAL Proportion
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007101'
+    name: Mobility Primary Amount Per Pupil
+    identifierFieldType:  
+    matchExpression: 
+    description: Mobility Primary Amount Per Pupil
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007102'
+    name: Mobility Secondary Amount Per Pupil
+    identifierFieldType:  
+    matchExpression: 
+    description: Mobility Secondary Amount Per Pupil
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007103'
+    name: Mobility Primary Number On Roll
+    identifierFieldType:  
+    matchExpression: 
+    description: Mobility Primary Number On Roll
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007104'
+    name: Mobility Secondary Number On Roll
+    identifierFieldType:  
+    matchExpression: 
+    description: Mobility Secondary Number On Roll
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007105'
+    name: Mobility Subtotal
+    identifierFieldType:  
+    matchExpression: 
+    description: Mobility Subtotal
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007106'
+    name: Mobility Proportion
+    identifierFieldType:  
+    matchExpression: 
+    description: Mobility Proportion
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+  - id: '1007107'
+    name: Mobility Primary Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: Mobility Primary Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007108'
+    name: Mobility Secondary Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: Mobility Secondary Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007109'
+    name: LAC EAL Mobility Total
+    identifierFieldType:  
+    matchExpression: 
+    description: LAC EAL Mobility Total
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007110'
+    name: Prior Attainment Low Attainment % new EFSP Desc
+    identifierFieldType:  
+    matchExpression: 
+    description: Prior Attainment Low Attainment % new EFSP Desc
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+  - id: '1007111'
+    name: Prior Attainment Primary 73/78/NA
+    identifierFieldType:  
+    matchExpression: 
+    description: Prior Attainment Primary 73/78/NA
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007112'
+    name: Prior Attainment Primary new EFSP Weighting
+    identifierFieldType:  
+    matchExpression: 
+    description: Prior Attainment Primary new EFSP Weighting
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007113'
+    name: Prior Attainment Primary Amount Per Pupil
+    identifierFieldType:  
+    matchExpression: 
+    description: Prior Attainment Primary Amount Per Pupil
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007114'
+    name: Prior Attainment % of eligible Y1-5
+    identifierFieldType:  
+    matchExpression: 
+    description: Prior Attainment % of eligible Y1-5
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007115'
+    name: Prior Attainment % of eligible Y6
+    identifierFieldType:  
+    matchExpression: 
+    description: Prior Attainment % of eligible Y6
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007116'
+    name: Prior Attainment eligible of Number On Roll Primary
+    identifierFieldType:  
+    matchExpression: 
+    description: Prior Attainment eligible of Number On Roll Primary
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007117'
+    name: Prior Attainment Primary Subtotal
+    identifierFieldType:  
+    matchExpression: 
+    description: Prior Attainment Primary Subtotal
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1007118'
+    name: Prior Attainment Primary Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: Prior Attainment Primary Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007119'
+    name: Secondary low attainment (year 7) weighting
+    identifierFieldType:  
+    matchExpression: 
+    description: Secondary low attainment (year 7) weighting
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007120'
+    name: Secondary low attainment (year 8) weighting
+    identifierFieldType:  
+    matchExpression: 
+    description: Secondary low attainment (year 8) weighting
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007121'
+    name: Prior Attainment Secondary Amount Per Pupil
+    identifierFieldType:  
+    matchExpression: 
+    description: Prior Attainment Secondary Amount Per Pupil
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007122'
+    name: Prior Attainment % of eligible Y7
+    identifierFieldType:  
+    matchExpression: 
+    description: Prior Attainment % of eligible Y7
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007123'
+    name: Prior Attainment % of eligible Y8
+    identifierFieldType:  
+    matchExpression: 
+    description: Prior Attainment % of eligible Y8
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:  
+  - id: '1007124'
+    name: Prior Attainment % of eligible Y9-11
+    identifierFieldType:  
+    matchExpression: 
+    description: Prior Attainment % of eligible Y9-11
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007125'
+    name: Prior Attainment Secondary Number On Roll
+    identifierFieldType:  
+    matchExpression: 
+    description: Prior Attainment Secondary Number On Roll
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:      
+  - id: '1007126'
+    name: Prior Attainment Secondary Subtotal
+    identifierFieldType:  
+    matchExpression: 
+    description: Prior Attainment Secondary Subtotal
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007127'
+    name: Prior Attainment Secondary Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: Prior Attainment Secondary Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007128'
+    name: Prior Attainment Total
+    identifierFieldType:  
+    matchExpression: 
+    description: Prior Attainment Total
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007129'
+    name: Prior Attainment Proportion
+    identifierFieldType:  
+    matchExpression: 
+    description: Prior Attainment Proportion
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007130'
+    name: Primary Lump Sum
+    identifierFieldType:  
+    matchExpression: 
+    description: Primary Lump Sum
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007131'
+    name: Secondary Lump Sum
+    identifierFieldType:  
+    matchExpression: 
+    description: Secondary Lump Sum
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:      
+  - id: '1007132'
+    name: Total Lump Sum
+    identifierFieldType:  
+    matchExpression: 
+    description: Total Lump Sum
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007133'
+    name: Lump Sum Proportion
+    identifierFieldType:  
+    matchExpression: 
+    description: Lump Sum Proportion
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007134'
+    name: Primary Lump Sum Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: Primary Lump Sum Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:      
+  - id: '1007135'
+    name: Secondary Lump Sum Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: Secondary Lump Sum Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007136'
+    name: Sparsity Primary Lump Sum
+    identifierFieldType:  
+    matchExpression: 
+    description: Sparsity Primary Lump Sum
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:          
+  - id: '1007137'
+    name: Sparsity Secondary Lump Sum
+    identifierFieldType:  
+    matchExpression: 
+    description: Sparsity Secondary Lump Sum
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007138'
+    name: Sparsity Middle School Lump Sum
+    identifierFieldType:  
+    matchExpression: 
+    description: Sparsity Middle School Lump Sum
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007139'
+    name: Sparsity All-Through Lump Sum
+    identifierFieldType:  
+    matchExpression: 
+    description: Sparsity All-Through Lump Sum
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007140'
+    name: Sparsity Lump SumTotal
+    identifierFieldType:  
+    matchExpression: 
+    description: Sparsity Lump SumTotal
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007141'
+    name: Sparsity Proportion
+    identifierFieldType:  
+    matchExpression: 
+    description: Sparsity Proportion
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:      
+  - id: '1007142'
+    name: Primary Sparsity Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: Primary Sparsity Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007143'
+    name: Secondary Sparsity Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: Secondary Sparsity Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007144'
+    name: Primary Distance Threshold
+    identifierFieldType:  
+    matchExpression: 
+    description: Primary Distance Threshold
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:      
+  - id: '1007145'
+    name: Secondary Distance Threshold
+    identifierFieldType:  
+    matchExpression: 
+    description: Secondary Distance Threshold
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007146'
+    name: Middle School Distance Threshold
+    identifierFieldType:  
+    matchExpression: 
+    description: Middle School Distance Threshold
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:         
+  - id: '1007147'
+    name: All-Through Distance Threshold
+    identifierFieldType:  
+    matchExpression: 
+    description: All-Through Distance Threshold
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007148'
+    name: Primary pupil number average year group threshold
+    identifierFieldType:  
+    matchExpression: 
+    description: Primary pupil number average year group threshold
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007149'
+    name: Secondary pupil number average year group threshold
+    identifierFieldType:  
+    matchExpression: 
+    description: Secondary pupil number average year group threshold
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007150'
+    name: Middle School pupil number average year group threshold
+    identifierFieldType:  
+    matchExpression: 
+    description: Middle School pupil number average year group threshold
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007151'
+    name: All-Through pupil number average year group threshold
+    identifierFieldType:  
+    matchExpression: 
+    description: All-Through pupil number average year group threshold
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:      
+  - id: '1007152'
+    name: Fixed or tapered sparsity primary lump sum
+    identifierFieldType:  
+    matchExpression: 
+    description: Fixed or tapered sparsity primary lump sum
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007153'
+    name: Fixed or tapered sparsity secondary lump sum
+    identifierFieldType:  
+    matchExpression: 
+    description: Fixed or tapered sparsity secondary lump sum
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007154'
+    name: Fixed or tapered sparsity middle school lump sum
+    identifierFieldType:  
+    matchExpression: 
+    description: Fixed or tapered sparsity middle school lump sum
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:      
+  - id: '1007155'
+    name: Fixed or tapered sparsity all-through lump sum
+    identifierFieldType:  
+    matchExpression: 
+    description: Fixed or tapered sparsity all-through lump sum
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007156'
+    name: Fringe Payments Total
+    identifierFieldType:  
+    matchExpression: 
+    description: Fringe Payments Total
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:          
+  - id: '1007157'
+    name: Fringe Payments Proportion
+    identifierFieldType:  
+    matchExpression: 
+    description: Fringe Payments Proportion
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007158'
+    name: Split Sites Total
+    identifierFieldType:  
+    matchExpression: 
+    description: Split Sites Total
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007159'
+    name: Split Sites Proportion
+    identifierFieldType:  
+    matchExpression: 
+    description: Split Sites Proportion
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007160'
+    name: Split Sites Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: Split Sites Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007161'
+    name: Rates Total
+    identifierFieldType:  
+    matchExpression: 
+    description: Rates Total
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:      
+  - id: '1007162'
+    name: Rates Proportion
+    identifierFieldType:  
+    matchExpression: 
+    description: Rates Proportion
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007163'
+    name: Rates Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: Rates Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007164'
+    name: PFI Funding Total
+    identifierFieldType:  
+    matchExpression: 
+    description: PFI Funding Total
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:      
+  - id: '1007165'
+    name: PFI Funding Proportion
+    identifierFieldType:  
+    matchExpression: 
+    description: PFI Funding Proportion
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007166'
+    name: PFI Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: PFI Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:            
+  - id: '1007167'
+    name: Additional lump sum for schools amalgamated during FY17-18
+    identifierFieldType:  
+    matchExpression: 
+    description: Additional lump sum for schools amalgamated during FY17-18
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007168'
+    name: Exceptional Circumstance 1 Total
+    identifierFieldType:  
+    matchExpression: 
+    description: Exceptional Circumstance 1 Total
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007169'
+    name: Exceptional Circumstance 1 Proportion
+    identifierFieldType:  
+    matchExpression: 
+    description: Exceptional Circumstance 1 Proportion
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007170'
+    name: Exceptional Circumstance 1 Primary Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: Exceptional Circumstance 1 Primary Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007171'
+    name: Exceptional Circumstance 1 Secondary Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: Exceptional Circumstance 1 Secondary Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:      
+  - id: '1007172'
+    name: Additional sparsity lump sum for small schools
+    identifierFieldType:  
+    matchExpression: 
+    description: Additional sparsity lump sum for small schools
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007173'
+    name: Exceptional Circumstance 2 Total
+    identifierFieldType:  
+    matchExpression: 
+    description: Exceptional Circumstance 2 Total
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007174'
+    name: Exceptional Circumstance 2 Proportion
+    identifierFieldType:  
+    matchExpression: 
+    description: Exceptional Circumstance 2 Proportion
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:      
+  - id: '1007175'
+    name: Exceptional Circumstance 2 Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: Exceptional Circumstance 2 Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007176'
+    name: Additional funding under the minimum per pupil level of funding factor
+    identifierFieldType:  
+    matchExpression: 
+    description: Additional funding under the minimum per pupil level of funding factor
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:         
+  - id: '1007177'
+    name: Exceptional Circumstance 3 Total
+    identifierFieldType:  
+    matchExpression: 
+    description: Exceptional Circumstance 3 Total
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007178'
+    name: Exceptional Circumstance 3 Proportion
+    identifierFieldType:  
+    matchExpression: 
+    description: Exceptional Circumstance 3 Proportion
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007179'
+    name: Exceptional Circumstance 3 Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: Exceptional Circumstance 3 Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007180'
+    name: Exceptional Circumstance 4
+    identifierFieldType:  
+    matchExpression: 
+    description: Exceptional Circumstance 4
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007181'
+    name: Exceptional Circumstance 4 Total
+    identifierFieldType:  
+    matchExpression: 
+    description: Exceptional Circumstance 4 Total
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:      
+  - id: '1007182'
+    name: Exceptional Circumstance 4 Proportion
+    identifierFieldType:  
+    matchExpression: 
+    description: Exceptional Circumstance 4 Proportion
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007183'
+    name: Exceptional Circumstance 4 Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: Exceptional Circumstance 4 Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007184'
+    name: Exceptional Circumstance 5
+    identifierFieldType:  
+    matchExpression: 
+    description: Exceptional Circumstance 5
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:      
+  - id: '1007185'
+    name: Exceptional Circumstance 5 Total
+    identifierFieldType:  
+    matchExpression: 
+    description: Exceptional Circumstance 5 Total
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007186'
+    name: Exceptional Circumstance 5 Proportion
+    identifierFieldType:  
+    matchExpression: 
+    description: Exceptional Circumstance 5 Proportion
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:          
+  - id: '1007187'
+    name: Exceptional Circumstance 5 Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: Exceptional Circumstance 5 Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007188'
+    name: Exceptional Circumstance 6
+    identifierFieldType:  
+    matchExpression: 
+    description: Exceptional Circumstance 6
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007189'
+    name: Exceptional Circumstance 6 Total
+    identifierFieldType:  
+    matchExpression: 
+    description: Exceptional Circumstance 6 Total
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007190'
+    name: Exceptional Circumstance 6 Proportion
+    identifierFieldType:  
+    matchExpression: 
+    description: Exceptional Circumstance 6 Proportion
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007191'
+    name: Exceptional Circumstance 6 Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: Exceptional Circumstance 6 Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:      
+  - id: '1007192'
+    name: Exceptional Circumstance 7
+    identifierFieldType:  
+    matchExpression: 
+    description: Exceptional Circumstance 7
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007193'
+    name: Exceptional Circumstance 7 Total
+    identifierFieldType:  
+    matchExpression: 
+    description: Exceptional Circumstance 7 Total
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007194'
+    name: Exceptional Circumstance 7 Proportion
+    identifierFieldType:  
+    matchExpression: 
+    description: Exceptional Circumstance 7 Proportion
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:      
+  - id: '1007195'
+    name: Exceptional Circumstance 7 Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: Exceptional Circumstance 7 Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007196'
+    name: Additional funding to meet minimum per pupil funding level
+    identifierFieldType:  
+    matchExpression: 
+    description: Additional funding to meet minimum per pupil funding level
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:         
+  - id: '1007197'
+    name: Total Funding for Schools Block Formula (excluding MFG Funding Total) (£)
+    identifierFieldType:  
+    matchExpression: 
+    description: Total Funding for Schools Block Formula (excluding MFG Funding Total) (£)
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007198'
+    name: Total Funding for Schools Block Formula Excluding MFG Proportion
+    identifierFieldType:  
+    matchExpression: 
+    description: Total Funding for Schools Block Formula Excluding MFG Proportion
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007199'
+    name: Total Funding for Schools Block Formula Excluding MFG Notional SEN
+    identifierFieldType:  
+    matchExpression: 
+    description: Total Funding for Schools Block Formula Excluding MFG Notional SEN
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007200'
+    name: Local MFG rate
+    identifierFieldType:  
+    matchExpression: 
+    description: Local MFG rate
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007201'
+    name: Minimum Funding Guarantee
+    identifierFieldType:  
+    matchExpression: 
+    description: Minimum Funding Guarantee
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:      
+  - id: '1007202'
+    name: Applying Capping and Scaling Factors?
+    identifierFieldType:  
+    matchExpression: 
+    description: Applying Capping and Scaling Factors?
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007203'
+    name: Capping Factor (%)
+    identifierFieldType:  
+    matchExpression: 
+    description: Capping Factor (%)
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007204'
+    name: Scaling Factor (%)
+    identifierFieldType:  
+    matchExpression: 
+    description: Scaling Factor (%)
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:      
+  - id: '1007205'
+    name: Total deduction if capping and scaling factors are applied 
+    identifierFieldType:  
+    matchExpression: 
+    description: Total deduction if capping and scaling factors are applied 
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007206'
+    name: MFG Net total Funding (MFG + deduction from capping and scaling)
+    identifierFieldType:  
+    matchExpression: 
+    description: MFG Net total Funding (MFG + deduction from capping and scaling)
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:          
+  - id: '1007207'
+    name: MFG Net Total Funding Proportion
+    identifierFieldType:  
+    matchExpression: 
+    description: MFG Net Total Funding Proportion
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007208'
+    name: High Needs Threshold
+    identifierFieldType:  
+    matchExpression: 
+    description: High Needs Threshold
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007209'
+    name: Additional funding from the high needs budget
+    identifierFieldType:  
+    matchExpression: 
+    description: Additional funding from the high needs budget
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007210'
+    name: Growth Fund
+    identifierFieldType:  
+    matchExpression: 
+    description: Growth Fund
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007211'
+    name: Falling Rolls Fund
+    identifierFieldType:  
+    matchExpression: 
+    description: Falling Rolls Fund
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:      
+  - id: '1007212'
+    name: Total Funding for Schools Block Formula
+    identifierFieldType:  
+    matchExpression: 
+    description: Total Funding for Schools Block Formula
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007213'
+    name: Percentage Distributed through Basic Entitlement
+    identifierFieldType:  
+    matchExpression: 
+    description: Percentage Distributed through Basic Entitlement
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007214'
+    name: Percentage Pupil Led Funding
+    identifierFieldType:  
+    matchExpression: 
+    description: Percentage Pupil Led Funding
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:      
+  - id: '1007215'
+    name: Primary Ratio
+    identifierFieldType:  
+    matchExpression: 
+    description: Primary Ratio
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007216'
+    name: Secondary Ratio
+    identifierFieldType:  
+    matchExpression: 
+    description: Secondary Ratio
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:  
+  - id: '1007217'
+    name: Total funding for schools block formula contains funding from outside of the 2018-19 Schools Block allocation?
+    identifierFieldType:  
+    matchExpression: 
+    description: Total funding for schools block formula contains funding from outside of the 2018-19 Schools Block allocation?
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007218'
+    name: 1718 Technical adjustments relating to infrastructure change
+    identifierFieldType:  
+    matchExpression: 
+    description: 1718 Technical adjustments relating to infrastructure change
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007219'
+    name: 17-18 per-pupil technical adjustments
+    identifierFieldType:  
+    matchExpression: 
+    description: 17-18 per-pupil technical adjustments
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1007220'
+    name: 18-19 per-pupil technical adjustments
+    identifierFieldType:  
+    matchExpression: 
+    description: 18-19 per-pupil technical adjustments
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1007221'
+    name: Alternative gains cap used? 
+    identifierFieldType:  
+    matchExpression: 
+    description: Alternative gains cap used? 
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:      
+  - id: '1007222'
+    name: NFF minimum funding level used?
+    identifierFieldType:  
+    matchExpression: 
+    description: NFF minimum funding level used?
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:          
+  - id: '1007223'
+    name: Authority
+    identifierFieldType:  Authority
+    matchExpression: 
+    description: Authority
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:          
+id: '1006999'
+name: APT Proforma LA

@@ -1,0 +1,18 @@
+academicYear:
+  id: 1718
+  name: 1718
+fundingStream:
+  id: YPLRJ
+  name: 19+ continuing learners (excluding high cost)
+description: TODO - add description for YP 201718 19+ continuing learners (excluding high cost)
+policies:
+- description: TODO - add description for 19 continuing learners funding
+  calculations:
+  - description: TODO - add description for F1_24 19 continuing learners funding
+    allocationLine:
+      id: YPJ01
+      name: 19+ continuing Lnrs programme funding
+    name: F1_24 19 continuing learners funding
+  subPolicies: []
+  name: 19 continuing learners funding
+name: YP 201718 19+ continuing learners (excluding high cost)

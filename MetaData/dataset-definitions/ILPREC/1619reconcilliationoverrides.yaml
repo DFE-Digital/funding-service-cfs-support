@@ -1,0 +1,523 @@
+description: This dataset covers reconciliation overrides
+fundingStreamId: ILPREC
+version: '1'
+tableDefinitions:
+- id: '1784201'
+  name: 16-19 Reconciliation Overrides
+  description: This dataset covers reconciliation overrides
+  fieldDefinitions:
+  - id: '1784002'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '1784203'
+    name: Growth Jan Current Year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Paid Growth Override
+  - id: '1784204'
+    name: Growth Feb Current Year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Paid Growth Override
+  - id: '1784205'
+    name: Growth March Current Year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Paid Growth Override
+  - id: '1784206'
+    name: Growth April Current Year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Paid Growth Override
+  - id: '1784207'
+    name: Growth May Current Year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Paid Growth Override
+  - id: '1784208'
+    name: Growth June Current Year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Paid Growth Override
+  - id: '1784209'
+    name: Growth July Current Year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Paid Growth Override
+  - id: '1784210'
+    name: Growth Aug Current Year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Paid Growth Override
+  - id: '1784211'
+    name: Growth Sept Current Year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Paid Growth Override
+  - id: '1784212'
+    name: Growth Oct Current Year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Paid Growth Override
+  - id: '1784213'
+    name: Growth Nov Current Year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Paid Growth Override
+  - id: '1784214'
+    name: Growth Dec Current Year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Paid Growth Override
+  - id: '1784215'
+    name: Growth Jan Next Year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Paid Growth Override
+  - id: '1784216'
+    name: Growth Feb Next Year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Paid Growth Override
+  - id: '1784217'
+    name: Growth Mar Next Year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Paid Growth Override
+  - id: '1784218'
+    name: Clawback Jan Current Year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Clawback Override
+  - id: '1784219'
+    name: Clawback Feb Current Year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Clawback Override
+  - id: '1784220'
+    name: Clawback March Current Year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Clawback Override
+  - id: '1784221'
+    name: Clawback April Current Year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Clawback Override
+  - id: '1784222'
+    name: Clawback May Current Year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Clawback Override
+  - id: '1784223'
+    name: Clawback June Current Year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Clawback Override
+  - id: '1784224'
+    name: Clawback July Current Year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Clawback Override
+  - id: '1784225'
+    name: Clawback Aug Current Year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Clawback Override
+  - id: '1784226'
+    name: Clawback Sept Current Year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Clawback Override
+  - id: '1784227'
+    name: Clawback Oct Current Year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Clawback Override
+  - id: '1784228'
+    name: Clawback Nov Current Year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Clawback Override
+  - id: '1784229'
+    name: Clawback Dec Current Year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Clawback Override
+  - id: '1784230'
+    name: Clawback Jan Next Year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Clawback Override
+  - id: '1784231'
+    name: Clawback Feb Next Year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Clawback Override
+  - id: '1784232'
+    name: Clawback March Next Year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Clawback Override
+  - id: '1784233'
+    name: Total Payment Adjustment Clawback In Year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Payment override
+  - id: '1784234'
+    name: Total Payment Adjustment Growth In Year
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Payment override
+  - id: '1784235'
+    name: Comment Payment Adjustment In Year
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Payment override
+  - id: '1784236'
+    name: Post R14 Adjustment Reason
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Post R14 Adjustment Reason
+  - id: '1784237'
+    name: Adjustment 1 Clawback
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment 1 Clawback
+  - id: '1784238'
+    name: Adjustment 1 Growth
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment 1 Growth
+  - id: '1784239'
+    name: Post R14 Adjustment 1 Month
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Month of adjustment
+  - id: '1784240'
+    name: Post R14 Adjustment 1 Year
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Year of adjustment
+  - id: '1784241'
+    name: Adjustment 2 Clawback
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment 2 Clawback
+  - id: '1784242'
+    name: Adjustment 2 Growth
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment 2 Growth
+  - id: '1784243'
+    name: Post R14 Adjustment 2 Month
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Month of adjustment 2
+  - id: '1784244'
+    name: Post R14 Adjustment 2 Year
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Year of adjustment 2
+  - id: '1784245'
+    name: Adjustment 3 Clawback
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment 3 Clawback
+  - id: '1784246'
+    name: Adjustment 3 Growth
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment 3 Growth
+  - id: '1784247'
+    name: Post R14 Adjustment 3 Month
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Month of adjustment 3
+  - id: '1784248'
+    name: Post R14 Adjustment 3 Year
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Year of adjustment 3
+  - id: '1784249'
+    name: Adjustment 4 Clawback
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment 4 Clawback
+  - id: '1784250'
+    name: Adjustment 4 Growth
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment 4 Growth
+  - id: '1784251'
+    name: Post R14 Adjustment 4 Month
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Month of adjustment 4
+  - id: '1784252'
+    name: Post R14 Adjustment 4 Year
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Year of adjustment 4
+id: '1784200'
+name: 16-19 Reconciliation Overrides
+validateProviders: Yes
+validateProvidersByYearRange: 2
+converterEligible: No

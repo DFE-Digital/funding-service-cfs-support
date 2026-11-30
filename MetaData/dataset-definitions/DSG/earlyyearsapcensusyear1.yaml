@@ -1,0 +1,73 @@
+description: Early Years AP Census Data Year 1
+fundingStreamId: DSG
+version: '1'
+tableDefinitions:
+- id: '0001100'
+  name: Early Years AP Census Year 1												
+  description: Early Years AP Census Data Year 1
+  fieldDefinitions:
+  - id: '0001103'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    description: UKPRN
+    type: Integer
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001104'
+    name: AP Universal Entitlement 2YO
+    identifierFieldType:
+    matchExpression: 
+    description: Alternative Provision Universal Entitlement 2 Year Olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001105'
+    name: AP Universal Entitlement 3YO
+    identifierFieldType:
+    matchExpression: 
+    description: Alternative Provision Universal Entitlement 3 Year Olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001106'
+    name: AP Universal Entitlement Rising 4
+    identifierFieldType:
+    matchExpression: 
+    description: Alternative Provision Universal Entitlement Rising 4 Year Olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001107'
+    name: AP Pupil Premium 3YO
+    identifierFieldType:
+    matchExpression: 
+    description: Alternative Provision Pupil Premium 3 Year Olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch:
+  - id: '0001108'
+    name: AP Pupil Premium Rising 4
+    identifierFieldType:
+    matchExpression: 
+    description: Alternative Provision Pupil Premium Rising 4 Year Olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+id: '0001099'
+name: Early Years AP Census Year 1
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: No

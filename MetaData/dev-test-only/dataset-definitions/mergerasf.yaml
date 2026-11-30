@@ -1,0 +1,123 @@
+description: Further data to support additional calcs for Adult Skills Fund funding lines including Tailored learning and Rate Changes.
+fundingStreamId: ASF
+version: '1'
+tableDefinitions:
+- id: '3860101'
+  name: Additional Allocations Data for Merger
+  description: Further data to support additional calcs for Adult Skills Fund funding lines including Tailored learning and Rate Changes.
+  fieldDefinitions:
+  - id: '3860102'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '3860103'
+    name: Provider Name
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3860104'
+    name: Trust UKPRN
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3860105'
+    name: EffectiveDate
+    identifierFieldType: 
+    matchExpression: 
+    type: DateTime
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3860106'
+    name: Trust Name
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3860107'
+    name: New UKPRN
+    identifierFieldType:
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3860108'
+    name: Reason
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3860109'
+    name: Notes
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3860110'
+    name: SourceFile
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3860111'
+    name: CreatedBy
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3860112'
+    name: CreatedDate
+    identifierFieldType: 
+    matchExpression: 
+    type: DateTime
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+id: '3860100'
+name: Additional Allocations Data for Merger
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: No

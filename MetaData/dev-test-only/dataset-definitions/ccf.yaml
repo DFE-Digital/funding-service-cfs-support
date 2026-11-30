@@ -1,0 +1,51 @@
+description: NFF College Collaboration Fund
+fundingStreamId: CCF
+tableDefinitions:
+- id: '1789961'
+  name: NFF College Collaboration Fund
+  description: NFF College Collaboration Fund
+  fieldDefinitions:
+  - id: '1789962'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Unique reference number
+  - id: '1789963'
+    name: UPIN
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1789964'
+    name: Provider Name
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1789965'
+    name: Total Allocation
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+id: '1789960'
+name: NFF College Collaboration Fund
+validateProviders: No
+validateProvidersByYearRange: 0

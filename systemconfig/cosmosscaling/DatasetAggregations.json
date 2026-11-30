@@ -1,0 +1,6 @@
+{
+    "repositoryType": "DatasetAggregations",
+    "baseRequestUnits": 1100,
+    "maxRequestUnits": 50000,
+    "jobRequestUnitConfigs": []
+}

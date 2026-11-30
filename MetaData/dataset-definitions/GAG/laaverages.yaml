@@ -1,0 +1,333 @@
+description: Local authority averages for pupil characteristics data
+fundingStreamId: GAG
+version: '1'
+tableDefinitions:
+- id: '1782301'
+  name: LA Averages
+  description: Local authority averages for pupil characteristics data
+  fieldDefinitions:
+  - id: '1782302'
+    name: LA Number
+    identifierFieldType: LACode
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Local authority reference number
+  - id: '1782303'
+    name: Primary FSM proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Average proportion of Primary pupils eligible for free school meals
+  - id: '1782304'
+    name: Primary Ever 6 proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Average proportion of Primary pupils eligible for free school meals in any of the previous 6 school census
+  - id: '1782305'
+    name: Secondary FSM proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Average proportion of Secondary pupils eligible for free school meals
+  - id: '1782306'
+    name: Secondary Ever 6 proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Average proportion of Secondary pupils eligible for free school meals in any of the previous 6 school census
+  - id: '1782307'
+    name: Primary IDACI band G proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Average proportion of Primary pupils with an IDACI score less than 0.2
+  - id: '1782308'
+    name: Primary IDACI band F proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Average proportion of Primary pupils with an IDACI score between 0.2 and 0.25
+  - id: '1782309'
+    name: Primary IDACI band E proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Average proportion of Primary pupils with an IDACI score between 0.25 and 0.3
+  - id: '1782310'
+    name: Primary IDACi band D proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Average proportion of Primary pupils with an IDACI score between 0.3 and 0.35
+  - id: '1782311'
+    name: Primary IDACI band C proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Average proportion of Primary pupils with an IDACI score between 0.35 and 0.4
+  - id: '1782312'
+    name: Primary IDACI band B proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Average proportion of Primary pupils with an IDACI score between 0.4 and 0.5
+  - id: '1782313'
+    name: Primary IDACI band A proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Average proportion of Primary pupils with an IDACI score between 0.5 and 1
+  - id: '1782314'
+    name: Secondary IDACI band G proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Average proportion of Secondary pupils with an IDACI score less than 0.2
+  - id: '1782315'
+    name: Secondary IDACI band F proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Average proportion of Secondary pupils with an IDACI score between 0.2 and 0.25
+  - id: '1782316'
+    name: Secondary IDACI band E proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Average proportion of Secondary pupils with an IDACI score between 0.25 and 0.3
+  - id: '1782317'
+    name: Secondary IDACI band D proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Average proportion of Secondary pupils with an IDACI score between 0.3 and 0.35
+  - id: '1782318'
+    name: Secondary IDACI band C proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Average proportion of Secondary pupils with an IDACI score between 0.35 and 0.4
+  - id: '1782319'
+    name: Secondary IDACI band B proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Average proportion of Secondary pupils with an IDACI score between 0.4 and 0.5
+  - id: '1782320'
+    name: Secondary IDACI band A proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Average proportion of Secondary pupils with an IDACI score between 0.5 and 1
+  - id: '1782321'
+    name: Primary EAL 1 proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Average proportion of Primary EAL pupils who have been in the school system for 1 year
+  - id: '1782322'
+    name: Primary EAL 2 proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Average proportion of Primary EAL pupils who have been in the school system for 2 years
+  - id: '1782323'
+    name: Primary EAL 3 proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Average proportion of Primary EAL pupils who have been in the school system for 3 years
+  - id: '1782324'
+    name: Secondary EAL 1 proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Average proportion of Secondary EAL pupils who have been in the school system for 1 year
+  - id: '1782325'
+    name: Secondary EAL 2 proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Average proportion of Secondary EAL pupils who have been in the school system for 2 years
+  - id: '1782326'
+    name: Secondary EAL 3 proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Average proportion of Secondary EAL pupils who have been in the school system for 3 years
+  - id: '1782327'
+    name: Primary low attainment proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Average proportion of Primary pupils with low prior attainment
+  - id: '1782328'
+    name: Secondary Y7 low attainment proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Average proportion of Y7 pupils with low prior attainment
+  - id: '1782329'
+    name: Secondary Y8 low attainment proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Average proportion of Y8 pupils with low prior attainment
+  - id: '1782330'
+    name: Secondary Y9 low attainment proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Average proportion of Y9 pupils with low prior attainment
+  - id: '1782331'
+    name: Secondary Y10 low attainment proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Average proportion of Y10 pupils with low prior attainment
+  - id: '1782332'
+    name: Secondary Y11 low attainment proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Average proportion of Y11 pupils with low prior attainment
+  - id: '1782333'
+    name: Previous Year Area Cost Adjustment
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Local Area Cost Adjustment value for use in calculating Schools Supplementary Grant value
+id: '1782300'
+name: LA Averages
+validateProviders: Yes
+validateProvidersByYearRange: 2
+converterEligible: No

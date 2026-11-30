@@ -1,0 +1,628 @@
+description: Adjusted factors
+tableDefinitions:
+- id: '1209000'
+  name: Adjusted Factors
+  description: Adjusted Factors
+  fieldDefinitions:
+  - id: '1209001'
+    name: UPIN
+    identifierFieldType: UPIN
+    matchExpression: 
+    description: The UPIN identifier for the academy
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:  
+  - id: '1209002'
+    name: URN
+    identifierFieldType:  
+    matchExpression: 
+    description: URN
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1209003'
+    name: LAESTAB
+    identifierFieldType:  
+    matchExpression: 
+    description: Local authority establishement number
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1209004'
+    name: Provider_Name
+    identifierFieldType:  
+    matchExpression: 
+    description: Name of the provider
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '1209005'
+    name: Phase
+    identifierFieldType: 
+    matchExpression: 
+    description: Phase
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1209006'
+    name: Academy Type 
+    identifierFieldType:  
+    matchExpression: 
+    description: Academy Type if applicable
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1209007'
+    name: London Fringe
+    identifierFieldType:  
+    matchExpression: 
+    description: London Fringe
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1209008'
+    name: Number of Primary year groups for middle schools
+    identifierFieldType:  
+    matchExpression: 
+    description: Number of Primary year groups for middle schools
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1209009'
+    name: Number of Secondary year groups for middle schools
+    identifierFieldType:  
+    matchExpression: 
+    description: Number of Secondary year groups for middle schools
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1209010'
+    name: Number of Primary year groups for all schools
+    identifierFieldType:  
+    matchExpression: 
+    description: Number of Primary year groups for all schools
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1209011'
+    name: Number of Secondary year groups for all schools
+    identifierFieldType:  
+    matchExpression: 
+    description: Number of Secondary year groups for all schools
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1209012'
+    name: NOR
+    identifierFieldType:  
+    matchExpression: 
+    description: NOR
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1209013'
+    name: NOR Primary
+    identifierFieldType:  
+    matchExpression: 
+    description: NOR Primary
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1209014'
+    name: NOR Y 1-5 for calculation of the eligible pupils for the primary prior attainment factor ONLY
+    identifierFieldType:  
+    matchExpression: 
+    description: NOR Y 1-5 for calculation of the eligible pupils for the primary prior attainment factor ONLY
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1209015'
+    name: NOR Y6 for calculation of the eligible pupils for the primary prior attainment factor
+    identifierFieldType:  
+    matchExpression: 
+    description: NOR Y6 for calculation of the eligible pupils for the primary prior attainment factor
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1209016'
+    name: NOR Secondary
+    identifierFieldType:  
+    matchExpression: 
+    description: NOR Secondary
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1209017'
+    name: NOR KS3
+    identifierFieldType:  
+    matchExpression: 
+    description: NOR KS3
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1209018'
+    name: NOR KS4
+    identifierFieldType:  
+    matchExpression: 
+    description: NOR KS4
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1209019'
+    name: NOR Y7 for calculation of the eligible pupils for the secondary prior attainment factor ONLY
+    identifierFieldType:  
+    matchExpression: 
+    description: NOR Y7 for calculation of the eligible pupils for the secondary prior attainment factor ONLY
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1209020'
+    name: NOR Y8 for calculation of the eligible pupils for the secondary prior attainment factor ONLY
+    identifierFieldType:  
+    matchExpression: 
+    description: NOR Y8 for calculation of the eligible pupils for the secondary prior attainment factor ONLY
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1209021'
+    name: NOR Y9-11 for calculation of the eligible pupils for the secondary prior attainment factor ONLY
+    identifierFieldType:  
+    matchExpression: 
+    description: NOR Y9-11 for calculation of the eligible pupils for the secondary prior attainment factor ONLY
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1209022'
+    name: Reception Difference
+    identifierFieldType:  
+    matchExpression: 
+    description: Reception Difference
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1209023'
+    name: 18-19 Base NOR 
+    identifierFieldType:  
+    matchExpression: 
+    description: 18-19 Base NOR 
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1209024'
+    name: Average Year Group Size 
+    identifierFieldType:  
+    matchExpression: 
+    description: Average Year Group Size 
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+  - id: '1209025'
+    name: Primary FSM Units
+    identifierFieldType:  
+    matchExpression: 
+    description: Primary FSM Units
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1209026'
+    name: Primary Ever 6 Units
+    identifierFieldType:  
+    matchExpression: 
+    description: Primary Ever 6 Units
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1209027'
+    name: Secondary FSM Units
+    identifierFieldType:  
+    matchExpression: 
+    description: Secondary FSM Units
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1209028'
+    name: Secondary Ever 6 Units
+    identifierFieldType:  
+    matchExpression: 
+    description: Secondary Ever 6 Units
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:  
+  - id: '1209029'
+    name: IDACI Primary Proportion Band G
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Primary Proportion Band G
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1209030'
+    name: IDACI Primary Proportion Band F
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Primary Proportion Band F
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1209031'
+    name: IDACI Primary Proportion Band E
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Primary Proportion Band E
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1209032'
+    name: IDACI Primary Proportion Band D
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Primary Proportion Band D
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1209033'
+    name: IDACI Primary Proportion Band C
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Primary Proportion Band C
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1209034'
+    name: IDACI Primary Proportion Band B
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Primary Proportion Band B
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+  - id: '1209035'
+    name: IDACI Primary Proportion Band A
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Primary Proportion Band A
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1209036'
+    name: IDACI Secondary Proportion Band G
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Secondary Proportion Band G
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1209037'
+    name: IDACI Secondary Proportion Band F
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Secondary Proportion Band F
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1209038'
+    name: IDACI Secondary Proportion Band E
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Secondary Proportion Band E
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1209039'
+    name: IDACI Secondary Proportion Band D
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Secondary Proportion Band D
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1209040'
+    name: IDACI Secondary Proportion Band C
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Secondary Proportion Band C
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1209041'
+    name: IDACI Secondary Proportion Band B
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Secondary Proportion Band B
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1209042'
+    name: IDACI Secondary Proportion Band A
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Secondary Proportion Band A
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1209043'
+    name: EAL 1 Primary Units
+    identifierFieldType:  
+    matchExpression: 
+    description: EAL 1 Primary Units
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1209044'
+    name: EAL 2 Primary Units
+    identifierFieldType:  
+    matchExpression: 
+    description: EAL 2 Primary Units
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1209045'
+    name: EAL 3 Primary Units
+    identifierFieldType:  
+    matchExpression: 
+    description: EAL 3 Primary Units
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+  - id: '1209046'
+    name: EAL 1 Secondary Units
+    identifierFieldType:  
+    matchExpression: 
+    description: EAL 1 Secondary Units
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1209047'
+    name: EAL 2 Secondary Units
+    identifierFieldType:  
+    matchExpression: 
+    description: EAL 2 Secondary Units
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1209048'
+    name: EAL 3 Secondary Units
+    identifierFieldType:  
+    matchExpression: 
+    description: EAL 3 Secondary Units
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1209049'
+    name: LAC X Units
+    identifierFieldType:  
+    matchExpression: 
+    description: LAC X Units
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+  - id: '1209050'
+    name: Low Attainment under new EYFSP Proportion
+    identifierFieldType:  
+    matchExpression: 
+    description: Low Attainment under new EYFSP Proportion
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1209051'
+    name: Low Attainment under old EYFSP Proportion 73
+    identifierFieldType:  
+    matchExpression: 
+    description: Low Attainment under old EYFSP Proportion 73
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1209052'
+    name: Low Attainment under old EYFSP Proportion 78
+    identifierFieldType:  
+    matchExpression: 
+    description: Low Attainment under old EYFSP Proportion 78
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1209053'
+    name: Low attainment total Primary Units
+    identifierFieldType:  
+    matchExpression: 
+    description: Low attainment total Primary Units
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1209054'
+    name: Low Attainment Secondary Units - Y7
+    identifierFieldType:  
+    matchExpression: 
+    description: Low Attainment Secondary Units - Y7
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1209055'
+    name: Low Attainment Secondary Units - Y8
+    identifierFieldType:  
+    matchExpression: 
+    description: Low Attainment Secondary Units - Y8
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1209056'
+    name: Low Attainment Secondary Units - Y9-11
+    identifierFieldType:  
+    matchExpression: 
+    description: Low Attainment Secondary Units - Y9-11
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1209057'
+    name: Low Attainment Secondary Units
+    identifierFieldType:  
+    matchExpression: 
+    description: Low Attainment Secondary Units
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+  - id: '1209058'
+    name: Mobility Primary Units
+    identifierFieldType:  
+    matchExpression: 
+    description: Mobility Primary Units
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1209059'
+    name: Mobility Secondary Units
+    identifierFieldType:  
+    matchExpression: 
+    description: Mobility Secondary Units
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1209060'
+    name: Primary sparsity av Distance to 2nd school miles
+    identifierFieldType:  
+    matchExpression: 
+    description: Primary sparsity av Distance to 2nd school miles
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1209061'
+    name: Secondary sparsity av Distance to 2nd school miles
+    identifierFieldType:  
+    matchExpression: 
+    description: Secondary sparsity av Distance to 2nd school miles
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1209062'
+    name: Sparsity flag
+    identifierFieldType:  
+    matchExpression: 
+    description: Sparsity flag
+    type: string
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:                                                                                               
+id: '1208999'
+name: Adjusted Factors

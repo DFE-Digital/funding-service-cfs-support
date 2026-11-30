@@ -1,0 +1,563 @@
+description: Adjustments by local authority to pupil counts and pupil characteristics data
+fundingStreamId: GAG
+version: '1'
+tableDefinitions:
+- id: '1781901'
+  name: APT Inputs and Adjustments
+  description: Adjustments by local authority to pupil counts and pupil characteristics data
+  fieldDefinitions:
+  - id: '1781902'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Unique reference number
+  - id: '1781903'
+    name: Phase
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to estabslishment phase of education
+  - id: '1781904'
+    name: London Fringe
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to London Fringe uplift multiplier
+  - id: '1781905'
+    name: Number of Primary year groups for all schools
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to number of Primary year groups
+  - id: '1781906'
+    name: Number of Secondary year groups for all schools
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to number of Secondary year groups
+  - id: '1781907'
+    name: NOR
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to total number of pupils on roll
+  - id: '1781908'
+    name: NOR Primary
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to total number of pupils on roll
+  - id: '1781909'
+    name: NOR KS3
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to number of KS3 pupils on roll
+  - id: '1781910'
+    name: NOR KS4
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to number of KS4 pupils on roll
+  - id: '1781911'
+    name: NOR Y7
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to number of year 7 pupils on roll
+  - id: '1781912'
+    name: NOR Y8
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to number of year 8 pupils on roll
+  - id: '1781913'
+    name: NOR Y9
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to number of year 9 pupils on roll
+  - id: '1781914'
+    name: NOR Y10
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to number of year 10 pupils on roll
+  - id: '1781915'
+    name: NOR Y11
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to number of year 11 pupils on roll
+  - id: '1781916'
+    name: Reception Uplift
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to reception uplift number
+  - id: '1781917'
+    name: Primary FSM proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to proportion of Primary pupils eligible for free school meals
+  - id: '1781918'
+    name: Primary Ever 6 proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to proportion of Primary pupils eligible for free school meals at any point in the last 6 years
+  - id: '1781919'
+    name: Secondary FSM proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to proportion of Secondary pupils eligible for free school meals
+  - id: '1781920'
+    name: Secondary Ever 6 proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to proportion of Secondary pupils eligible for free school meals at any point in the last 6 years
+  - id: '1781921'
+    name: Primary IDACI band G proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to proportion of Primary pupils in IDACI band G
+  - id: '1781922'
+    name: Primary IDACI band F proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to proportion of Primary pupils in IDACI band F
+  - id: '1781923'
+    name: Primary IDACI band E proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to proportion of Primary pupils in IDACI band E
+  - id: '1781924'
+    name: Primary IDACI band D proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to proportion of Primary pupils in IDACI band D
+  - id: '1781925'
+    name: Primary IDACI band C proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to proportion of Primary pupils in IDACI band C
+  - id: '1781926'
+    name: Primary IDACI band B proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to proportion of Primary pupils in IDACI band B
+  - id: '1781927'
+    name: Primary IDACI band A proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to proportion of Primary pupils in IDACI band A
+  - id: '1781928'
+    name: Secondary IDACI band G proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to proportion of Secondary pupils in IDACI band G
+  - id: '1781929'
+    name: Secondary IDACI band F proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to proportion of Secondary pupils in IDACI band F
+  - id: '1781930'
+    name: Secondary IDACI band E proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to proportion of Secondary pupils in IDACI band E
+  - id: '1781931'
+    name: Secondary IDACI band D proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to proportion of Secondary pupils in IDACI band D
+  - id: '1781932'
+    name: Secondary IDACI band C proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to proportion of Secondary pupils in IDACI band C
+  - id: '1781933'
+    name: Secondary IDACI band B proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to proportion of Secondary pupils in IDACI band B
+  - id: '1781934'
+    name: Secondary IDACI band A proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to proportion of Secondary pupils in IDACI band A
+  - id: '1781935'
+    name: Primary EAL 1 proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to proportion of Primary pupils with English as an additional language in the school system for 1 year
+  - id: '1781936'
+    name: Primary EAL 2 proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to proportion of Primary pupils with English as an additional language in the school system for 2 years
+  - id: '1781937'
+    name: Primary EAL 3 proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to proportion of Primary pupils with English as an additional language in the school system for 3 years
+  - id: '1781938'
+    name: Secondary EAL 1 proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to proportion of Secondary pupils with English as an additional language in the school system for 1 year
+  - id: '1781939'
+    name: Secondary EAL 2 proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to proportion of Secondary pupils with English as an additional language in the school system for 2 years
+  - id: '1781940'
+    name: Secondary EAL 3 proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to proportion of Secondary pupils with English as an additional language in the school system for 3 years
+  - id: '1781941'
+    name: LAC X proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to proportion of children recorded as looked after for one day or more as at 31 March
+  - id: '1781942'
+    name: Low attainment under new EYFSP proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to proportion of pupils in years 1 to 6 who did not achieve a good level of development under the new EYFSP
+  - id: '1781943'
+    name: Secondary Y7 low attainment proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to proportion of pupils in year 7 recorded as below the expected standards on their key stage 2 tests
+  - id: '1781944'
+    name: Secondary Y8 low attainment proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to proportion of pupils in year 8 recorded as below the expected standards on their key stage 2 tests
+  - id: '1781945'
+    name: Secondary Y9 low attainment proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to proportion of pupils in year 9 recorded as below the expected standards on their key stage 2 tests
+  - id: '1781946'
+    name: Secondary Y10 low attainment proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to proportion of pupils in year 10 recorded as below the expected standards on their key stage 2 tests
+  - id: '1781947'
+    name: Secondary Y11 low attainment proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to proportion of pupils in year 11 recorded as below the expected standards on their key stage 2 tests
+  - id: '1781948'
+    name: Primary mobility proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to Primary mobility proportion
+  - id: '1781949'
+    name: Secondary mobility proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to Secondary mobility proportion
+  - id: '1781950'
+    name: Primary sparsity average distance to 2nd school (miles)
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to average distance to a pupil's second nearest school (for pupils attending the Primary establishment closest to them)
+  - id: '1781951'
+    name: Secondary sparsity average distance to 2nd school (miles)
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to average distance to a pupil's second nearest school (for pupils attending the Secondary establishment closest to them)
+  - id: '1781952'
+    name: Amended pupil numbers guaranteed?
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Indicates whether the LA guarantees estimated pupil numbers and so will not reduced them retrospectively to actuals
+  - id: '1781953'
+    name: Number of KS3 year groups for all schools
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to the number of KS3 year groups
+  - id: '1781954'
+    name: Number of KS4 year groups for all schools
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to the number of KS4 year groups
+  - id: '1781955'
+    name: Inputs and Adjustments Hold
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Field to determine whether provider can be released for allocations
+  - id: '1781956'
+    name: NOR Y1 to 6
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments to total number of pupils on roll in years 1 to 6
+id: '1781900'
+name: APT Inputs and Adjustments
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: Yes

@@ -1,0 +1,168 @@
+description: Academies 18/19 list
+tableDefinitions:
+- id: '1202000'  
+  name: Academies 18/19 List
+  description: Dual Registrations
+  fieldDefinitions:
+  - id: '1202001'
+    name: UPIN
+    identifierFieldType: UPIN
+    matchExpression: 
+    description: The UPIN identifier for the academy
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1202002'
+    name: LAEstab
+    identifierFieldType: 
+    matchExpression: 
+    description: Local authority establishment number
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1202003'
+    name: LACode
+    identifierFieldType:  
+    matchExpression: 
+    description: The local authority code for academy
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1202004'
+    name: LAName
+    identifierFieldType: 
+    matchExpression: 
+    description: The local authority name
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:  
+  - id: '1202005'
+    name: Provider Name
+    identifierFieldType:  
+    matchExpression: 
+    description: Name of the provider
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1202006'
+    name: Provider Type
+    identifierFieldType:  
+    matchExpression: 
+    description: Type of the provider
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1202007'
+    name: Provider SubType
+    identifierFieldType:  
+    matchExpression: 
+    description: SubType of the provider
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1202008'
+    name: UKPRN
+    identifierFieldType:  
+    matchExpression: 
+    description: UKPRN identifier for academy
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1202009'
+    name: URN
+    identifierFieldType:  
+    matchExpression: 
+    description: The URN identifier for academy
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1202010'
+    name: Date Opened
+    identifierFieldType:  
+    matchExpression: 
+    description: The date the academy opened or will open
+    type: DateTime
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1202011'
+    name: Period Id
+    identifierFieldType:  
+    matchExpression: 
+    description: Period Id
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1202012'
+    name: Budget Id
+    identifierFieldType:  
+    matchExpression: 
+    description: Budget Id 
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1202013'
+    name: Funding Basis
+    identifierFieldType: 
+    matchExpression: 
+    description: Funding Basis
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1202014'
+    name: Acad Type Summariser
+    identifierFieldType:  
+    matchExpression: 
+    description: Acad Type Summariser
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1202015'
+    name: Acad Phase Summariser
+    identifierFieldType:  
+    matchExpression: 
+    description: Acad Phase Summariser
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1202016'
+    name: Summariser Age Range
+    identifierFieldType:  
+    matchExpression: 
+    description: Summariser Age Range
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:  
+id: '1201999'
+name: Academies 18/19 list

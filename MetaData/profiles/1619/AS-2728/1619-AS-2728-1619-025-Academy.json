@@ -1,0 +1,248 @@
+{
+  "pattern": {
+    "fundingPeriodId": "AS-2728",
+    "fundingStreamId": "1619",
+    "fundingLineId": "1619-025",
+    "profilePatternKey": "Academy",
+    "profilePatternDisplayName": "Academies Tuition Fund",
+    "profilePatternDescription": "Academies Tuition Fund",
+    "fundingStreamPeriodStartDate": "2027-08-01T00:00:00",
+    "fundingStreamPeriodEndDate": "2028-08-31T23:59:59",
+    "allowUserToEditProfilePattern": false,
+    "roundingStrategy": "MidpointTwoDecimalPlaces",
+    "profilePattern": [
+      {
+        "periodType": "CalendarMonth",
+        "period": "September",
+        "periodStartDate": "2027-09-01T00:00:00",
+        "periodEndDate": "2027-09-30T23:59:59",
+        "periodYear": 2027,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2728",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "October",
+        "periodStartDate": "2027-10-01T00:00:00",
+        "periodEndDate": "2027-10-31T23:59:59",
+        "periodYear": 2027,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2728",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "November",
+        "periodStartDate": "2027-11-01T00:00:00",
+        "periodEndDate": "2027-11-30T23:59:59",
+        "periodYear": 2027,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2728",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "December",
+        "periodStartDate": "2027-12-01T00:00:00",
+        "periodEndDate": "2027-12-31T23:59:59",
+        "periodYear": 2027,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2728",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "January",
+        "periodStartDate": "2028-01-01T00:00:00",
+        "periodEndDate": "2028-01-31T23:59:59",
+        "periodYear": 2028,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2728",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "February",
+        "periodStartDate": "2028-02-01T00:00:00",
+        "periodEndDate": "2028-02-29T23:59:59",
+        "periodYear": 2028,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2728",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "March",
+        "periodStartDate": "2028-03-01T00:00:00",
+        "periodEndDate": "2028-03-31T23:59:59",
+        "periodYear": 2028,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2728",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "April",
+        "periodStartDate": "2028-04-01T00:00:00",
+        "periodEndDate": "2028-04-30T23:59:59",
+        "periodYear": 2028,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2728",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "May",
+        "periodStartDate": "2028-05-01T00:00:00",
+        "periodEndDate": "2028-05-31T23:59:59",
+        "periodYear": 2028,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2728",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "June",
+        "periodStartDate": "2028-06-01T00:00:00",
+        "periodEndDate": "2028-06-30T23:59:59",
+        "periodYear": 2028,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2728",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "July",
+        "periodStartDate": "2028-07-01T00:00:00",
+        "periodEndDate": "2028-07-31T23:59:59",
+        "periodYear": 2028,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2728",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "August",
+        "periodStartDate": "2028-08-01T00:00:00",
+        "periodEndDate": "2028-08-31T23:59:59",
+        "periodYear": 2028,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2728",
+        "periodPatternPercentage": 8.33337
+      }
+    ],
+    "reProfilingConfiguration": {
+      "reProfilingEnabled": true,
+      "increasedAmountStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "decreasedAmountStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "sameAmountStrategyKey": "ReProfileFlatDistributionForRemainingPeriods",
+      "initialFundingStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "initialFundingStrategyWithCatchupKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "initialClosureFundingStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "converterFundingStrategyKey": "ReProfileFlatDistributionForRemainingPeriods"
+    },
+    "providerTypeSubTypes": [
+      {
+        "providerType": "Academies",
+        "providerSubType": "Academy Converter"
+      },
+      {
+        "providerType": "Academies",
+        "providerSubType": "Academy sponsor led"
+      },
+      {
+        "providerType": "Academies",
+        "providerSubType": "Academy 16-19 converter"
+      },
+      {
+        "providerType": "Academies",
+        "providerSubType": "Academy alternative provision converter"
+      },
+      {
+        "providerType": "Academies",
+        "providerSubType": "Academy 16 to 19 sponsor led"
+      },
+      {
+        "providerType": "Academies",
+        "providerSubType": "Academy alternative provision sponsor led"
+      },
+      {
+        "providerType": "Academies",
+        "providerSubType": "Academy special sponsor led"
+      },
+      {
+        "providerType": "Free Schools",
+        "providerSubType": "University technical college"
+      },
+      {
+        "providerType": "Free Schools",
+        "providerSubType": "Free schools"
+      },
+      {
+        "providerType": "Free Schools",
+        "providerSubType": "Free schools 16 to 19"
+      },
+      {
+        "providerType": "Free Schools",
+        "providerSubType": "Free Schools Special"
+      },
+      {
+        "providerType": "Free Schools",
+        "providerSubType": "Studio schools"
+      },
+      {
+        "providerType": "Free Schools",
+        "providerSubType": "Free schools alternative provision"
+      },
+      {
+        "providerType": "Independent schools",
+        "providerSubType": "Other independent special school"
+      },
+      {
+        "providerType": "Independent schools",
+        "providerSubType": "City technology college"
+      },
+      {
+        "providerType": "Acade",
+        "providerSubType": "11ACA"
+      },
+      {
+        "providerType": "Acade",
+        "providerSubType": "12FSC"
+      },
+      {
+        "providerType": "Acade",
+        "providerSubType": "13SSA"
+      },
+      {
+        "providerType": "Acade",
+        "providerSubType": "14CTC"
+      },
+      {
+        "providerType": "Acade",
+        "providerSubType": "15UTC"
+      },
+      {
+        "providerType": "Acade",
+        "providerSubType": "17NMF"
+      },
+      {
+        "providerType": "Acade",
+        "providerSubType": "19FSS"
+      },
+      {
+        "providerType": "Acade",
+        "providerSubType": "22AAP"
+      },
+      {
+        "providerType": "Acade",
+        "providerSubType": "FS1619"
+      },
+      {
+        "providerType": "Acade",
+        "providerSubType": "FSAP"
+      }
+    ]
+  }
+}

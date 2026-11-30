@@ -1,0 +1,41 @@
+{
+  "pattern": {
+    "profilePatternDisplayName": "Alternative completions - creative sector",
+    "profilePatternDescription": "Alternative completions creative sector payments for the period August-July Local Authority providers",
+    "fundingPeriodId": "AS-2122",
+    "fundingStreamId": "1619",
+    "fundingLineId": "1619-021",
+    "profilePatternKey": "Local",
+    "fundingStreamPeriodStartDate": "2021-08-01T00:00:00",
+    "fundingStreamPeriodEndDate": "2022-08-31T23:59:59",
+    "roundingStrategy": "MidpointTwoDecimalPlaces",
+    "reProfilingConfiguration": {
+      "reProfilingEnabled": true,
+      "increasedAmountStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "decreasedAmountStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "sameAmountStrategyKey": "ReProfileFlatDistributionForRemainingPeriods",
+      "initialFundingStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+	  "initialFundingStrategyWithCatchupKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+	  "initialClosureFundingStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+	  "converterFundingStrategyKey": "ReProfileFlatDistributionForRemainingPeriods"
+    },
+    "providerTypeSubTypes": [
+      {
+        "providerType": "Local",
+        "providerSubType": "10LAU"
+      }
+    ],
+    "profilePattern": [
+      {
+        "periodType": "CalendarMonth",
+        "period": "September",
+        "periodStartDate": "2021-09-01T00:00:00",
+        "periodEndDate": "2021-09-30T23:59:59",
+        "periodYear": 2021,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2122",
+        "periodPatternPercentage": 100
+      }
+    ]
+  }
+}

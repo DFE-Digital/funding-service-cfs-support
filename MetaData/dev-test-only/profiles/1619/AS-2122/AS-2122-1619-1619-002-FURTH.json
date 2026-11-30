@@ -1,0 +1,187 @@
+{
+  "pattern": {
+    "profilePatternDisplayName": "16-19 Bursary Funds",
+    "profilePatternDescription": "Discretionary bursary payments for the period August-July to colleges, Special Post-16 Institutions, Independent Learning Providers and Local Authority providers",
+    "fundingPeriodId": "AS-2122",
+    "fundingStreamId": "1619",
+    "fundingLineId": "1619-002",
+    "profilePatternKey": "Further",
+    "fundingStreamPeriodStartDate": "2021-08-01T00:00:00",
+    "fundingStreamPeriodEndDate": "2022-08-31T23:59:59",
+    "roundingStrategy": "MidpointTwoDecimalPlaces",
+    "reProfilingConfiguration": {
+      "reProfilingEnabled": true,
+      "increasedAmountStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "decreasedAmountStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "sameAmountStrategyKey": "ReProfileFlatDistributionWithZeroPercentProfilePatternPeriodHandling",
+      "initialFundingStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+	  "initialFundingStrategyWithCatchupKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+	  "initialClosureFundingStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+	  "converterFundingStrategyKey": "ReProfileFlatDistributionWithZeroPercentProfilePatternPeriodHandling"
+    },
+    "providerTypeSubTypes": [
+      {
+        "providerType": "Furth",
+        "providerSubType": "01GFE"
+      },
+      {
+        "providerType": "Furth",
+        "providerSubType": "02IPP"
+      },
+      {
+        "providerType": "Furth",
+        "providerSubType": "03SFC"
+      },
+      {
+        "providerType": "Furth",
+        "providerSubType": "04AHC"
+      },
+      {
+        "providerType": "Furth",
+        "providerSubType": "05ADC"
+      },
+      {
+        "providerType": "Furth",
+        "providerSubType": "06SDC"
+      },
+      {
+        "providerType": "Furth",
+        "providerSubType": "07HEP"
+      },
+      {
+        "providerType": "Furth",
+        "providerSubType": "18ISP"
+      },
+      {
+        "providerType": "Furth",
+        "providerSubType": "22OTH"
+      },
+      {
+        "providerType": "Local",
+        "providerSubType": "10LAU"
+      }
+    ],
+    "profilePattern": [
+      {
+        "periodType": "CalendarMonth",
+        "period": "August",
+        "periodStartDate": "2021-08-01T00:00:00",
+        "periodEndDate": "2021-08-31T23:59:59",
+        "periodYear": 2021,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2122",
+        "periodPatternPercentage": 66.67
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "September",
+        "periodStartDate": "2021-09-01T00:00:00",
+        "periodEndDate": "2021-09-30T23:59:59",
+        "periodYear": 2021,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2122",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "October",
+        "periodStartDate": "2021-10-01T00:00:00",
+        "periodEndDate": "2021-10-31T23:59:59",
+        "periodYear": 2021,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2122",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "November",
+        "periodStartDate": "2021-11-01T00:00:00",
+        "periodEndDate": "2021-11-30T23:59:59",
+        "periodYear": 2021,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2122",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "December",
+        "periodStartDate": "2021-12-01T00:00:00",
+        "periodEndDate": "2021-12-31T23:59:59",
+        "periodYear": 2021,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2122",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "January",
+        "periodStartDate": "2022-01-01T00:00:00",
+        "periodEndDate": "2022-01-31T23:59:59",
+        "periodYear": 2022,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2122",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "February",
+        "periodStartDate": "2022-02-01T00:00:00",
+        "periodEndDate": "2022-02-28T23:59:59",
+        "periodYear": 2022,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2122",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "March",
+        "periodStartDate": "2022-03-01T00:00:00",
+        "periodEndDate": "2022-03-31T23:59:59",
+        "periodYear": 2022,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2122",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "April",
+        "periodStartDate": "2022-04-01T00:00:00",
+        "periodEndDate": "2022-04-30T23:59:59",
+        "periodYear": 2022,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2223",
+        "periodPatternPercentage": 33.33
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "May",
+        "periodStartDate": "2022-05-01T00:00:00",
+        "periodEndDate": "2022-05-31T23:59:59",
+        "periodYear": 2022,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2223",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "June",
+        "periodStartDate": "2022-06-01T00:00:00",
+        "periodEndDate": "2022-06-30T23:59:59",
+        "periodYear": 2022,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2223",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "July",
+        "periodStartDate": "2022-07-01T00:00:00",
+        "periodEndDate": "2022-07-31T23:59:59",
+        "periodYear": 2022,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2223",
+        "periodPatternPercentage": 0
+      }
+    ]
+  }
+}

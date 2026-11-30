@@ -1,0 +1,83 @@
+description: Loans manual adjustment
+fundingStreamId: LOANS
+version: '1'
+tableDefinitions:
+- id: '1999401'
+  name: Loans manual adjustment
+  description: Loans manual adjustment
+  fieldDefinitions:
+  - id: '1999402'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1999403'
+    name: Loans Facility Aug to Mar manual adjustment
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Loans Facility Aug to Mar manual adjustment
+  - id: '1999404'
+    name: Loans Facility Apr to Jul manual adjustment
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Loans Facility Apr to Jul manual adjustment
+  - id: '1999405'
+    name: Loans Bursary Grant Aug to Mar manual adjustment
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Loans Bursary Grant Aug to Mar manual adjustment
+  - id: '1999406'
+    name: Loans Bursary Grant Apr to Jul manual adjustment
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Loans Bursary Grant Apr to Jul manual adjustment
+  - id: '1999407'
+    name: Loans Bursary Contract Aug to Mar manual adjustment
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Loans Bursary Contract Aug to Mar manual adjustment
+  - id: '1999408'
+    name: Loans Bursary Contract Apr to Jul manual adjustment
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Loans Bursary Contract Apr to Jul manual adjustment
+id: '1999400'
+name: Loans manual adjustment
+validateProviders: Yes
+validateProvidersByYearRange: 2
+converterEligible: No

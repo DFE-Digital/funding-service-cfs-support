@@ -1,0 +1,83 @@
+description: High Needs Alternative Provision Census for High Needs Block
+fundingStreamId: DSG
+version: '1'
+tableDefinitions:
+- id: '0001200'
+  name: High Needs Block AP Census												
+  description: High Needs Alternative Provision Census for High Needs Block						
+  fieldDefinitions:
+  - id: '0001203'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    description: UKPRN
+    type: Integer
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001204'
+    name: 2-3 Year Olds Statements
+    identifierFieldType:
+    matchExpression: 
+    description: 2-3 Year Olds with SEN Statements
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001205'
+    name: 2-3 Year Olds EHC Plans
+    identifierFieldType:
+    matchExpression: 
+    description: 2-3 Year Olds with EHC Plans
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001206'
+    name: 2-3 Year Olds SEN Support
+    identifierFieldType:
+    matchExpression: 
+    description: 2-3 Year Olds with SEN Support
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001207'
+    name: 4-18 Year Olds Statements
+    identifierFieldType:
+    matchExpression: 
+    description: 4-18 Year Olds with SEN Statements
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch:
+  - id: '0001208'
+    name: 4-18 Year Olds EHC Plans
+    identifierFieldType:
+    matchExpression: 
+    description: 4-18 Year Olds with EHC Plans
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001209'
+    name: 4-18 Year Olds SEN Support
+    identifierFieldType:
+    matchExpression: 
+    description: 4-18 Year Olds with SEN Support
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+id: '0001199'
+name: High Needs Block AP Census
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: No

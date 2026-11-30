@@ -1,0 +1,183 @@
+description: This dataset allows manual adjustments to be made to support business cases and ad-hoc requests
+fundingStreamId: ALL
+version: '1'
+tableDefinitions:
+- id: '1881101'
+  name: Manual Adjustments ALL
+  description: This dataset allows manual adjustments to be made to support business cases and ad-hoc requests
+  fieldDefinitions:
+  - id: '1881102'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Unique identifier linked to provider table
+  - id: '1881103'
+    name: Business Case Agreed
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfBoolean
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Yes or No Manual Update
+  - id: '1881104'
+    name: Adj Loans facility Del Curr Yr minus2
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Manual Update
+  - id: '1881105'
+    name: Adj Loans facility Del Curr Yr minus1
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Manual Update
+  - id: '1881106'
+    name: Adj Loans facility Del Curr Yr
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Manual Update
+  - id: '1881107'
+    name: Adj Loans facility CV Curr Yr minus1 Demerge
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Manual Update
+  - id: '1881108'
+    name: Adj Loans facility CV Curr Yr Demerge
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Manual Update
+  - id: '1881109'
+    name: Adj Loans facility CV Curr Yr postPMP2
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Manual Update
+  - id: '1881110'
+    name: AdJ Loans Bursary CV Curr Yr minus2
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Manual Update
+  - id: '1881111'
+    name: AdJ Loans Bursary CV Curr Yr minus1
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Manual Update
+  - id: '1881112'
+    name: AdJ Loans Bursary CV Curr Yr
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Manual Update
+  - id: '1881113'
+    name: AdJ Loans Bursary Del Curr Yr minus2
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Manual Update
+  - id: '1881114'
+    name: AdJ Loans Bursary Del Curr Yr minus1
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Manual Update
+  - id: '1881115'
+    name: Adj Loans facility
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Manual Update
+  - id: '1881116'
+    name: Txt Loans facility Reason
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Manual Update
+  - id: '1881117'
+    name: Adj Loans bursary
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Manual Update
+  - id: '1881118'
+    name: Txt Loans bursary Reason
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Manual Update
+id: '1881100'
+name: Manual Adjustments ALL
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: No

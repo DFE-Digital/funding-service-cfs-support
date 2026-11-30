@@ -1,0 +1,81 @@
+description: Data required to calculate RPA
+fundingStreamId: RPA
+tableDefinitions:
+- id: '1783301'
+  name: RPA data
+  description: Data required to calculate RPA
+  fieldDefinitions:
+  - id: '1783302'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '1783303'
+    name: Opt in date
+    identifierFieldType: 
+    matchExpression: 
+    type: DateTime
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Date the academy opted in to the RPA scheme
+  - id: '1783304'
+    name: Opt out date
+    identifierFieldType: 
+    matchExpression: 
+    type: DateTime
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Date the academy opted out of the the RPA scheme
+  - id: '1783305'
+    name: Pre16 pupil numbers
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Pre16 numbers with funding basis determined
+  - id: '1783306'
+    name: Post16 pupil numbers
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Post16 numbers with funding basis determined
+  - id: '1783307'
+    name: Early years pupils FTE
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Early years pupils FTE
+  - id: '1783308'
+    name: Place numbers
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Place numbers with funding basis determined
+id: '1783300'
+name: RPA data
+validateProviders: No
+validateProvidersByYearRange: 0

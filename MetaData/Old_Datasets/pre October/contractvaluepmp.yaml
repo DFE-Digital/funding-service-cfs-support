@@ -1,0 +1,98 @@
+description: Contract Value PMP
+tableDefinitions:
+- id: '1214000'
+  name: Contract Value PMP
+  description: Contract Value PMP
+  fieldDefinitions:
+  - id: '1214001'
+    name: 'Variation?'
+    identifierFieldType:  
+    matchExpression: 
+    description: 'Variation?'
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1214002'
+    name: Issue Contract?
+    identifierFieldType:  
+    matchExpression: 
+    description: Issue Contract?
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1214003'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    description: UKPRN
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '1214004'
+    name: Provider Name
+    identifierFieldType:  
+    matchExpression: 
+    description: Name of the provider
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1214005'
+    name: Provider Type (PIMS)
+    identifierFieldType:  
+    matchExpression: 
+    description: Provider Type (PIMS)
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1214006'
+    name: Contract Type
+    identifierFieldType:  
+    matchExpression: 
+    description: Contract Type
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '1214007'
+    name: Total (Aug 17 - Mar 18)
+    identifierFieldType: 
+    matchExpression: 
+    description: Total (Aug 17 - Mar 18)
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1214008'
+    name: Total (Apr 18 - Jul 18)
+    identifierFieldType:  
+    matchExpression: 
+    description: Total (Apr 18 - Jul 18)
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1214009'
+    name: Full funding year contract value
+    identifierFieldType:  
+    matchExpression: 
+    description: Full funding year contract value
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+id: '1213999'
+name: Contract Value PMP

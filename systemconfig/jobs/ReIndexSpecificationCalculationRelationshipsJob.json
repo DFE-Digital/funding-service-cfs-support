@@ -1,0 +1,18 @@
+{
+  "id": "ReIndexSpecificationCalculationRelationshipsJob",
+  "messageBusQueue": "calculations-reindex-specification-calculation-rels",
+  "messageBusTopic": "",
+  "supersedeExistingRunningJobOnEnqueue": false,
+  "requireSpecificationId": true,
+  "requireEntityId": true,
+  "requireMessageBody": false,
+  "requireMessageProperties": [
+    "specification-id"
+  ],
+  "sessionMessageProperty": "specification-id",
+  "itemCountIsPercentage": false,
+  "timeout": "00:10:00",
+  "completionOutcomeTemplateSuccess": "",
+  "completionOutcomeTemplateFailure": "",
+  "copyOutcomeFromLogWhenSingleLogReported": false
+}

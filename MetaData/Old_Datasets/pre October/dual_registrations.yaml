@@ -1,0 +1,868 @@
+description: Dual Registrations
+tableDefinitions:
+- id: '1201000'
+  name: Dual Registrations PE and Sport
+  description: Dual Registrations
+  fieldDefinitions:
+  - id: '1201001'
+    name: URN
+    identifierFieldType: URN
+    matchExpression: 
+    description: The URN identifier for the provider
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201002'
+    name: Local Authority
+    identifierFieldType: Authority
+    matchExpression: 
+    description: The local authority assosciated with the provider
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201003'
+    name: Establishment Number
+    identifierFieldType: EstablishmentNumber
+    matchExpression: 
+    description: The estblishment number for the provider
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '1201004'
+    name: LAEstab
+    identifierFieldType:  
+    matchExpression: 
+    description: Local authority establishement number
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201005'
+    name: Sex of school description
+    identifierFieldType: 
+    matchExpression: 
+    description: Sex of school description
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201006'
+    name: School type
+    identifierFieldType:  
+    matchExpression: 
+    description: School type
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201007'
+    name: VA/Non VA
+    identifierFieldType:  
+    matchExpression: 
+    description: Voluntary aided or non voluntary aided
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1201008'
+    name: Academy Type
+    identifierFieldType:  
+    matchExpression: 
+    description: Academy type (primary or secondary)
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201009'
+    name: School name
+    identifierFieldType:  
+    matchExpression: 
+    description: Name of the school
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201010'
+    name: Phase of education
+    identifierFieldType:  
+    matchExpression: 
+    description: Education phase (primary, secondary  or Not applicable) 
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201011'
+    name: part-time number of pupils in year group Early 1
+    identifierFieldType:  
+    matchExpression: 
+    description: part-time number of pupils in year group Early 1 (from store)
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201012'
+    name: part-time number of pupils in year group Early 2
+    identifierFieldType:  
+    matchExpression: 
+    description: part-time number of pupils in year group Early 2 (from store)
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201013'
+    name: part-time number of pupils in year group Nursery 1
+    identifierFieldType:  
+    matchExpression: 
+    description: part-time number of pupils in year group Nursery 1
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201014'
+    name: part-time number of pupils in year group Nursery 2
+    identifierFieldType:  
+    matchExpression: 
+    description: part-time number of pupils in year group Nursery 2
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201015'
+    name: part-time number of pupils in year group Reception
+    identifierFieldType:  
+    matchExpression: 
+    description: part-time number of pupils in year group Reception
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201016'
+    name: part-time number of pupils in year group 1
+    identifierFieldType:  
+    matchExpression: 
+    description: part-time number of pupils in year group 1
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201017'
+    name: part-time number of pupils in year group 2
+    identifierFieldType:  
+    matchExpression: 
+    description: part-time number of pupils in year group 2
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201018'
+    name: part-time number of pupils in year group 3
+    identifierFieldType:  
+    matchExpression: 
+    description: part-time number of pupils in year group 3
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201019'
+    name: part-time number of pupils in year group 4
+    identifierFieldType:  
+    matchExpression: 
+    description: part-time number of pupils in year group 4
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201020'
+    name: part-time number of pupils in year group 5
+    identifierFieldType:  
+    matchExpression: 
+    description: part-time number of pupils in year group 5
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201021'
+    name: part-time number of pupils in year group 6
+    identifierFieldType:  
+    matchExpression: 
+    description: part-time number of pupils in year group 6
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201022'
+    name: part-time number of pupils in year group 7
+    identifierFieldType:  
+    matchExpression: 
+    description: part-time number of pupils in year group 7
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201023'
+    name: part-time number of pupils in year group 8
+    identifierFieldType:  
+    matchExpression: 
+    description: part-time number of pupils in year group 8
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201024'
+    name: part-time number of pupils in year group 9
+    identifierFieldType: 
+    matchExpression: 
+    description: part-time number of pupils in year group 9
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201025'
+    name: part-time number of pupils in year group 10
+    identifierFieldType:  
+    matchExpression: 
+    description: part-time number of pupils in year group 10
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201026'
+    name: part-time number of pupils in year group 11
+    identifierFieldType:  
+    matchExpression: 
+    description: part-time number of pupils in year group 11
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201027'
+    name: part-time number of pupils in year group 12
+    identifierFieldType:  
+    matchExpression: 
+    description: part-time number of pupils in year group 12
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201028'
+    name: part-time number of pupils in year group 13
+    identifierFieldType:  
+    matchExpression: 
+    description: part-time number of pupils in year group 13
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201029'
+    name: part-time number of pupils in year group 14
+    identifierFieldType:  
+    matchExpression: 
+    description: part-time number of pupils in year group 14
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201030'
+    name: part-time number of pupils in year group - Not Followed
+    identifierFieldType:  
+    matchExpression: 
+    description: part-time number of pupils in year group - Not Followed
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201031'
+    name: part-time number of pupils in year group - Not Followed - age 5 to 10
+    identifierFieldType:  
+    matchExpression: 
+    description: part-time number of pupils in year group - Not Followed - age 5 to 10
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201032'
+    name: part-time number of pupils for whom information on national curriculum year group is missing
+    identifierFieldType:  
+    matchExpression: 
+    description: part-time number of pupils for whom information on national curriculum year group is missing
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201033'
+    name: full-time number of pupils in year group Early 1
+    identifierFieldType:  
+    matchExpression: 
+    description: full-time number of pupils in year group Early 1
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+  - id: '1201034'
+    name: full-time number of pupils in year group Early 2
+    identifierFieldType:  
+    matchExpression: 
+    description: full-time number of pupils in year group Early 2
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201035'
+    name: full-time number of pupils in year group Nursery 1
+    identifierFieldType:  
+    matchExpression: 
+    description: full-time number of pupils in year group Nursery 1
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201036'
+    name: full-time number of pupils in year group Nursery 2
+    identifierFieldType:  
+    matchExpression: 
+    description: full-time number of pupils in year group Nursery 2
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1201037'
+    name: full-time number of pupils in year group Reception
+    identifierFieldType:  
+    matchExpression: 
+    description: full-time number of pupils in year group Reception
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201038'
+    name: full-time number of pupils in year group 1
+    identifierFieldType:  
+    matchExpression: 
+    description: full-time number of pupils in year group 1
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201039'
+    name: full-time number of pupils in year group 2
+    identifierFieldType:  
+    matchExpression: 
+    description: full-time number of pupils in year group 2
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201040'
+    name: full-time number of pupils in year group 3
+    identifierFieldType:  
+    matchExpression: 
+    description: full-time number of pupils in year group 3
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201041'
+    name: full-time number of pupils in year group 4
+    identifierFieldType:  
+    matchExpression: 
+    description: full-time number of pupils in year group 4
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201042'
+    name: full-time number of pupils in year group 5
+    identifierFieldType:  
+    matchExpression: 
+    description: full-time number of pupils in year group 5
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201043'
+    name: full-time number of pupils in year group 6
+    identifierFieldType:  
+    matchExpression: 
+    description: full-time number of pupils in year group 6
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201044'
+    name: full-time number of pupils in year group 7
+    identifierFieldType:  
+    matchExpression: 
+    description: full-time number of pupils in year group 7
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201045'
+    name: full-time number of pupils in year group 8
+    identifierFieldType:  
+    matchExpression: 
+    description: full-time number of pupils in year group 8
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201046'
+    name: full-time number of pupils in year group 9
+    identifierFieldType:  
+    matchExpression: 
+    description: full-time number of pupils in year group 9
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201047'
+    name: full-time number of pupils in year group 10
+    identifierFieldType:  
+    matchExpression: 
+    description: full-time number of pupils in year group 10
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201048'
+    name: full-time number of pupils in year group 11
+    identifierFieldType:  
+    matchExpression: 
+    description: full-time number of pupils in year group 11
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201049'
+    name: full-time number of pupils in year group 12
+    identifierFieldType:  
+    matchExpression: 
+    description: full-time number of pupils in year group 12
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201050'
+    name: full-time number of pupils in year group 13
+    identifierFieldType:  
+    matchExpression: 
+    description: full-time number of pupils in year group 13
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201051'
+    name: full-time number of pupils in year group 14
+    identifierFieldType:  
+    matchExpression: 
+    description: full-time number of pupils in year group 14
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201052'
+    name: full-time number of pupils in year group - Not Followed
+    identifierFieldType:  
+    matchExpression: 
+    description: full-time number of pupils in year group - Not Followed
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201053'
+    name: full-time number of pupils in year group - Not Followed - age 5 to 10
+    identifierFieldType:  
+    matchExpression: 
+    description: full-time number of pupils in year group - Not Followed - age 5 to 10
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201054'
+    name: full-time number of pupils for whom information on national curriculum year group is missing
+    identifierFieldType:  
+    matchExpression: 
+    description: full-time number of pupils for whom information on national curriculum year group is missing
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201055'
+    name: FTE number of pupils in year group Early 1
+    identifierFieldType:  
+    matchExpression: 
+    description: FTE number of pupils in year group Early 1
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+  - id: '1201056'
+    name: FTE number of pupils in year group Early 2
+    identifierFieldType:  
+    matchExpression: 
+    description: FTE number of pupils in year group Early 2
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '1201057'
+    name: FTE number of pupils in year group Nursery 1
+    identifierFieldType: 
+    matchExpression: 
+    description: FTE number of pupils in year group Nursery 1
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:           
+  - id: '1201058'
+    name: FTE number of pupils in year group Nursery 2
+    identifierFieldType: 
+    matchExpression: 
+    description: FTE number of pupils in year group Nursery 2
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1201059'
+    name: FTE number of pupils in year group Reception
+    identifierFieldType:  
+    matchExpression: 
+    description: FTE number of pupils in year group Reception
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:          
+  - id: '1201060'
+    name: FTE number of pupils in year group 1
+    identifierFieldType:  
+    matchExpression: 
+    description: FTE number of pupils in year group 1
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+  - id: '1201061'
+    name: FTE number of pupils in year group 2
+    identifierFieldType:  
+    matchExpression: 
+    description: FTE number of pupils in year group 2
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+  - id: '1201062'
+    name: FTE number of pupils in year group 3
+    identifierFieldType:  
+    matchExpression: 
+    description: FTE number of pupils in year group 3
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+  - id: '1201063'
+    name: FTE number of pupils in year group 4
+    identifierFieldType:  
+    matchExpression: 
+    description: FTE number of pupils in year group 4
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+  - id: '1201064'
+    name: FTE number of pupils in year group 5
+    identifierFieldType:  
+    matchExpression: 
+    description: FTE number of pupils in year group 5
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:           
+  - id: '1201065'
+    name: FTE number of pupils in year group 6
+    identifierFieldType:  
+    matchExpression: 
+    description: FTE number of pupils in year group 6
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+  - id: '1201066'
+    name: FTE number of pupils in year group 7
+    identifierFieldType:  
+    matchExpression: 
+    description: FTE number of pupils in year group 7
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:  
+  - id: '1201067'
+    name: FTE number of pupils in year group 8
+    identifierFieldType:  
+    matchExpression: 
+    description: FTE number of pupils in year group 8
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '1201068'
+    name: FTE number of pupils in year group 9
+    identifierFieldType: 
+    matchExpression: 
+    description: FTE number of pupils in year group 9
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '1201069'
+    name: FTE number of pupils in year group 10
+    identifierFieldType:  
+    matchExpression: 
+    description: FTE number of pupils in year group 10
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '1201070'
+    name: FTE number of pupils in year group 11
+    identifierFieldType:  
+    matchExpression: 
+    description: FTE number of pupils in year group 11
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '1201071'
+    name: FTE number of pupils in year group 12
+    identifierFieldType:  
+    matchExpression: 
+    description: FTE number of pupils in year group 12
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '1201072'
+    name: FTE number of pupils in year group 13
+    identifierFieldType:  
+    matchExpression: 
+    description: FTE number of pupils in year group 13
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:  
+  - id: '1201073'
+    name: FTE number of pupils in year group 14
+    identifierFieldType:  
+    matchExpression: 
+    description: FTE number of pupils in year group 14
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '1201074'
+    name: FTE number of pupils in year group - Not Followed
+    identifierFieldType:  
+    matchExpression: 
+    description: FTE number of pupils in year group - Not Followed
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '1201075'
+    name: FTE number of pupils in year group - Not Followed - age 5 to 10
+    identifierFieldType:  
+    matchExpression: 
+    description: FTE number of pupils in year group - Not Followed - age 5 to 10
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '1201076'
+    name: FTE number of pupils for whom national curriculum year group is missing
+    identifierFieldType:  
+    matchExpression: 
+    description: FTE number of pupils for whom national curriculum year group is missing
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '1201077'
+    name: Full-time number of pupils aged 16 in year groups 12 to 14
+    identifierFieldType:  
+    matchExpression: 
+    description: Full-time number of pupils aged 16 in year groups 12 to 14
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '1201078'
+    name: Part-time number of pupils aged 16 in year groups 12 to 14
+    identifierFieldType:  
+    matchExpression: 
+    description: Part-time number of pupils aged 16 in year groups 12 to 14
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '1201079'
+    name: Full-time number of pupils aged 17 in year groups 12 to 14
+    identifierFieldType:  
+    matchExpression: 
+    description: Full-time number of pupils aged 17 in year groups 12 to 14
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:  
+  - id: '1201080'
+    name: Part-time number of pupils aged 17 in year groups 12 to 14
+    identifierFieldType:  
+    matchExpression: 
+    description: Part-time number of pupils aged 17 in year groups 12 to 14
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1201081'
+    name: Full-time number of pupils aged 18 in year groups 12 to 14
+    identifierFieldType:  
+    matchExpression: 
+    description: Full-time number of pupils aged 18 in year groups 12 to 14
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1201082'
+    name: Part-time number of pupils aged 18 in year groups 12 to 14
+    identifierFieldType:  
+    matchExpression: 
+    description: Part-time number of pupils aged 18 in year groups 12 to 14
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1201083'
+    name: Full-time number of pupils aged 19 and over in year groups 12 to 14
+    identifierFieldType:  
+    matchExpression: 
+    description: Full-time number of pupils aged 19 and over in year groups 12 to 14
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1201084'
+    name: Part-time number of pupils aged 19 and over in year groups 12 to 14
+    identifierFieldType:  
+    matchExpression: 
+    description: Part-time number of pupils aged 19 and over in year groups 12 to 14
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:      
+  - id: '1201085'
+    name: Total Year Group 1-6 (Headcount)
+    identifierFieldType:  
+    matchExpression: 
+    description: Total Year Group 1-6 (Headcount)
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1201086'
+    name: Total aged 5-10 in Year group Not Followed (Headcount)
+    identifierFieldType:  
+    matchExpression: 
+    description: Total aged 5-10 in Year group Not Followed (Headcount)
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:         
+id: '1200999'
+name: Dual Registrations

@@ -1,0 +1,151 @@
+{
+  "approvalMode": "Batches",
+  "providerSource": "FDZ",
+  "paymentOrganisationSource": "PaymentOrganisationFields",
+  "allowedPublishedFundingStreamsIdsToReference": [
+    "GAG",
+    "1619"
+  ],
+  "releaseChannels": [
+    {
+      "channelCode": "Statement",
+      "isVisible": true,
+      "organisationGroupings": [
+        {
+          "groupingReason": "Information",
+          "organisationGroupTypeCode": "LocalAuthority",
+          "groupTypeIdentifier": "LACode",
+          "groupTypeClassification": "GeographicalBoundary",
+          "providerTypeMatch": []
+        },
+        {
+          "groupingReason": "Information",
+          "organisationGroupTypeCode": "LocalGovernmentGroup",
+          "groupTypeIdentifier": "LocalAuthorityClassificationTypeCode",
+          "groupTypeClassification": "GeographicalBoundary",
+          "providerTypeMatch": []
+        },
+        {
+          "groupingReason": "Information",
+          "organisationGroupTypeCode": "GovernmentOfficeRegion",
+          "groupTypeIdentifier": "GovernmentOfficeRegionCode",
+          "groupTypeClassification": "GeographicalBoundary",
+          "providerTypeMatch": []
+        },
+        {
+          "groupingReason": "Information",
+          "organisationGroupTypeCode": "Country",
+          "groupTypeIdentifier": "CountryCode",
+          "groupTypeClassification": "GeographicalBoundary",
+          "providerTypeMatch": []
+        }
+      ]
+    }
+  ],
+  "releaseActionGroups": [
+    {
+      "sortOrder": 1,
+      "description": "Release for statements",
+      "channelCodes": [
+        "Statement"
+      ],
+      "id": "statement",
+      "name": "Statement"
+    }
+  ],
+  "specToSpecChannelCode": "Statement",
+  "nonRestrictedProviderMetaData": [
+    "URN",
+    "Authority",
+    "DfeEstablishmentNumber",
+    "DateOpened",
+    "EstablishmentNumber",
+    "LACode",
+    "Name",
+    "PhaseOfEducation",
+    "TrustCode",
+    "PaymentOrganisationIdentifier",
+    "PaymentOrganisationName",
+    "LocalAuthorityClassificationTypeCode",
+    "GovernmentOfficeRegionCode",
+    "CountryCode"
+  ],
+  "errorDetectors": [
+    "FundingLineValueProfileMismatchErrorDetector",
+    "PostPaymentOutOfScopeProviderErrorDetector",
+    "ProviderNotMemberOfOrganisationGroupErrorDetector",
+    "NoApplicableProfilingUpdateVariationErrorDetector"
+  ],
+  "variations": [
+    {
+      "name": "TemplateUpdated",
+      "order": 0
+    },
+    {
+      "name": "FundingSchemaUpdated",
+      "order": 1
+    },
+    {
+      "name": "ProviderMetadata",
+      "order": 2
+    },
+    {
+      "name": "FundingUpdated",
+      "order": 3
+    },
+    {
+      "name": "ProfilingUpdated",
+      "order": 4
+    },
+    {
+      "name": "CalculationValuesUpdated",
+      "order": 5
+    },
+    {
+      "name": "MidYearClosureReProfiling",
+      "order": 6
+    },
+    {
+      "name": "ReProfiling",
+      "order": 7
+    },
+    {
+      "name": "MidYearReProfiling",
+      "order": 8
+    }
+  ],
+  "releaseManagementVariations": [
+    {
+      "name": "TemplateUpdated",
+      "order": 0
+    },
+    {
+      "name": "FundingSchemaUpdated",
+      "order": 1
+    },
+    {
+      "name": "ProviderMetadata",
+      "order": 2
+    },
+    {
+      "name": "FundingUpdated",
+      "order": 3
+    },
+    {
+      "name": "ProfilingUpdated",
+      "order": 4
+    },
+    {
+      "name": "CalculationValuesUpdated",
+      "order": 5
+    }
+  ],
+  "defaultTemplateVersion": null,
+  "updateCoreProviderVersion": "ToLatest",
+  "runCalculationEngineAfterCoreProviderUpdate": true,
+  "enableUserEditableCustomProfiles": false,
+  "enableUserEditableRuleBasedProfiles": false,
+  "enableConverterDataMerge": false,
+  "enableCarryForward": false,
+  "useFDSData": true
+}

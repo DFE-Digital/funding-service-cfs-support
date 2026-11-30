@@ -1,0 +1,19 @@
+{
+    "id": "ValidateDatasetJob",
+    "messageBusQueue": "dataset-validate",
+    "messageBusTopic": "",
+    "supersedeExistingRunningJobOnEnqueue": false,
+    "requireSpecificationId": false,
+    "requireEntityId": false,
+    "requireMessageBody": true,
+    "requireMessageProperties": [
+        "operation-id",
+		"dataset-id"
+    ],
+    "sessionMessageProperty": "dataset-id",
+    "itemCountIsPercentage": true,
+    "timeout": "00:05:00",
+    "completionOutcomeTemplateSuccess": "",
+    "completionOutcomeTemplateFailure": "",
+    "copyOutcomeFromLogWhenSingleLogReported": false
+}

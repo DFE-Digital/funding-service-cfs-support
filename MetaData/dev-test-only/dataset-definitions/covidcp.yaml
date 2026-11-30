@@ -1,0 +1,51 @@
+description: COVID-19 Catch Up Premium
+fundingStreamId: COVIDCP
+tableDefinitions:
+- id: '1789401'
+  name: COVID-19 Catch Up Premium
+  description: COVID-19 Catch Up Premium
+  fieldDefinitions:
+  - id: '1789402'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Unique reference number
+  - id: '1789403'
+    name: UPIN
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1789404'
+    name: Provider Name
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1789405'
+    name: Total Allocation
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+id: '1789400'
+name: COVID-19 Catch Up Premium
+validateProviders: No
+validateProvidersByYearRange: 0

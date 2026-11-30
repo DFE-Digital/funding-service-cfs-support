@@ -1,0 +1,103 @@
+description: Further data to support additional calcs for Adult.
+fundingStreamId: ALL
+version: '1'
+tableDefinitions:
+- id: '3750101'
+  name: ALL Data for Provider Novations 
+  description: Further data to support additional calcs for Adul.
+  fieldDefinitions:
+  - id: '3750102'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '3750103'
+    name: Provider Name
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3750104'
+    name: Contract Type
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3750105'
+    name: TerminationDate
+    identifierFieldType: 
+    matchExpression: 
+    type: DateTime
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: TerminationDate for All
+  - id: '3750106'
+    name: Reason for Suspension of Starts/Termination/Lifting
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3750107'
+    name: New UKPRN
+    identifierFieldType:
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3750108'
+    name: Effective Date
+    identifierFieldType: 
+    matchExpression: 
+    type: DateTime
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3750109'
+    name: Comments
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3750110'
+    name: FundingStream
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+id: '3750100'
+name: ALL Data for Provider Novations 
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: No

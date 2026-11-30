@@ -1,0 +1,115 @@
+{
+  "pattern": {
+    "profilePatternDisplayName": "Total pupil premium allocation",
+    "profilePatternDescription": "Pupil premium for Academies and Free schools",
+    "fundingPeriodId": "FY-2627",
+    "fundingStreamId": "PP",
+    "fundingLineId": "PP-001",
+    "profilePatternKey": "Main",
+    "fundingStreamPeriodStartDate": "2026-04-01T00:00:00",
+    "fundingStreamPeriodEndDate": "2027-04-30T23:59:59",
+    "roundingStrategy": "RoundDown",
+    "reProfilingConfiguration": {
+      "reProfilingEnabled": true,
+      "increasedAmountStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "decreasedAmountStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "sameAmountStrategyKey": "ReProfileFlatDistributionForRemainingPeriods",
+      "initialFundingStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "initialFundingStrategyWithCatchupKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "initialClosureFundingStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "converterFundingStrategyKey": "ReProfileFlatDistributionForRemainingPeriods"
+    },
+    "providerTypeSubTypes": [
+      {
+        "providerType": "Academies",
+        "providerSubType": "Academy sponsor led"
+      },
+      {
+        "providerType": "Academies",
+        "providerSubType": "Academy converter"
+      },
+      {
+        "providerType": "Academies",
+        "providerSubType": "Academy special converter"
+      },
+      {
+        "providerType": "Academies",
+        "providerSubType": "Academy alternative provision sponsor led"
+      },
+      {
+        "providerType": "Academies",
+        "providerSubType": "Academy special sponsor led"
+      },
+      {
+        "providerType": "Academies",
+        "providerSubType": "Academy alternative provision converter"
+      },
+      {
+        "providerType": "Free schools",
+        "providerSubType": "Free schools"
+      },
+      {
+        "providerType": "Free schools",
+        "providerSubType": "University technical college"
+      },
+      {
+        "providerType": "Free schools",
+        "providerSubType": "Studio schools"
+      },
+      {
+        "providerType": "Free schools",
+        "providerSubType": "Free schools alternative provision"
+      },
+      {
+        "providerType": "Free schools",
+        "providerSubType": "Free schools special"
+      },
+      {
+        "providerType": "Independent schools",
+        "providerSubType": "City technology college"
+      }
+    ],
+    "profilePattern": [
+      {
+        "periodType": "CalendarMonth",
+        "period": "July",
+        "periodStartDate": "2026-07-01T00:00:00",
+        "periodEndDate": "2026-07-14T23:59:59",
+        "periodYear": 2026,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2627",
+        "periodPatternPercentage": 25
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "October",
+        "periodStartDate": "2026-10-01T00:00:00",
+        "periodEndDate": "2026-10-31T23:59:59",
+        "periodYear": 2026,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2627",
+        "periodPatternPercentage": 25
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "January",
+        "periodStartDate": "2027-01-01T00:00:00",
+        "periodEndDate": "2027-01-31T23:59:59",
+        "periodYear": 2027,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2627",
+        "periodPatternPercentage": 25
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "April",
+        "periodStartDate": "2027-04-01T00:00:00",
+        "periodEndDate": "2027-04-30T23:59:59",
+        "periodYear": 2027,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2728",
+        "periodPatternPercentage": 25
+      }
+    ]
+  }
+}

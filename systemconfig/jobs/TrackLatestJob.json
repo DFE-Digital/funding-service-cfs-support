@@ -1,0 +1,20 @@
+{
+  "id": "TrackLatestJob",
+  "messageBusQueue": "track-latest",
+  "messageBusTopic": "",
+  "supersedeExistingRunningJobOnEnqueue": false,
+  "requireSpecificationId": false,
+  "requireEntityId": false,
+  "requireMessageBody": false,
+  "requireMessageProperties": [
+    "fundingstream-id",
+    "providersnapshot-id"
+  ],
+  "sessionMessageProperty": "fundingstream-id",
+  "itemCountIsPercentage": false,
+  "timeout": "00:10:00",
+  "completionOutcomeTemplateSuccess": "",
+  "completionOutcomeTemplateFailure": "",
+  "copyOutcomeFromLogWhenSingleLogReported": false,
+  "processingDelay": 5
+}

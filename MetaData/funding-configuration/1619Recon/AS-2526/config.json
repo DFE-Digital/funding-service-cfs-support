@@ -1,0 +1,1444 @@
+{
+  "approvalMode": "Batches",
+  "providerSource": "FDZ",
+  "paymentOrganisationSource": "PaymentOrganisationFields",
+  "allowedPublishedFundingStreamsIdsToReference": [
+    "1619",
+    "DADA"
+  ],
+  "nonRestrictedProviderMetaData": [
+    "URN",
+    "Authority",
+    "DfeEstablishmentNumber",
+    "DateOpened",
+    "EstablishmentNumber",
+    "LACode",
+    "Name",
+    "PhaseOfEducation",
+    "TrustCode",
+    "PaymentOrganisationIdentifier",
+    "PaymentOrganisationName"
+  ],
+  "errorDetectors": [
+    "FundingLineValueProfileMismatchErrorDetector",
+    "PostPaymentOutOfScopeProviderErrorDetector",
+    "ProviderNotFundedErrorDetector",
+    "NoApplicableProfilingUpdateVariationErrorDetector"
+  ],
+  "variations": [
+    {
+      "name": "TemplateUpdated",
+      "order": 0
+    },
+    {
+      "name": "FundingSchemaUpdated",
+      "order": 1
+    },
+    {
+      "name": "ProviderMetadata",
+      "order": 2
+    },
+    {
+      "name": "FundingUpdated",
+      "order": 3
+    },
+    {
+      "name": "ProfilingUpdated",
+      "order": 4
+    },
+    {
+      "name": "CalculationValuesUpdated",
+      "order": 5
+    },
+    {
+      "name": "IndicativeToLive",
+      "order": 6
+    },
+    {
+      "name": "ConverterReProfiling",
+      "order": 7
+    },
+    {
+      "name": "MidYearClosureReProfiling",
+      "order": 8
+    },
+    {
+      "name": "ReProfiling",
+      "order": 9
+    },
+    {
+      "name": "MidYearReProfiling",
+      "order": 10
+    }
+  ],
+  "releaseManagementVariations": [
+    {
+      "name": "TemplateUpdated",
+      "order": 0
+    },
+    {
+      "name": "FundingSchemaUpdated",
+      "order": 1
+    },
+    {
+      "name": "ProviderMetadata",
+      "order": 2
+    },
+    {
+      "name": "FundingUpdated",
+      "order": 3
+    },
+    {
+      "name": "ProfilingUpdated",
+      "order": 4
+    },
+    {
+      "name": "CalculationValuesUpdated",
+      "order": 5
+    },
+    {
+      "name": "IndicativeToLive",
+      "order": 6
+    }
+  ],
+  "defaultTemplateVersion": null,
+  "updateCoreProviderVersion": "ToLatest",
+  "runCalculationEngineAfterCoreProviderUpdate": true,
+  "enableUserEditableCustomProfiles": true,
+  "enableUserEditableRuleBasedProfiles": true,
+  "enableConverterDataMerge": true,
+  "indicativeOpenerProviderStatus": [
+    "Proposed to open",
+    "Pending approval"
+  ],
+  "releaseChannels": [
+    {
+      "channelCode": "Statement",
+      "isVisible": false,
+      "organisationGroupings": [
+        {
+          "groupingReason": "Contracting",
+          "organisationGroupTypeCode": "LocalAuthoritySsf",
+          "groupTypeIdentifier": "UKPRN",
+          "groupTypeClassification": "LegalEntity",
+          "providerTypeMatch": [
+            {
+              "providerType": "Schoo",
+              "providerSubType": "08SSF"
+            },
+            {
+              "providerType": "Local authority maintained schools",
+              "providerSubType": "Pupil referral unit"
+            },
+            {
+              "providerType": "Local authority maintained schools",
+              "providerSubType": "Community school"
+            },
+            {
+              "providerType": "Local authority maintained schools",
+              "providerSubType": "Voluntary controlled school"
+            },
+            {
+              "providerType": "Local authority maintained schools",
+              "providerSubType": "Foundation school"
+            },
+            {
+              "providerType": "Local authority maintained schools",
+              "providerSubType": "Voluntary aided school"
+            }
+          ],
+          "providerStatus": [
+            "Open",
+            "Open, but proposed to close",
+            "Closed"
+          ]
+        },
+        {
+          "groupingReason": "Contracting",
+          "organisationGroupTypeCode": "LocalAuthority",
+          "groupTypeIdentifier": "UKPRN",
+          "groupTypeClassification": "LegalEntity",
+          "providerTypeMatch": [
+            {
+              "providerType": "Local",
+              "providerSubType": "10LAU"
+            },
+            {
+              "providerType": "Local Authority",
+              "providerSubType": "Local Authority"
+            }
+          ],
+          "providerStatus": [
+            "Open",
+            "Open, but proposed to close",
+            "Closed"
+          ]
+        },
+        {
+          "groupingReason": "Information",
+          "organisationGroupTypeCode": "LocalAuthority",
+          "groupTypeIdentifier": "LACode",
+          "groupTypeClassification": "GeographicalBoundary",
+          "providerTypeMatch": [
+            {
+              "providerType": "Local",
+              "providerSubType": "10LAU"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "22OTH"
+            },
+            {
+              "providerType": "Schoo",
+              "providerSubType": "08SSF"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "11ACA"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "FSAP"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "17NMF"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "12FSC"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "13SSA"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "19FSS"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "15UTC"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "14CTC"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "FS1619"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "22AAP"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "01GFE"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "02IPP"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "18ISP"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "03SFC"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "04AHC"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "07HEP"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "05ADC"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "06SDC"
+            },
+            {
+              "providerType": "N1618",
+              "providerSubType": "16NPF"
+            },
+            {
+              "providerType": "Local Authority",
+              "providerSubType": "Local Authority"
+            },
+            {
+              "providerType": "16-19 Provider",
+              "providerSubType": "Other"
+            },
+            {
+              "providerType": "16-19 Provider",
+              "providerSubType": "Independent Learning Provider"
+            },
+            {
+              "providerType": "Non Programme Funded Provider",
+              "providerSubType": "Non Programme Funded Provider"
+            },
+            {
+              "providerType": "Local Authority maintained schools",
+              "providerSubType": "Pupil referral unit"
+            },
+            {
+              "providerType": "Local Authority maintained schools",
+              "providerSubType": "Community school"
+            },
+            {
+              "providerType": "Local Authority maintained schools",
+              "providerSubType": "Voluntary controlled school"
+            },
+            {
+              "providerType": "Local Authority maintained schools",
+              "providerSubType": "Foundation school"
+            },
+            {
+              "providerType": "Local Authority maintained schools",
+              "providerSubType": "Voluntary aided school"
+            },
+            {
+              "providerType": "Academies",
+              "providerSubType": "Academy converter"
+            },
+            {
+              "providerType": "Academies",
+              "providerSubType": "Academy sponsor led"
+            },
+            {
+              "providerType": "Academies",
+              "providerSubType": "Academy 16-19 converter"
+            },
+            {
+              "providerType": "Academies",
+              "providerSubType": "Academy alternative provision converter"
+            },
+            {
+              "providerType": "Academies",
+              "providerSubType": "Academy 16 to 19 sponsor led"
+            },
+            {
+              "providerType": "Academies",
+              "providerSubType": "Academy alternative provision sponsor led"
+            },
+            {
+              "providerType": "Academies",
+              "providerSubType": "Academy special converter"
+            },
+            {
+              "providerType": "Academies",
+              "providerSubType": "Academy special sponsor led"
+            },
+            {
+              "providerType": "Free schools",
+              "providerSubType": "University technical college"
+            },
+            {
+              "providerType": "Free schools",
+              "providerSubType": "Free schools"
+            },
+            {
+              "providerType": "Free schools",
+              "providerSubType": "Free schools 16 to 19"
+            },
+            {
+              "providerType": "Free schools",
+              "providerSubType": "Free schools alternative provision"
+            },
+            {
+              "providerType": "Free schools",
+              "providerSubType": "Free schools special"
+            },
+            {
+              "providerType": "Free schools",
+              "providerSubType": "Studio schools"
+            },
+            {
+              "providerType": "Independent schools",
+              "providerSubType": "City technology college"
+            },
+            {
+              "providerType": "Independent schools",
+              "providerSubType": "Other independent special school"
+            },
+            {
+              "providerType": "Colleges",
+              "providerSubType": "Further education"
+            },
+            {
+              "providerType": "Colleges",
+              "providerSubType": "Sixth form centres"
+            },
+            {
+              "providerType": "Other types",
+              "providerSubType": "Special post 16 institution"
+            },
+            {
+              "providerType": "Universities",
+              "providerSubType": "Higher education institutions"
+            },
+            {
+              "providerType": "Independent schools",
+              "providerSubType": "Other independent school"
+            }
+          ],
+          "providerStatus": [
+            "Open",
+            "Open, but proposed to close",
+            "Closed"
+          ]
+        },
+        {
+          "groupingReason": "Payment",
+          "organisationGroupTypeCode": "AcademyTrust",
+          "groupTypeIdentifier": "UKPRN",
+          "groupTypeClassification": "LegalEntity",
+          "providerTypeMatch": [
+            {
+              "providerType": "Acade",
+              "providerSubType": "11ACA"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "FSAP"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "17NMF"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "12FSC"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "13SSA"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "19FSS"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "15UTC"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "14CTC"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "FS1619"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "22AAP"
+            },
+            {
+              "providerType": "Academies",
+              "providerSubType": "Academy converter"
+            },
+            {
+              "providerType": "Academies",
+              "providerSubType": "Academy sponsor led"
+            },
+            {
+              "providerType": "Academies",
+              "providerSubType": "Academy 16-19 converter"
+            },
+            {
+              "providerType": "Academies",
+              "providerSubType": "Academy alternative provision converter"
+            },
+            {
+              "providerType": "Academies",
+              "providerSubType": "Academy 16 to 19 sponsor led"
+            },
+            {
+              "providerType": "Academies",
+              "providerSubType": "Academy alternative provision sponsor led"
+            },
+            {
+              "providerType": "Academies",
+              "providerSubType": "Academy special converter"
+            },
+            {
+              "providerType": "Academies",
+              "providerSubType": "Academy special sponsor led"
+            },
+            {
+              "providerType": "Free schools",
+              "providerSubType": "University technical college"
+            },
+            {
+              "providerType": "Free schools",
+              "providerSubType": "Free schools"
+            },
+            {
+              "providerType": "Free schools",
+              "providerSubType": "Free schools 16 to 19"
+            },
+            {
+              "providerType": "Free schools",
+              "providerSubType": "Free schools alternative provision"
+            },
+            {
+              "providerType": "Free schools",
+              "providerSubType": "Free schools special"
+            },
+            {
+              "providerType": "Free schools",
+              "providerSubType": "Studio schools"
+            },
+            {
+              "providerType": "Independent schools",
+              "providerSubType": "City technology college"
+            },
+            {
+              "providerType": "Independent schools",
+              "providerSubType": "Other independent special school"
+            }
+          ],
+          "providerStatus": [
+            "Open",
+            "Open, but proposed to close",
+            "Closed"
+          ]
+        },
+        {
+          "groupingReason": "Contracting",
+          "organisationGroupTypeCode": "Provider",
+          "groupTypeIdentifier": "UKPRN",
+          "groupTypeClassification": "LegalEntity",
+          "providerTypeMatch": [
+            {
+              "providerType": "Furth",
+              "providerSubType": "01GFE"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "02IPP"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "18ISP"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "03SFC"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "04AHC"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "07HEP"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "05ADC"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "06SDC"
+            },
+            {
+              "providerType": "N1618",
+              "providerSubType": "16NPF"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "22OTH"
+            },
+            {
+              "providerType": "16-19 Provider",
+              "providerSubType": "Other"
+            },
+            {
+              "providerType": "16-19 Provider",
+              "providerSubType": "Independent Learning Provider"
+            },
+            {
+              "providerType": "Non Programme Funded Provider",
+              "providerSubType": "Non Programme Funded Provider"
+            },
+            {
+              "providerType": "Colleges",
+              "providerSubType": "Further education"
+            },
+            {
+              "providerType": "Colleges",
+              "providerSubType": "Sixth form centres"
+            },
+            {
+              "providerType": "Other types",
+              "providerSubType": "Special post 16 institution"
+            },
+            {
+              "providerType": "Universities",
+              "providerSubType": "Higher education institutions"
+            },
+            {
+              "providerType": "Independent schools",
+              "providerSubType": "Other independent school"
+            }
+          ],
+          "providerStatus": [
+            "Open",
+            "Open, but proposed to close",
+            "Closed"
+          ]
+        },
+        {
+          "groupingReason": "Indicative",
+          "organisationGroupTypeCode": "Provider",
+          "groupTypeIdentifier": "UKPRN",
+          "groupTypeClassification": "LegalEntity",
+          "providerTypeMatch": [],
+          "providerStatus": [
+            "Proposed to open",
+            "Pending approval"
+          ]
+        }
+      ]
+    },
+    {
+      "channelCode": "Payment",
+      "isVisible": false,
+      "organisationGroupings": [
+        {
+          "groupingReason": "Payment",
+          "organisationGroupTypeCode": "AcademyTrust",
+          "groupTypeIdentifier": "UKPRN",
+          "groupTypeClassification": "LegalEntity",
+          "providerTypeMatch": [],
+          "providerStatus": []
+        }
+      ],
+      "providerTypeMatch": [
+        {
+          "providerType": "Acade",
+          "providerSubType": "11ACA"
+        },
+        {
+          "providerType": "Acade",
+          "providerSubType": "FSAP"
+        },
+        {
+          "providerType": "Acade",
+          "providerSubType": "17NMF"
+        },
+        {
+          "providerType": "Acade",
+          "providerSubType": "12FSC"
+        },
+        {
+          "providerType": "Acade",
+          "providerSubType": "13SSA"
+        },
+        {
+          "providerType": "Acade",
+          "providerSubType": "19FSS"
+        },
+        {
+          "providerType": "Acade",
+          "providerSubType": "15UTC"
+        },
+        {
+          "providerType": "Acade",
+          "providerSubType": "14CTC"
+        },
+        {
+          "providerType": "Acade",
+          "providerSubType": "FS1619"
+        },
+        {
+          "providerType": "Acade",
+          "providerSubType": "22AAP"
+        },
+        {
+          "providerType": "Academies",
+          "providerSubType": "Academy converter"
+        },
+        {
+          "providerType": "Academies",
+          "providerSubType": "Academy sponsor led"
+        },
+        {
+          "providerType": "Academies",
+          "providerSubType": "Academy 16-19 converter"
+        },
+        {
+          "providerType": "Academies",
+          "providerSubType": "Academy alternative provision converter"
+        },
+        {
+          "providerType": "Academies",
+          "providerSubType": "Academy 16 to 19 sponsor led"
+        },
+        {
+          "providerType": "Academies",
+          "providerSubType": "Academy alternative provision sponsor led"
+        },
+        {
+          "providerType": "Academies",
+          "providerSubType": "Academy special converter"
+        },
+        {
+          "providerType": "Academies",
+          "providerSubType": "Academy special sponsor led"
+        },
+        {
+          "providerType": "Free schools",
+          "providerSubType": "University technical college"
+        },
+        {
+          "providerType": "Free schools",
+          "providerSubType": "Free schools"
+        },
+        {
+          "providerType": "Free schools",
+          "providerSubType": "Free schools 16 to 19"
+        },
+        {
+          "providerType": "Free schools",
+          "providerSubType": "Free schools alternative provision"
+        },
+        {
+          "providerType": "Free schools",
+          "providerSubType": "Free schools special"
+        },
+        {
+          "providerType": "Free schools",
+          "providerSubType": "Studio schools"
+        },
+        {
+          "providerType": "Independent schools",
+          "providerSubType": "City technology college"
+        },
+        {
+          "providerType": "Independent schools",
+          "providerSubType": "Other independent special school"
+        }
+      ],
+      "providerStatus": [
+        "Open",
+        "Open, but proposed to close",
+        "Closed"
+      ]
+    },
+    {
+      "channelCode": "Contracting",
+      "isVisible": false,
+      "organisationGroupings": [
+        {
+          "groupingReason": "Contracting",
+          "organisationGroupTypeCode": "LocalAuthoritySsf",
+          "groupTypeIdentifier": "UKPRN",
+          "groupTypeClassification": "LegalEntity",
+          "providerTypeMatch": [
+            {
+              "providerType": "Schoo",
+              "providerSubType": "08SSF"
+            },
+            {
+              "providerType": "Local authority maintained schools",
+              "providerSubType": "Pupil referral unit"
+            },
+            {
+              "providerType": "Local authority maintained schools",
+              "providerSubType": "Community school"
+            },
+            {
+              "providerType": "Local authority maintained schools",
+              "providerSubType": "Voluntary controlled school"
+            },
+            {
+              "providerType": "Local authority maintained schools",
+              "providerSubType": "Foundation school"
+            },
+            {
+              "providerType": "Local authority maintained schools",
+              "providerSubType": "Voluntary aided school"
+            }
+          ],
+          "providerStatus": []
+        },
+        {
+          "groupingReason": "Contracting",
+          "organisationGroupTypeCode": "LocalAuthority",
+          "groupTypeIdentifier": "UKPRN",
+          "groupTypeClassification": "LegalEntity",
+          "providerTypeMatch": [
+            {
+              "providerType": "Local",
+              "providerSubType": "10LAU"
+            },
+            {
+              "providerType": "Local Authority",
+              "providerSubType": "Local Authority"
+            }
+          ],
+          "providerStatus": []
+        },
+        {
+          "groupingReason": "Contracting",
+          "organisationGroupTypeCode": "Provider",
+          "groupTypeIdentifier": "UKPRN",
+          "groupTypeClassification": "LegalEntity",
+          "providerTypeMatch": [
+            {
+              "providerType": "Furth",
+              "providerSubType": "01GFE"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "02IPP"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "18ISP"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "03SFC"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "04AHC"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "07HEP"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "05ADC"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "06SDC"
+            },
+            {
+              "providerType": "N1618",
+              "providerSubType": "16NPF"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "22OTH"
+            },
+            {
+              "providerType": "16-19 Provider",
+              "providerSubType": "Other"
+            },
+            {
+              "providerType": "16-19 Provider",
+              "providerSubType": "Independent Learning Provider"
+            },
+            {
+              "providerType": "Non Programme Funded Provider",
+              "providerSubType": "Non Programme Funded Provider"
+            },
+            {
+              "providerType": "Colleges",
+              "providerSubType": "Further education"
+            },
+            {
+              "providerType": "Colleges",
+              "providerSubType": "Sixth form centres"
+            },
+            {
+              "providerType": "Other types",
+              "providerSubType": "Special post 16 institution"
+            },
+            {
+              "providerType": "Universities",
+              "providerSubType": "Higher education institutions"
+            },
+            {
+              "providerType": "Independent schools",
+              "providerSubType": "Other independent school"
+            }
+          ]
+        }
+      ],
+      "providerTypeMatch": [
+        {
+          "providerType": "Schoo",
+          "providerSubType": "08SSF"
+        },
+        {
+          "providerType": "Local",
+          "providerSubType": "10LAU"
+        },
+        {
+          "providerType": "Furth",
+          "providerSubType": "01GFE"
+        },
+        {
+          "providerType": "Furth",
+          "providerSubType": "02IPP"
+        },
+        {
+          "providerType": "Furth",
+          "providerSubType": "18ISP"
+        },
+        {
+          "providerType": "Furth",
+          "providerSubType": "03SFC"
+        },
+        {
+          "providerType": "Furth",
+          "providerSubType": "04AHC"
+        },
+        {
+          "providerType": "Furth",
+          "providerSubType": "07HEP"
+        },
+        {
+          "providerType": "Furth",
+          "providerSubType": "05ADC"
+        },
+        {
+          "providerType": "Furth",
+          "providerSubType": "06SDC"
+        },
+        {
+          "providerType": "N1618",
+          "providerSubType": "16NPF"
+        },
+        {
+          "providerType": "Furth",
+          "providerSubType": "22OTH"
+        },
+        {
+          "providerType": "Local Authority",
+          "providerSubType": "Local Authority"
+        },
+        {
+          "providerType": "16-19 Provider",
+          "providerSubType": "Other"
+        },
+        {
+          "providerType": "16-19 Provider",
+          "providerSubType": "Independent Learning Provider"
+        },
+        {
+          "providerType": "Non Programme Funded Provider",
+          "providerSubType": "Non Programme Funded Provider"
+        },
+        {
+          "providerType": "Local authority maintained schools",
+          "providerSubType": "Pupil referral unit"
+        },
+        {
+          "providerType": "Local authority maintained schools",
+          "providerSubType": "Community school"
+        },
+        {
+          "providerType": "Local authority maintained schools",
+          "providerSubType": "Voluntary controlled school"
+        },
+        {
+          "providerType": "Local authority maintained schools",
+          "providerSubType": "Foundation school"
+        },
+        {
+          "providerType": "Local authority maintained schools",
+          "providerSubType": "Voluntary aided school"
+        },
+        {
+          "providerType": "Colleges",
+          "providerSubType": "Further education"
+        },
+        {
+          "providerType": "Colleges",
+          "providerSubType": "Sixth form centres"
+        },
+        {
+          "providerType": "Other types",
+          "providerSubType": "Special post 16 institution"
+        },
+        {
+          "providerType": "Universities",
+          "providerSubType": "Higher education institutions"
+        }
+      ],
+      "providerStatus": [
+        "Open",
+        "Open, but proposed to close",
+        "Closed"
+      ]
+    },
+    {
+      "channelCode": "SpecToSpec",
+      "isVisible": true,
+      "organisationGroupings": [
+        {
+          "groupingReason": "Payment",
+          "organisationGroupTypeCode": "Provider",
+          "groupTypeIdentifier": "UKPRN",
+          "groupTypeClassification": "LegalEntity",
+          "providerTypeMatch": [
+            {
+              "providerType": "Acade",
+              "providerSubType": "11ACA"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "FSAP"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "17NMF"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "12FSC"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "13SSA"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "19FSS"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "15UTC"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "14CTC"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "FS1619"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "22AAP"
+            },
+            {
+              "providerType": "Academies",
+              "providerSubType": "Academy converter"
+            },
+            {
+              "providerType": "Academies",
+              "providerSubType": "Academy sponsor led"
+            },
+            {
+              "providerType": "Academies",
+              "providerSubType": "Academy 16-19 converter"
+            },
+            {
+              "providerType": "Academies",
+              "providerSubType": "Academy alternative provision converter"
+            },
+            {
+              "providerType": "Academies",
+              "providerSubType": "Academy 16 to 19 sponsor led"
+            },
+            {
+              "providerType": "Academies",
+              "providerSubType": "Academy alternative provision sponsor led"
+            },
+            {
+              "providerType": "Academies",
+              "providerSubType": "Academy special converter"
+            },
+            {
+              "providerType": "Academies",
+              "providerSubType": "Academy special sponsor led"
+            },
+            {
+              "providerType": "Free schools",
+              "providerSubType": "University technical college"
+            },
+            {
+              "providerType": "Free schools",
+              "providerSubType": "Free schools"
+            },
+            {
+              "providerType": "Free schools",
+              "providerSubType": "Free schools 16 to 19"
+            },
+            {
+              "providerType": "Free schools",
+              "providerSubType": "Free schools alternative provision"
+            },
+            {
+              "providerType": "Free schools",
+              "providerSubType": "Free schools special"
+            },
+            {
+              "providerType": "Free schools",
+              "providerSubType": "Studio schools"
+            },
+            {
+              "providerType": "Independent schools",
+              "providerSubType": "City technology college"
+            },
+            {
+              "providerType": "Independent schools",
+              "providerSubType": "Other independent special school"
+            },
+            {
+              "providerType": "Independent schools",
+              "providerSubType": "Other independent school"
+            }
+          ],
+          "providerStatus": []
+        },
+        {
+          "groupingReason": "Contracting",
+          "organisationGroupTypeCode": "Provider",
+          "groupTypeIdentifier": "UKPRN",
+          "groupTypeClassification": "LegalEntity",
+          "providerTypeMatch": [
+            {
+              "providerType": "Schoo",
+              "providerSubType": "08SSF"
+            },
+            {
+              "providerType": "Local authority maintained schools",
+              "providerSubType": "Pupil referral unit"
+            },
+            {
+              "providerType": "Local authority maintained schools",
+              "providerSubType": "Community school"
+            },
+            {
+              "providerType": "Local authority maintained schools",
+              "providerSubType": "Voluntary controlled school"
+            },
+            {
+              "providerType": "Local authority maintained schools",
+              "providerSubType": "Foundation school"
+            },
+            {
+              "providerType": "Local authority maintained schools",
+              "providerSubType": "Voluntary aided school"
+            },
+            {
+              "providerType": "Local",
+              "providerSubType": "10LAU"
+            },
+            {
+              "providerType": "Local Authority",
+              "providerSubType": "Local Authority"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "01GFE"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "02IPP"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "18ISP"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "03SFC"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "04AHC"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "07HEP"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "05ADC"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "06SDC"
+            },
+            {
+              "providerType": "N1618",
+              "providerSubType": "16NPF"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "22OTH"
+            },
+            {
+              "providerType": "16-19 Provider",
+              "providerSubType": "Other"
+            },
+            {
+              "providerType": "16-19 Provider",
+              "providerSubType": "Independent Learning Provider"
+            },
+            {
+              "providerType": "Non Programme Funded Provider",
+              "providerSubType": "Non Programme Funded Provider"
+            },
+            {
+              "providerType": "Colleges",
+              "providerSubType": "Further education"
+            },
+            {
+              "providerType": "Colleges",
+              "providerSubType": "Sixth form centres"
+            },
+            {
+              "providerType": "Other types",
+              "providerSubType": "Special post 16 institution"
+            },
+            {
+              "providerType": "Universities",
+              "providerSubType": "Higher education institutions"
+            },
+            {
+              "providerType": "Independent schools",
+              "providerSubType": "Other independent school"
+            }
+          ],
+          "providerStatus": []
+        }
+      ],
+      "providerTypeMatch": [
+        {
+          "providerType": "Acade",
+          "providerSubType": "11ACA"
+        },
+        {
+          "providerType": "Acade",
+          "providerSubType": "FSAP"
+        },
+        {
+          "providerType": "Acade",
+          "providerSubType": "17NMF"
+        },
+        {
+          "providerType": "Acade",
+          "providerSubType": "12FSC"
+        },
+        {
+          "providerType": "Acade",
+          "providerSubType": "13SSA"
+        },
+        {
+          "providerType": "Acade",
+          "providerSubType": "19FSS"
+        },
+        {
+          "providerType": "Acade",
+          "providerSubType": "15UTC"
+        },
+        {
+          "providerType": "Acade",
+          "providerSubType": "14CTC"
+        },
+        {
+          "providerType": "Acade",
+          "providerSubType": "FS1619"
+        },
+        {
+          "providerType": "Acade",
+          "providerSubType": "22AAP"
+        },
+        {
+          "providerType": "Academies",
+          "providerSubType": "Academy converter"
+        },
+        {
+          "providerType": "Academies",
+          "providerSubType": "Academy sponsor led"
+        },
+        {
+          "providerType": "Academies",
+          "providerSubType": "Academy 16-19 converter"
+        },
+        {
+          "providerType": "Academies",
+          "providerSubType": "Academy alternative provision converter"
+        },
+        {
+          "providerType": "Academies",
+          "providerSubType": "Academy 16 to 19 sponsor led"
+        },
+        {
+          "providerType": "Academies",
+          "providerSubType": "Academy alternative provision sponsor led"
+        },
+        {
+          "providerType": "Academies",
+          "providerSubType": "Academy special converter"
+        },
+        {
+          "providerType": "Academies",
+          "providerSubType": "Academy special sponsor led"
+        },
+        {
+          "providerType": "Free schools",
+          "providerSubType": "University technical college"
+        },
+        {
+          "providerType": "Free schools",
+          "providerSubType": "Free schools"
+        },
+        {
+          "providerType": "Free schools",
+          "providerSubType": "Free schools 16 to 19"
+        },
+        {
+          "providerType": "Free schools",
+          "providerSubType": "Free schools alternative provision"
+        },
+        {
+          "providerType": "Free schools",
+          "providerSubType": "Free schools special"
+        },
+        {
+          "providerType": "Free schools",
+          "providerSubType": "Studio schools"
+        },
+        {
+          "providerType": "Independent schools",
+          "providerSubType": "City technology college"
+        },
+        {
+          "providerType": "Independent schools",
+          "providerSubType": "Other independent special school"
+        },
+        {
+          "providerType": "Schoo",
+          "providerSubType": "08SSF"
+        },
+        {
+          "providerType": "Local",
+          "providerSubType": "10LAU"
+        },
+        {
+          "providerType": "Furth",
+          "providerSubType": "01GFE"
+        },
+        {
+          "providerType": "Furth",
+          "providerSubType": "02IPP"
+        },
+        {
+          "providerType": "Furth",
+          "providerSubType": "18ISP"
+        },
+        {
+          "providerType": "Furth",
+          "providerSubType": "03SFC"
+        },
+        {
+          "providerType": "Furth",
+          "providerSubType": "04AHC"
+        },
+        {
+          "providerType": "Furth",
+          "providerSubType": "07HEP"
+        },
+        {
+          "providerType": "Furth",
+          "providerSubType": "05ADC"
+        },
+        {
+          "providerType": "Furth",
+          "providerSubType": "06SDC"
+        },
+        {
+          "providerType": "N1618",
+          "providerSubType": "16NPF"
+        },
+        {
+          "providerType": "Furth",
+          "providerSubType": "22OTH"
+        },
+        {
+          "providerType": "Local Authority",
+          "providerSubType": "Local Authority"
+        },
+        {
+          "providerType": "16-19 Provider",
+          "providerSubType": "Other"
+        },
+        {
+          "providerType": "16-19 Provider",
+          "providerSubType": "Independent Learning Provider"
+        },
+        {
+          "providerType": "Non Programme Funded Provider",
+          "providerSubType": "Non Programme Funded Provider"
+        },
+        {
+          "providerType": "Local authority maintained schools",
+          "providerSubType": "Pupil referral unit"
+        },
+        {
+          "providerType": "Local authority maintained schools",
+          "providerSubType": "Community school"
+        },
+        {
+          "providerType": "Local authority maintained schools",
+          "providerSubType": "Voluntary controlled school"
+        },
+        {
+          "providerType": "Local authority maintained schools",
+          "providerSubType": "Foundation school"
+        },
+        {
+          "providerType": "Local authority maintained schools",
+          "providerSubType": "Voluntary aided school"
+        },
+        {
+          "providerType": "Colleges",
+          "providerSubType": "Further education"
+        },
+        {
+          "providerType": "Colleges",
+          "providerSubType": "Sixth form centres"
+        },
+        {
+          "providerType": "Other types",
+          "providerSubType": "Special post 16 institution"
+        },
+        {
+          "providerType": "Universities",
+          "providerSubType": "Higher education institutions"
+        }
+      ],
+      "providerStatus": [
+        "Open",
+        "Open, but proposed to close",
+        "Closed"
+      ]
+    }
+  ],
+  "releaseActionGroups": [
+    {
+      "sortOrder": 1,
+      "description": "Release all",
+      "channelCodes": [
+        "SpecToSpec"
+      ],
+      "id": "all",
+      "name": "Release to all channels"
+    }
+  ],
+  "specToSpecChannelCode": "SpecToSpec",
+  "enableCarryForward": false,
+  "enableInformationLineAggregation": true,
+  "useFDSData": true
+}

@@ -1,0 +1,1063 @@
+description: This dataset covers business case data for 16-19 providers
+fundingStreamId: 1619
+version: '1'
+tableDefinitions:
+- id: '1780701'
+  name: 16-19 Business Case
+  description: This dataset covers business case data for 16-19 providers
+  fieldDefinitions:
+  - id: '1780702'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '1780703'
+    name: UPIN
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '1780704'
+    name: BC Students Band 1 Total
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780705'
+    name: BC Students Band 2 Total
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780706'
+    name: BC Students Band 3 Total
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780707'
+    name: BC Students Band 4a Total
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780708'
+    name: BC Students Band 4b Total
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780709'
+    name: BC Students Band 5 Total
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780710'
+    name: BC Students Band 1 FTEs
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780711'
+    name: Comment BC 1619 Students
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780712'
+    name: BC Proportions B1
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780713'
+    name: BC Proportions B2
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780714'
+    name: BC Proportions B3
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780715'
+    name: BC Proportions B4
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780716'
+    name: BC Proportions B5
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780717'
+    name: BC Proportions FTEs
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780718'
+    name: Comment BC Proportions
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780719'
+    name: BC Ratio
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780720'
+    name: BC Ratio High Needs
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780721'
+    name: Comment BC Ratio
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780722'
+    name: BC Academies Estimates
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780723'
+    name: Comment BC Academies Estimates
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780724'
+    name: BC Exception to Lagged Students
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780725'
+    name: Comment BC Exception to Lagged Students 
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780726'
+    name: BC Exception for R04 merger
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780727'
+    name: Comment BC Exception for R04 Merger 
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780728'
+    name: BC Infrastructure
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780729'
+    name: Comment BC Infrastructure 
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780730'
+    name: BC High Needs Students 16-19
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780731'
+    name: BC High Needs Students 19-24
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780732'
+    name: BC High Needs Students MSS
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780733'
+    name: BC High Needs Students Maintained SSF
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780734'
+    name: Comment BC High Needs 
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780735'
+    name: Comment BC SPI 
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780736'
+    name: BC Care Leavers
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780737'
+    name: BC Care Standards Students
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780738'
+    name: BC Free Meals Students
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780739'
+    name: BC R14 Total Students(Exc 14-16)
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780740'
+    name: Comment BC Care Leavers 
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780741'
+    name: Comment BC Care Standards Students 
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780742'
+    name: Comment BC Free Meals Students 
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780743'
+    name: Comment BC Total Students 
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780744'
+    name: BC CDF qualifying students
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780745'
+    name: BC CDF funded students
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780794'
+    name: Comment CDF
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780746'
+    name: BC Advanced Maths Eligible Students
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780747'
+    name: BC Advanced Maths Baseline Students
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780795'
+    name: Comment Advanced Maths
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780748'
+    name: BC Level 3 English and Maths Instances - 1 Year Programme
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780749'
+    name: BC Level 3 English and Maths Instances - 2 Year Programme
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780796'
+    name: Comment Level 3 English and Maths
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780750'
+    name: BC High Value Course Premium Students
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780797'
+    name: BC HVC school and college leavers additional students
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780798'
+    name: BC HVC school and college leavers baseline
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780799'
+    name: Comment HVC school and college leavers
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780751'
+    name: BC Factor Programme Cost Weighting
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780752'
+    name: BC Factor Retention
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780753'
+    name: BC Factor Dis Block 1
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780754'
+    name: BC Factor Dis Block 2 instances per student
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780755'
+    name: BC Factor Area Cost
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780756'
+    name: Comment BC Factors 
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780757'
+    name: BC Bursary Lump Sum
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780758'
+    name: BC Residential Bursary Funding
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780759'
+    name: BC Residential Student Support
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780760'
+    name: BC Free meals students exceptions
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780761'
+    name: BC Free Meals Percentage
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780762'
+    name: BC Free Meals funding
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780763'
+    name: BC Bursary Lump Sum MSS
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780764'
+    name: Bursary Baseline (19/20) Adjustment
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780765'
+    name: Bursary Baseline (19/20) Adjustment MSS
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780766'
+    name: Comment Bursary Baseline
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780767'
+    name: Bursary In Year Growth
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780768'
+    name: BC Financial Disadvantage Instances
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780769'
+    name: BC Travel Instances
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780770'
+    name: BC Industry Placement Instances
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1788000'
+    name: BC MSS Financial Disadvantage Instances
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1788001'
+    name: BC MSS Travel Instances
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780771'
+    name: Comment BC Learner support 
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780772'
+    name: BC large programmes 10perc students
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780773'
+    name: BC large programmes 20perc students
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780774'
+    name: Comment BC Large programmes 
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780775'
+    name: BC CoF non comp R14 S05 Band 1 Total
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780776'
+    name: BC CoF non comp R14 S05 Band 2 Total
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780777'
+    name: BC CoF non comp R14 S05 Band 3 Total
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780778'
+    name: BC CoF non comp R14 S05 Band 4 Total
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780779'
+    name: BC CoF non comp R14 S05 Band 5 Total
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780780'
+    name: BC CoF non comp R14 S05 Band 1 FTEs
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780781'
+    name: Comment BC CoF non comp 
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780782'
+    name: BC Cof Comp R14 S05 Band 1
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780783'
+    name: BC Cof Comp R14 S05 Band 2
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780784'
+    name: BC Cof Comp R14 S05 Band 3
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780785'
+    name: BC Cof Comp R14 S05 Band 4
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780786'
+    name: BC Cof Comp R14 S05 Band 5
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780787'
+    name: BC Cof Comp R14 S05 Band 1 FTEs
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780788'
+    name: Comment BC Cof Comp
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780789'
+    name: BC T Level Band 9 Total
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780790'
+    name: BC T Level Band 8 Total
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780791'
+    name: BC T Level Band 7 Total
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780792'
+    name: BC T Level Band 6 Total
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780793'
+    name: BC 16-19 Teachers Pension Scheme Grant
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780999'
+    name: BC POG Number on Roll
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780994'
+    name: BC SUG Capacity
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780995'
+    name: BC Bursary Reduction For Free Meals
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780996'
+    name: BC RSS Total Students
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+  - id: '1780997'
+    name: BC T level Industry Placement Proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Business Case
+id: '1780700'
+name: 16-19 Business Case
+validateProviders: Yes
+validateProvidersByYearRange: 2
+converterEligible: Yes

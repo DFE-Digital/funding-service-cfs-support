@@ -1,0 +1,268 @@
+description: Final Baseline
+tableDefinitions:
+- id: '1211000'
+  name: Final Baseline
+  description: Final Baseline
+  fieldDefinitions:
+  - id: '1211001'
+    name: UPIN
+    identifierFieldType: UPIN
+    matchExpression: 
+    description: The UPIN identifier for the academy
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:  
+  - id: '1211002'
+    name: LAESTAB
+    identifierFieldType:  
+    matchExpression: 
+    description: Local authority establishement number
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1211003'
+    name: Provider_Name
+    identifierFieldType:  
+    matchExpression: 
+    description: Name of the provider
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '1211004'
+    name: 17-18 MFG NOR
+    identifierFieldType: 
+    matchExpression: 
+    description: 17-18 MFG NOR
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1211005'
+    name: 17-18 Rates 
+    identifierFieldType:  
+    matchExpression: 
+    description: 17-18 Rates
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1211006'
+    name: 17-18 Post MFG Budget
+    identifierFieldType:  
+    matchExpression: 
+    description: 17-18 Post MFG Budget
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1211007'
+    name: 17-18 Opening / Closing
+    identifierFieldType:  
+    matchExpression: 
+    description: 17-18 Opening / Closing
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1211008'
+    name: Additional lump sum for schools amalgamated during FY16-17
+    identifierFieldType:  
+    matchExpression: 
+    description: Additional lump sum for schools amalgamated during FY16-17
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1211009'
+    name: Adjusted 17-18 MFG NOR
+    identifierFieldType:  
+    matchExpression: 
+    description: Adjusted 17-18 MFG NOR
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1211010'
+    name: Adjusted 17-18 Rates
+    identifierFieldType:  
+    matchExpression: 
+    description: Adjusted 17-18 Rates
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1211011'
+    name: Adjustment to 17-18 Post MFG Budget
+    identifierFieldType:  
+    matchExpression: 
+    description: Adjustment to 17-18 Post MFG Budget
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1211012'
+    name: Adjustment to 17-18 Post MFG Budget From Local Factors Column AA 
+    identifierFieldType:  
+    matchExpression: 
+    description: Adjustment to 17-18 Post MFG Budget From Local Factors Column AA 
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1211013'
+    name: Adjusted 17-18 Post MFG Budget
+    identifierFieldType:  
+    matchExpression: 
+    description: Adjusted 17-18 Post MFG Budget
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1211014'
+    name: Adjusted 17-18 Opening / Closing
+    identifierFieldType:  
+    matchExpression: 
+    description: Adjusted 17-18 Opening / Closing
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1211015'
+    name: Adjusted Additional lump sum for schools amalgamated during FY16-17
+    identifierFieldType:  
+    matchExpression: 
+    description: Adjusted Additional lump sum for schools amalgamated during FY16-17
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1211016'
+    name: Comments
+    identifierFieldType:  
+    matchExpression: 
+    description: Comments
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1211017'
+    name: 17-18 Approved MFG Exemptions 1
+    identifierFieldType:  
+    matchExpression: 
+    description: 17-18 Approved MFG Exemptions 1 
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1211018'
+    name: 17-18 Approved MFG Exemptions 2
+    identifierFieldType:  
+    matchExpression: 
+    description: 17-18 Approved MFG Exemptions 2
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1211019'
+    name: 17-18 Approved MFG Exemptions 3
+    identifierFieldType:  
+    matchExpression: 
+    description: 17-18 Approved MFG Exemptions 3
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1211020'
+    name: 17-18 Technical adjustment 1:reserved for removal of LAC funding from the MFG SBS total
+    identifierFieldType:  
+    matchExpression: 
+    description: 17-18 Technical adjustment 1:reserved for removal of LAC funding from the MFG SBS total
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1211021'
+    name: 17-18 Technical adjustment 2
+    identifierFieldType:  
+    matchExpression: 
+    description: 17-18 Technical adjustment 2
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1211022'
+    name: 17-18 Technical adjustment 3 
+    identifierFieldType:  
+    matchExpression: 
+    description: 17-18 Technical adjustment 3 
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1211023'
+    name: 17-18 Lump sum and Sparsity funding (inc add lump sum for small sch), 17-18 additional lump sum (to be exc from the MFG bl)
+    identifierFieldType:  
+    matchExpression: 
+    description: 17-18 Lump sum and Sparsity funding (inc add lump sum for small sch), 17-18 additional lump sum (to be exc from the MFG bl)
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+  - id: '1211024'
+    name: 17-18 Post MFG per pupil SBS
+    identifierFieldType:  
+    matchExpression: 
+    description: 17-18 Post MFG per pupil SBS
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1211025'
+    name: 17-18 MFG SBS Total
+    identifierFieldType:  
+    matchExpression: 
+    description: 17-18 MFG SBS Total
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1211026'
+    name: 17-18 MFG SBS Per Pupil
+    identifierFieldType:  
+    matchExpression: 
+    description: 17-18 MFG SBS Per Pupil
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:                                                                          
+id: '1210999'
+name: Final Baseline

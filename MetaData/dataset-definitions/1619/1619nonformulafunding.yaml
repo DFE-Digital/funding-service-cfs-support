@@ -1,0 +1,83 @@
+description: This dataset covers non formula funded activity data e.g. PE and Sports Premium, DADA etc
+fundingStreamId: 1619
+version: '1'
+tableDefinitions:
+- id: '1780601'
+  name: 16-19 Non Formula Funding
+  description: This dataset covers non formula funded activity data e.g. PE and Sports Premium, DADA etc
+  fieldDefinitions:
+  - id: '1780602'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '1780603'
+    name: UPIN
+    identifierFieldType: 
+    matchExpression: 
+    type: Integer
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details 
+  - id: '1780619'
+    name: NFF Disadvantaged Students Accommodation Costs
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Accommodation fund that applies to specialist Maths Schools
+  - id: '1780622'
+    name: NFF AC-AASE(Sporting excellence Awards)
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Alternative completions allocation for Sporting Excellence award
+  - id: '1780623'
+    name: NFF AC-Sea Fishing
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Alternative completions allocation for Sea Fishing
+  - id: '1780624'
+    name: NFF AC-Creative Sector
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Alternative completions allocation for creative sector
+  - id: '1780638'
+    name: NFF Maths Top Up Funding
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Lump sum amount
+id: '1780600'
+name: 16-19 Non Formula Funding
+validateProviders: Yes
+validateProvidersByYearRange: 2
+converterEligible: Yes

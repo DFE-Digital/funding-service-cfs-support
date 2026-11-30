@@ -1,0 +1,288 @@
+description: Census pupils  
+tableDefinitions:
+- id: '1203000'
+  name: Census pupils
+  description: Census pupils
+  fieldDefinitions:
+  - id: '1203001'
+    name: UPIN
+    identifierFieldType: UPIN
+    matchExpression: 
+    description: The UPIN identifier 
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1203002'
+    name: LAEstab
+    identifierFieldType:  
+    matchExpression: 
+    description: Local authority establishement number
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1203003'
+    name: ESTAB
+    identifierFieldType: 
+    matchExpression: 
+    description: The estblishment number without LA details
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '1203004'
+    name: Provider Name
+    identifierFieldType:  
+    matchExpression: 
+    description: Name of the provider
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1203005'
+    name: NOR
+    identifierFieldType:  
+    matchExpression: 
+    description: NOR
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1203006'
+    name: NOR Primary
+    identifierFieldType:  
+    matchExpression: 
+    description: NOR Primary
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '1203007'
+    name: NOR Y1-5
+    identifierFieldType: 
+    matchExpression: 
+    description: NOR Y1-5
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1203008'
+    name: NOR Y9-11
+    identifierFieldType:  
+    matchExpression: 
+    description: NOR Y9-11
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1203009'
+    name: NOR Secondary
+    identifierFieldType:  
+    matchExpression: 
+    description: NOR Secondary
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1203010'
+    name: NOR KS3
+    identifierFieldType:  
+    matchExpression: 
+    description: NOR KS3
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1203011'
+    name: NOR KS4
+    identifierFieldType:  
+    matchExpression: 
+    description: NOR KS4
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1203012'
+    name: Reception Difference
+    identifierFieldType:  
+    matchExpression: 
+    description: Reception Difference
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1203013'
+    name: NOR Reception
+    identifierFieldType:  
+    matchExpression: 
+    description: NOR Reception
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1203014'
+    name: NOR Y1
+    identifierFieldType:  
+    matchExpression: 
+    description: NOR Y1
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1203015'
+    name: NOR Y2
+    identifierFieldType:  
+    matchExpression: 
+    description: NOR Y2
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1203016'
+    name: NOR Y3
+    identifierFieldType:  
+    matchExpression: 
+    description: NOR Y3
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1203017'
+    name: NOR Y4
+    identifierFieldType:  
+    matchExpression: 
+    description: NOR Y4
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1203018'
+    name: NOR Y5
+    identifierFieldType:  
+    matchExpression: 
+    description: NOR Y5
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1203019'
+    name: NOR Y6
+    identifierFieldType:  
+    matchExpression: 
+    description: NOR Y6
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1203020'
+    name: NOR Y7
+    identifierFieldType:  
+    matchExpression: 
+    description: NOR Y7
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1203021'
+    name: NOR Y8
+    identifierFieldType:  
+    matchExpression: 
+    description: NOR Y8
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1203022'
+    name: NOR Y9
+    identifierFieldType:  
+    matchExpression: 
+    description: NOR Y9
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1203023'
+    name: NOR Y10
+    identifierFieldType:  
+    matchExpression: 
+    description: NOR Y10
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1203024'
+    name: NOR Y11
+    identifierFieldType:  
+    matchExpression: 
+    description: NOR Y11
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1203025'
+    name: NOR Y12
+    identifierFieldType:  
+    matchExpression: 
+    description: NOR Y12
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1203026'
+    name: NOR Y13
+    identifierFieldType:  
+    matchExpression: 
+    description: NOR Y13
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1203027'
+    name: NOR Y14
+    identifierFieldType:  
+    matchExpression: 
+    description: NOR Y14
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1203028'
+    name: FTE Nursery
+    identifierFieldType:  
+    matchExpression: 
+    description: FTE Nursery
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:  
+id: '1202999'
+name: Census Pupils

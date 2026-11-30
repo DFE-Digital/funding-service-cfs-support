@@ -1,0 +1,17 @@
+{
+    "id": "CreateInstructAllocationJob",
+    "messageBusQueue": "calc-events-instruct-generate-allocations",
+    "messageBusTopic": "",
+    "supersedeExistingRunningJobOnEnqueue": true,
+    "requireSpecificationId": true,
+    "requireEntityId": false,
+    "requireMessageBody": false,
+    "requireMessageProperties": [
+        "specification-id"
+    ],
+    "itemCountIsPercentage": false,
+    "timeout": "00:45:00",
+    "completionOutcomeTemplateSuccess": "",
+    "completionOutcomeTemplateFailure": "",
+    "copyOutcomeFromLogWhenSingleLogReported": false
+}

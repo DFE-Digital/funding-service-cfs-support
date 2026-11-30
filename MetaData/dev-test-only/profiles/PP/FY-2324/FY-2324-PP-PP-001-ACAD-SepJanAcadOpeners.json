@@ -1,0 +1,65 @@
+{
+  "pattern": {
+    "profilePatternDisplayName": "Total pupil premium allocation - Sept to Jan Academy openers",
+    "profilePatternDescription": "Pupil premium for Academies and Free schools - September to January Academy openers",
+    "fundingPeriodId": "FY-2324",
+    "fundingStreamId": "PP",
+    "fundingLineId": "PP-001",
+    "profilePatternKey": "SeptJanAcadOpeners",
+    "fundingStreamPeriodStartDate": "2023-04-01T00:00:00",
+    "fundingStreamPeriodEndDate": "2024-04-30T23:59:59",
+    "roundingStrategy": "RoundDown",
+    "reProfilingConfiguration": {
+      "reProfilingEnabled": true,
+      "increasedAmountStrategyKey": "ReProfileDsgFundingLine",
+      "decreasedAmountStrategyKey": "ReProfileDsgFundingLine",
+      "sameAmountStrategyKey": "ReProfileFlatDistributionForRemainingPeriods",
+      "initialFundingStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "initialFundingStrategyWithCatchupKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "initialClosureFundingStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "converterFundingStrategyKey": "ReProfileFlatDistributionForRemainingPeriods"
+    },
+    "profilePattern": [
+      {
+        "periodType": "CalendarMonth",
+        "period": "July",
+        "periodStartDate": "2023-07-01T00:00:00",
+        "periodEndDate": "2023-07-14T23:59:59",
+        "periodYear": 2023,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2324",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "October",
+        "periodStartDate": "2023-10-01T00:00:00",
+        "periodEndDate": "2023-10-31T23:59:59",
+        "periodYear": 2023,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2324",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "January",
+        "periodStartDate": "2024-01-01T00:00:00",
+        "periodEndDate": "2024-01-31T23:59:59",
+        "periodYear": 2024,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2324",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "April",
+        "periodStartDate": "2024-04-01T00:00:00",
+        "periodEndDate": "2024-04-30T23:59:59",
+        "periodYear": 2024,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2425",
+        "periodPatternPercentage": 100
+      }
+    ]
+  }
+}

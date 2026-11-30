@@ -1,0 +1,173 @@
+description: Further data to support additional calcs for Adult Skills Fund funding lines including Tailored learning and Rate Changes.
+fundingStreamId: ASF
+version: '1'
+tableDefinitions:
+- id: '3880101'
+  name: Additional Allocations Data for Interventions
+  description: Further data to support additional calcs for Adult Skills Fund funding lines including Tailored learning and Rate Changes.
+  fieldDefinitions:
+  - id: '3880102'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '3880103'
+    name: Provider Name
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3880104'
+    name: Provider Status
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3880105'
+    name: CaseId
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3880106'
+    name: CaseType
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3880107'
+    name: CaseStartDate
+    identifierFieldType:
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3880108'
+    name: CaseEndDate
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3880109'
+    name: CaseClosureReaction
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3880110'
+    name: CaseStatus
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3880111'
+    name: ReasonId
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3880112'
+    name: ReasonType
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3880113'
+    name: ReasonStartDate
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3880114'
+    name: ReasonEndDate
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3880115'
+    name: NoticeType
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3880116'
+    name: CreatedBy
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3880117'
+    name: CreatedDate
+    identifierFieldType: 
+    matchExpression: 
+    type: DateTime
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+id: '3880100'
+name: Additional Allocations Data for Interventions
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: No

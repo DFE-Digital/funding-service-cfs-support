@@ -1,0 +1,51 @@
+description: National Leaders of Further Education
+fundingStreamId: NLFE
+tableDefinitions:
+- id: '1789901'
+  name: National Leaders of Further Education
+  description: National Leaders of Further Education
+  fieldDefinitions:
+  - id: '1789902'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Unique reference number
+  - id: '1789903'
+    name: UPIN
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1789904'
+    name: Provider Name
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1789905'
+    name: Total Allocation
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+id: '1789900'
+name: National Leaders of Further Education
+validateProviders: No
+validateProvidersByYearRange: 0

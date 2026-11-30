@@ -1,0 +1,853 @@
+{
+  "approvalMode": "Batches",
+  "providerSource": "FDZ",
+  "paymentOrganisationSource": "PaymentOrganisationFields",
+  "allowedPublishedFundingStreamsIdsToReference": [
+    "1619",
+    "1416"
+  ],
+  "errorDetectors": [
+    "FundingLineValueProfileMismatchErrorDetector",
+    "PostPaymentOutOfScopeProviderErrorDetector",
+    "ProviderNotFundedErrorDetector",
+    "NoApplicableProfilingUpdateVariationErrorDetector"
+  ],
+  "variations": [
+    {
+      "name": "TemplateUpdated",
+      "order": 0
+    },
+    {
+      "name": "FundingSchemaUpdated",
+      "order": 1
+    },
+    {
+      "name": "ProviderMetadata",
+      "order": 2,
+      "enableRestrictedProviderMetaData": true
+    },
+    {
+      "name": "FundingUpdated",
+      "order": 3
+    },
+    {
+      "name": "ProfilingUpdated",
+      "order": 4
+    },
+    {
+      "name": "CalculationValuesUpdated",
+      "order": 5
+    },
+    {
+      "name": "IndicativeToLive",
+      "order": 6
+    },
+    {
+      "name": "ConverterReProfiling",
+      "order": 7
+    },
+    {
+      "name": "MidYearClosureReProfiling",
+      "order": 8
+    },
+    {
+      "name": "DistributionProfile",
+      "order": 9
+    },
+    {
+      "name": "ReProfiling",
+      "order": 10
+    },
+    {
+      "name": "MidYearReProfiling",
+      "order": 11
+    }
+  ],
+  "releaseManagementVariations": [
+    {
+      "name": "TemplateUpdated",
+      "order": 0
+    },
+    {
+      "name": "FundingSchemaUpdated",
+      "order": 1
+    },
+    {
+      "name": "ProviderMetadata",
+      "order": 2,
+      "enableRestrictedProviderMetaData": true
+    },
+    {
+      "name": "FundingUpdated",
+      "order": 3
+    },
+    {
+      "name": "ProfilingUpdated",
+      "order": 4
+    },
+    {
+      "name": "CalculationValuesUpdated",
+      "order": 5
+    },
+    {
+      "name": "IndicativeToLive",
+      "order": 6
+    }
+  ],
+  "defaultTemplateVersion": null,
+  "updateCoreProviderVersion": "ToLatest",
+  "runCalculationEngineAfterCoreProviderUpdate": true,
+  "enableUserEditableCustomProfiles": true,
+  "enableUserEditableRuleBasedProfiles": true,
+  "enableConverterDataMerge": true,
+  "indicativeOpenerProviderStatus": [
+    "Proposed to open",
+    "Pending approval"
+  ],
+  "releaseChannels": [
+    {
+      "channelCode": "Statement",
+      "isVisible": true,
+      "organisationGroupings": [
+        {
+          "groupingReason": "Contracting",
+          "organisationGroupTypeCode": "LocalAuthoritySsf",
+          "groupTypeIdentifier": "UKPRN",
+          "groupTypeClassification": "LegalEntity",
+          "providerTypeMatch": [
+            {
+              "providerType": "Schoo",
+              "providerSubType": "08SSF"
+            }
+          ],
+          "providerStatus": [
+            "Open",
+            "Open, but proposed to close",
+            "Closed"
+          ]
+        },
+        {
+          "groupingReason": "Contracting",
+          "organisationGroupTypeCode": "LocalAuthority",
+          "groupTypeIdentifier": "UKPRN",
+          "groupTypeClassification": "LegalEntity",
+          "providerTypeMatch": [
+            {
+              "providerType": "Local",
+              "providerSubType": "10LAU"
+            }
+          ],
+          "providerStatus": [
+            "Open",
+            "Open, but proposed to close",
+            "Closed"
+          ]
+        },
+        {
+          "groupingReason": "Information",
+          "organisationGroupTypeCode": "LocalAuthority",
+          "groupTypeIdentifier": "LACode",
+          "groupTypeClassification": "GeographicalBoundary",
+          "providerTypeMatch": [
+            {
+              "providerType": "Local",
+              "providerSubType": "10LAU"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "22OTH"
+            },
+            {
+              "providerType": "Schoo",
+              "providerSubType": "08SSF"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "11ACA"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "FSAP"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "17NMF"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "12FSC"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "13SSA"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "19FSS"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "15UTC"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "14CTC"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "FS1619"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "22AAP"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "01GFE"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "02IPP"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "18ISP"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "03SFC"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "04AHC"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "07HEP"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "05ADC"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "06SDC"
+            },
+            {
+              "providerType": "N1618",
+              "providerSubType": "16NPF"
+            }
+          ],
+          "providerStatus": [
+            "Open",
+            "Open, but proposed to close",
+            "Closed"
+          ]
+        },
+        {
+          "groupingReason": "Payment",
+          "organisationGroupTypeCode": "AcademyTrust",
+          "groupTypeIdentifier": "UKPRN",
+          "groupTypeClassification": "LegalEntity",
+          "providerTypeMatch": [
+            {
+              "providerType": "Acade",
+              "providerSubType": "11ACA"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "FSAP"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "17NMF"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "12FSC"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "13SSA"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "19FSS"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "15UTC"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "14CTC"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "FS1619"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "22AAP"
+            }
+          ],
+          "providerStatus": [
+            "Open",
+            "Open, but proposed to close",
+            "Closed"
+          ]
+        },
+        {
+          "groupingReason": "Contracting",
+          "organisationGroupTypeCode": "Provider",
+          "groupTypeIdentifier": "UKPRN",
+          "groupTypeClassification": "LegalEntity",
+          "providerTypeMatch": [
+            {
+              "providerType": "Furth",
+              "providerSubType": "01GFE"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "02IPP"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "18ISP"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "03SFC"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "04AHC"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "07HEP"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "05ADC"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "06SDC"
+            },
+            {
+              "providerType": "N1618",
+              "providerSubType": "16NPF"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "22OTH"
+            }
+          ],
+          "providerStatus": [
+            "Open",
+            "Open, but proposed to close",
+            "Closed"
+          ]
+        },
+        {
+          "groupingReason": "Indicative",
+          "organisationGroupTypeCode": "Provider",
+          "groupTypeIdentifier": "UKPRN",
+          "groupTypeClassification": "LegalEntity",
+          "providerTypeMatch": [],
+          "providerStatus": [
+            "Proposed to open",
+            "Pending approval"
+          ]
+        }
+      ]
+    },
+    {
+      "channelCode": "Payment",
+      "isVisible": true,
+      "organisationGroupings": [
+        {
+          "groupingReason": "Payment",
+          "organisationGroupTypeCode": "AcademyTrust",
+          "groupTypeIdentifier": "UKPRN",
+          "groupTypeClassification": "LegalEntity",
+          "providerTypeMatch": [],
+          "providerStatus": []
+        }
+      ],
+      "providerTypeMatch": [
+        {
+          "providerType": "Acade",
+          "providerSubType": "11ACA"
+        },
+        {
+          "providerType": "Acade",
+          "providerSubType": "FSAP"
+        },
+        {
+          "providerType": "Acade",
+          "providerSubType": "17NMF"
+        },
+        {
+          "providerType": "Acade",
+          "providerSubType": "12FSC"
+        },
+        {
+          "providerType": "Acade",
+          "providerSubType": "13SSA"
+        },
+        {
+          "providerType": "Acade",
+          "providerSubType": "19FSS"
+        },
+        {
+          "providerType": "Acade",
+          "providerSubType": "15UTC"
+        },
+        {
+          "providerType": "Acade",
+          "providerSubType": "14CTC"
+        },
+        {
+          "providerType": "Acade",
+          "providerSubType": "FS1619"
+        },
+        {
+          "providerType": "Acade",
+          "providerSubType": "22AAP"
+        }
+      ],
+      "providerStatus": [
+        "Open",
+        "Open, but proposed to close",
+        "Closed"
+      ]
+    },
+    {
+      "channelCode": "Contracting",
+      "isVisible": true,
+      "organisationGroupings": [
+        {
+          "groupingReason": "Contracting",
+          "organisationGroupTypeCode": "LocalAuthoritySsf",
+          "groupTypeIdentifier": "UKPRN",
+          "groupTypeClassification": "LegalEntity",
+          "providerTypeMatch": [
+            {
+              "providerType": "Schoo",
+              "providerSubType": "08SSF"
+            }
+          ],
+          "providerStatus": []
+        },
+        {
+          "groupingReason": "Contracting",
+          "organisationGroupTypeCode": "LocalAuthority",
+          "groupTypeIdentifier": "UKPRN",
+          "groupTypeClassification": "LegalEntity",
+          "providerTypeMatch": [
+            {
+              "providerType": "Local",
+              "providerSubType": "10LAU"
+            }
+          ],
+          "providerStatus": []
+        },
+        {
+          "groupingReason": "Contracting",
+          "organisationGroupTypeCode": "Provider",
+          "groupTypeIdentifier": "UKPRN",
+          "groupTypeClassification": "LegalEntity",
+          "providerTypeMatch": [
+            {
+              "providerType": "Furth",
+              "providerSubType": "01GFE"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "02IPP"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "18ISP"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "03SFC"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "04AHC"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "07HEP"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "05ADC"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "06SDC"
+            },
+            {
+              "providerType": "N1618",
+              "providerSubType": "16NPF"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "22OTH"
+            }
+          ]
+        }
+      ],
+      "providerTypeMatch": [
+        {
+          "providerType": "Schoo",
+          "providerSubType": "08SSF"
+        },
+        {
+          "providerType": "Local",
+          "providerSubType": "10LAU"
+        },
+        {
+          "providerType": "Furth",
+          "providerSubType": "01GFE"
+        },
+        {
+          "providerType": "Furth",
+          "providerSubType": "02IPP"
+        },
+        {
+          "providerType": "Furth",
+          "providerSubType": "18ISP"
+        },
+        {
+          "providerType": "Furth",
+          "providerSubType": "03SFC"
+        },
+        {
+          "providerType": "Furth",
+          "providerSubType": "04AHC"
+        },
+        {
+          "providerType": "Furth",
+          "providerSubType": "07HEP"
+        },
+        {
+          "providerType": "Furth",
+          "providerSubType": "05ADC"
+        },
+        {
+          "providerType": "Furth",
+          "providerSubType": "06SDC"
+        },
+        {
+          "providerType": "N1618",
+          "providerSubType": "16NPF"
+        },
+        {
+          "providerType": "Furth",
+          "providerSubType": "22OTH"
+        }
+      ],
+      "providerStatus": [
+        "Open",
+        "Open, but proposed to close",
+        "Closed"
+      ]
+    },
+    {
+      "channelCode": "SpecToSpec",
+      "isVisible": false,
+      "organisationGroupings": [
+        {
+          "groupingReason": "Contracting",
+          "organisationGroupTypeCode": "LocalAuthoritySsf",
+          "groupTypeIdentifier": "UKPRN",
+          "groupTypeClassification": "LegalEntity",
+          "providerTypeMatch": [
+            {
+              "providerType": "Schoo",
+              "providerSubType": "08SSF"
+            }
+          ],
+          "providerStatus": [
+            "Open",
+            "Open, but proposed to close",
+            "Closed"
+          ]
+        },
+        {
+          "groupingReason": "Contracting",
+          "organisationGroupTypeCode": "LocalAuthority",
+          "groupTypeIdentifier": "UKPRN",
+          "groupTypeClassification": "LegalEntity",
+          "providerTypeMatch": [
+            {
+              "providerType": "Local",
+              "providerSubType": "10LAU"
+            }
+          ],
+          "providerStatus": [
+            "Open",
+            "Open, but proposed to close",
+            "Closed"
+          ]
+        },
+        {
+          "groupingReason": "Payment",
+          "organisationGroupTypeCode": "AcademyTrust",
+          "groupTypeIdentifier": "UKPRN",
+          "groupTypeClassification": "LegalEntity",
+          "providerTypeMatch": [
+            {
+              "providerType": "Acade",
+              "providerSubType": "11ACA"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "FSAP"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "17NMF"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "12FSC"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "13SSA"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "19FSS"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "15UTC"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "14CTC"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "FS1619"
+            },
+            {
+              "providerType": "Acade",
+              "providerSubType": "22AAP"
+            }
+          ],
+          "providerStatus": [
+            "Open",
+            "Open, but proposed to close",
+            "Closed"
+          ]
+        },
+        {
+          "groupingReason": "Contracting",
+          "organisationGroupTypeCode": "Provider",
+          "groupTypeIdentifier": "UKPRN",
+          "groupTypeClassification": "LegalEntity",
+          "providerTypeMatch": [
+            {
+              "providerType": "Furth",
+              "providerSubType": "01GFE"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "02IPP"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "18ISP"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "03SFC"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "04AHC"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "07HEP"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "05ADC"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "06SDC"
+            },
+            {
+              "providerType": "N1618",
+              "providerSubType": "16NPF"
+            },
+            {
+              "providerType": "Furth",
+              "providerSubType": "22OTH"
+            }
+          ],
+          "providerStatus": [
+            "Open",
+            "Open, but proposed to close",
+            "Closed"
+          ]
+        }
+      ],
+      "providerTypeMatch": [
+        {
+          "providerType": "Schoo",
+          "providerSubType": "08SSF"
+        },
+        {
+          "providerType": "Local",
+          "providerSubType": "10LAU"
+        },
+        {
+          "providerType": "Acade",
+          "providerSubType": "11ACA"
+        },
+        {
+          "providerType": "Acade",
+          "providerSubType": "FSAP"
+        },
+        {
+          "providerType": "Acade",
+          "providerSubType": "17NMF"
+        },
+        {
+          "providerType": "Acade",
+          "providerSubType": "12FSC"
+        },
+        {
+          "providerType": "Acade",
+          "providerSubType": "13SSA"
+        },
+        {
+          "providerType": "Acade",
+          "providerSubType": "19FSS"
+        },
+        {
+          "providerType": "Acade",
+          "providerSubType": "15UTC"
+        },
+        {
+          "providerType": "Acade",
+          "providerSubType": "14CTC"
+        },
+        {
+          "providerType": "Acade",
+          "providerSubType": "FS1619"
+        },
+        {
+          "providerType": "Acade",
+          "providerSubType": "22AAP"
+        },
+        {
+          "providerType": "Furth",
+          "providerSubType": "01GFE"
+        },
+        {
+          "providerType": "Furth",
+          "providerSubType": "02IPP"
+        },
+        {
+          "providerType": "Furth",
+          "providerSubType": "18ISP"
+        },
+        {
+          "providerType": "Furth",
+          "providerSubType": "03SFC"
+        },
+        {
+          "providerType": "Furth",
+          "providerSubType": "04AHC"
+        },
+        {
+          "providerType": "Furth",
+          "providerSubType": "07HEP"
+        },
+        {
+          "providerType": "Furth",
+          "providerSubType": "05ADC"
+        },
+        {
+          "providerType": "Furth",
+          "providerSubType": "06SDC"
+        },
+        {
+          "providerType": "N1618",
+          "providerSubType": "16NPF"
+        },
+        {
+          "providerType": "Furth",
+          "providerSubType": "22OTH"
+        }
+      ]
+    }
+  ],
+  "releaseActionGroups": [
+    {
+      "sortOrder": 1,
+      "description": "Release for statements",
+      "channelCodes": [
+        "Statement"
+      ],
+      "id": "statement",
+      "name": "Statement"
+    },
+    {
+      "sortOrder": 2,
+      "description": "Release for contracting or payments",
+      "channelCodes": [
+        "Payment",
+        "Contracting",
+        "SpecToSpec"
+      ],
+      "id": "funding",
+      "name": "Payment or contract"
+    }
+  ],
+  "specToSpecChannelCode": "SpecToSpec",
+  "enableCarryForward": false,
+  "useFDSData": true,
+  "enableInformationLineAggregation": false,
+  "reProfilingOnDemandEnabled": false,
+  "reprofilingOnDemandVariations": [
+    {
+      "name": "ProfilingUpdated",
+      "order": 0,
+      "fundingLineCodes": null
+    },
+    {
+      "name": "IndicativeToLive",
+      "order": 1,
+      "fundingLineCodes": null
+    },
+    {
+      "name": "ConverterReProfiling",
+      "order": 2,
+      "fundingLineCodes": null
+    },
+    {
+      "name": "ReProfiling",
+      "order": 3,
+      "fundingLineCodes": null
+    },
+    {
+      "name": "MidYearReProfiling",
+      "order": 4,
+      "fundingLineCodes": null
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "pattern": {
+    "profilePatternDisplayName": "SBS Pupil Led Factors",
+    "profilePatternDescription": "SBS Pupil Led Factors",
+    "fundingPeriodId": "AC-2829",
+    "fundingStreamId": "GAG",
+    "fundingLineId": "GAG-001",
+    "fundingStreamPeriodStartDate": "2028-09-01T00:00:00",
+    "fundingStreamPeriodEndDate": "2029-08-31T23:59:59",
+    "roundingStrategy": "MidpointTwoDecimalPlaces",
+    "reProfilingConfiguration": {
+      "reProfilingEnabled": true,
+      "increasedAmountStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "decreasedAmountStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "sameAmountStrategyKey": "ReProfileFlatDistributionForRemainingPeriods",
+      "initialFundingStrategyKey": "ReProfileFlatDistributionForRemainingPeriods",
+      "initialFundingStrategyWithCatchupKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "initialClosureFundingStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "converterFundingStrategyKey": "ReProfileFlatDistributionForRemainingPeriods"
+    },
+    "profilePattern": [
+      {
+        "periodType": "CalendarMonth",
+        "period": "September",
+        "periodStartDate": "2028-09-01T00:00:00",
+        "periodEndDate": "2028-09-30T23:59:59",
+        "periodYear": 2028,
+        "occurrence": 1,
+        "distributionPeriod": "AC-2829",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "October",
+        "periodStartDate": "2028-10-01T00:00:00",
+        "periodEndDate": "2028-10-31T23:59:59",
+        "periodYear": 2028,
+        "occurrence": 1,
+        "distributionPeriod": "AC-2829",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "November",
+        "periodStartDate": "2028-11-01T00:00:00",
+        "periodEndDate": "2028-11-30T23:59:59",
+        "periodYear": 2028,
+        "occurrence": 1,
+        "distributionPeriod": "AC-2829",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "December",
+        "periodStartDate": "2028-12-01T00:00:00",
+        "periodEndDate": "2028-12-31T23:59:59",
+        "periodYear": 2028,
+        "occurrence": 1,
+        "distributionPeriod": "AC-2829",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "January",
+        "periodStartDate": "2029-01-01T00:00:00",
+        "periodEndDate": "2029-01-31T23:59:59",
+        "periodYear": 2029,
+        "occurrence": 1,
+        "distributionPeriod": "AC-2829",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "February",
+        "periodStartDate": "2029-02-01T00:00:00",
+        "periodEndDate": "2029-02-28T23:59:59",
+        "periodYear": 2029,
+        "occurrence": 1,
+        "distributionPeriod": "AC-2829",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "March",
+        "periodStartDate": "2029-03-01T00:00:00",
+        "periodEndDate": "2029-03-31T23:59:59",
+        "periodYear": 2029,
+        "occurrence": 1,
+        "distributionPeriod": "AC-2829",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "April",
+        "periodStartDate": "2029-04-01T00:00:00",
+        "periodEndDate": "2029-04-30T23:59:59",
+        "periodYear": 2029,
+        "occurrence": 1,
+        "distributionPeriod": "AC-2829",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "May",
+        "periodStartDate": "2029-05-01T00:00:00",
+        "periodEndDate": "2029-05-31T23:59:59",
+        "periodYear": 2029,
+        "occurrence": 1,
+        "distributionPeriod": "AC-2829",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "June",
+        "periodStartDate": "2029-06-01T00:00:00",
+        "periodEndDate": "2029-06-30T23:59:59",
+        "periodYear": 2029,
+        "occurrence": 1,
+        "distributionPeriod": "AC-2829",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "July",
+        "periodStartDate": "2029-07-01T00:00:00",
+        "periodEndDate": "2029-07-31T23:59:59",
+        "periodYear": 2029,
+        "occurrence": 1,
+        "distributionPeriod": "AC-2829",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "August",
+        "periodStartDate": "2029-08-01T00:00:00",
+        "periodEndDate": "2029-08-31T23:59:59",
+        "periodYear": 2029,
+        "occurrence": 1,
+        "distributionPeriod": "AC-2829",
+        "periodPatternPercentage": 8.33337
+      }
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+description: Factors
+tableDefinitions:
+- id: '1216000'
+  name: Factors
+  description: Factors
+  fieldDefinitions:
+  - id: '1216001'
+    name: UPIN    
+    identifierFieldType: UPIN    
+    matchExpression: 
+    description: UPIN    
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1216002'
+    name: Provider Name
+    identifierFieldType:  
+    matchExpression: 
+    description: Name of the provider
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '1216003'
+    name: Provider Type
+    identifierFieldType:  
+    matchExpression: 
+    description: Provider Type
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '1216004'
+    name: Provider Subtype
+    identifierFieldType:  
+    matchExpression: 
+    description: Provider Subtype
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1216005'
+    name: Local Authority
+    identifierFieldType:  
+    matchExpression: 
+    description: Local Authority
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+  - id: '1216006'
+    name: 1819 Retention Factor
+    identifierFieldType: 
+    matchExpression: 
+    description: 1819 Retention Factor
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1216007'
+    name: 1819 Dis Block 1 Factor 
+    identifierFieldType:  
+    matchExpression: 
+    description: 1819 Dis Block 1 Factor
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1216008'
+    name: 1819 Dis Block 2 instances per student - ILR
+    identifierFieldType:  
+    matchExpression: 
+    description: 1819 Dis Block 2 instances per student - ILR
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1216009'
+    name: 1819 Dis Block 2 instances per student - YPMAD
+    identifierFieldType:  
+    matchExpression: 
+    description: 1819 Dis Block 2 instances per student - YPMAD
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1216010'
+    name: 1819 Area Cost Factor
+    identifierFieldType:  
+    matchExpression: 
+    description: 1819 Area Cost Factor
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:                                                                                 
+id: '1215999'
+name: Factors

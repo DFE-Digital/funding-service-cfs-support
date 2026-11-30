@@ -1,0 +1,31 @@
+{
+  "pattern": {
+    "profilePatternDisplayName": "Universal infant free school meals",
+    "profilePatternDescription": "Universal infant free school meals",
+    "fundingPeriodId": "AY-2627",
+    "fundingStreamId": "UIFSM",
+    "fundingLineId": "UIFSM-002",
+    "profilePatternKey": "",
+    "fundingStreamPeriodStartDate": "2026-04-01T00:00:00",
+    "fundingStreamPeriodEndDate": "2027-04-30T23:59:59",
+    "roundingStrategy": "MidpointTwoDecimalPlaces",
+    "reProfilingConfiguration": {
+      "reProfilingEnabled": true,
+      "increasedAmountStrategyKey": "ReProfileDsgFundingLine",
+      "decreasedAmountStrategyKey": "ReProfileDsgFundingLine",
+      "sameAmountStrategyKey": "ReProfileFlatDistributionWithZeroPercentProfilePatternPeriodHandling"
+    },
+    "profilePattern": [
+      {
+        "periodType": "CalendarMonth",
+        "period": "June",
+        "periodStartDate": "2027-06-01T00:00:00",
+        "periodEndDate": "2027-06-30T23:59:59",
+        "periodYear": 2027,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2627",
+        "periodPatternPercentage": 100
+      }
+    ]
+  }
+}

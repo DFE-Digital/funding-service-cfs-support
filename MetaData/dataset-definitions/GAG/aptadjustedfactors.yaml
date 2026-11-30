@@ -1,0 +1,63 @@
+description: Factor and pupil number values from the APT after LA adjustments have been applied
+fundingStreamId: GAG
+version: '1'
+tableDefinitions:
+- id: '1781701'
+  name: APT Adjusted Factors
+  description: Factor and pupil number values from the APT after LA adjustments have been applied
+  fieldDefinitions:
+  - id: '1781702'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Unique reference number
+  - id: '1781703'
+    name: NOR
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Pupil numbers as funded by the LA
+  - id: '1781704'
+    name: NOR KS3
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: KS3 pupil numbers as funded by the LA
+  - id: '1781705'
+    name: NOR KS4
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: KS4 pupils number as funded by the LA
+  - id: '1781706'
+    name: Current year base NOR
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Pupil numbers for current academic year as funded by the LA
+id: '1781700'
+name: APT Adjusted Factors
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: Yes

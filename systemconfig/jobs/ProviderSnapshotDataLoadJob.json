@@ -1,0 +1,20 @@
+{
+    "id": "ProviderSnapshotDataLoadJob",
+    "messageBusQueue": "provider-snapshot-data-load",
+    "messageBusTopic": "",
+    "supersedeExistingRunningJobOnEnqueue": false,
+    "requireSpecificationId": true,
+    "requireEntityId": false,
+    "requireMessageBody": false,
+    "requireMessageProperties": [
+        "specification-id",
+        "fundingstream-id",
+        "providerSanpshot-id"
+    ],
+    "sessionMessageProperty": "specification-id",
+    "itemCountIsPercentage": false,
+    "timeout": "00:10:00",
+    "completionOutcomeTemplateSuccess": "",
+    "completionOutcomeTemplateFailure": "",
+    "copyOutcomeFromLogWhenSingleLogReported": false
+}

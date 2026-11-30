@@ -1,0 +1,103 @@
+description: Previous Year Alterantive Provison Data
+fundingStreamId: UIFSM
+version: '1'
+tableDefinitions:
+- id: '1785601'
+  name: UIFSM AP
+  description: Previous Year Alterantive Provison Data
+  fieldDefinitions:
+  - id: '1785602'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1785603'
+    name: LA Code
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1785604'
+    name: LA Name
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1785605'
+    name: Pupils Age 4
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1785606'
+    name: Pupils Age 5
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1785607'
+    name: Pupils Age 6
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1785608'
+    name: FSM Pupils Age 4
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1785609'
+    name: FSM Pupils Age 5
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1785610'
+    name: FSM Pupils Age 6
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+id: '1785600'
+name: UIFSM AP
+validateProviders: Yes
+validateProvidersByYearRange: 2
+converterEligible: No

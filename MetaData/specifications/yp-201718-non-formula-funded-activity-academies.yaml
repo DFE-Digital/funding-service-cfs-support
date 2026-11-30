@@ -1,0 +1,77 @@
+academicYear:
+  id: 1718
+  name: 1718
+fundingStream:
+  id: YPLRM
+  name: Non Formula Funded Activity Academies
+description: TODO - add description for YP 201718 Non Formula Funded Activity Academies
+policies:
+- description: TODO - add description for ACAD Learner Support
+  calculations:
+  - description: TODO - add description for F2_11h Residential Bursary Fund ACAD
+    allocationLine:
+      id: YPM01
+      name: Residential Bursary Fund ACAD
+    name: F2_11h Residential Bursary Fund ACAD
+  - description: TODO - add description for F2_11i Residential Student Support ACAD
+    allocationLine:
+      id: YPM02
+      name: Residential Support Scheme ACAD
+    name: F2_11i Residential Student Support ACAD
+  subPolicies: &o0 []
+  name: ACAD Learner Support
+- description: TODO - add description for Non Formula Funding
+  calculations:
+  - description: TODO - add description for F2_20b Post16 Factor removal Acads
+    allocationLine:
+      id: YPM03
+      name: 16+ Factor Removal (DSG) ACAD
+    name: F2_20b Post16 Factor removal Acads
+  - description: TODO - add description for F2_18 19 plus ACAD
+    allocationLine:
+      id: YPM13
+      name: 19+ continuing learners ACAD
+    name: F2_18 19 plus ACAD
+  - description: TODO - add description for F2_21 NMF pre16 funding High Needs Funding ACAD
+    allocationLine:
+      id: YPM04
+      name: NMF Pre-16 Funding (NMSS) ACAD
+    name: F2_21 NMF pre16 funding High Needs Funding ACAD
+  - description: TODO - add description for F2_22 Pre16 Universal Infant Free School Meal ACAD
+    allocationLine:
+      id: YPM06
+      name: Pre-16 Universal Infant Free School Meals
+    name: F2_22 Pre16 Universal Infant Free School Meal ACAD
+  - description: TODO - add description for F2_23 Primary PE and Sport Premium ACAD
+    allocationLine:
+      id: YPM07
+      name: Primary PE and Sport Premium
+    name: F2_23 Primary PE and Sport Premium ACAD
+  - description: TODO - add description for F2_24 1718 AR Transition Grant ACAD
+    allocationLine:
+      id: YPM08
+      name: Area Review Transition Grant
+    name: F2_24 1718 AR Transition Grant ACAD
+  - description: TODO - add description for F2_27 Alternative completions Creative Sector ACAD
+    allocationLine:
+      id: YPM11
+      name: Alternative completions â€“ creative sector
+    name: F2_27 Alternative completions Creative Sector ACAD
+  - description: TODO - add description for F2_25 1718 AASE sporting excellence funding ACAD
+    allocationLine:
+      id: YPM09
+      name: Alternative completions â€“ AASE sporting excellence
+    name: F2_25 1718 AASE sporting excellence funding ACAD
+  - description: TODO - add description for F2_26 1718 Alternative completion sea fishing ACAD
+    allocationLine:
+      id: YPM10
+      name: Alternative completions â€“ sea fishing
+    name: F2_26 1718 Alternative completion sea fishing ACAD
+  - description: TODO - add description for F2_28 19 plus bursary ACAD
+    allocationLine:
+      id: YPM05
+      name: 19+ Cont Learners in ACAD student support
+    name: F2_28 19 plus bursary ACAD
+  subPolicies: *o0
+  name: Non Formula Funding
+name: YP 201718 Non Formula Funded Activity Academies

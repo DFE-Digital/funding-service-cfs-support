@@ -1,0 +1,51 @@
+description: Basic Skills Maths Pilot
+fundingStreamId: BSMP
+tableDefinitions:
+- id: '1789701'
+  name: Basic Skills Maths Pilot
+  description: Basic Skills Maths Pilot
+  fieldDefinitions:
+  - id: '1789702'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Unique reference number
+  - id: '1789703'
+    name: UPIN
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1789704'
+    name: Provider Name
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1789705'
+    name: Total Allocation
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+id: '1789700'
+name: Basic Skills Maths Pilot
+validateProviders: No
+validateProvidersByYearRange: 0

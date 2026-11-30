@@ -1,0 +1,51 @@
+description: Teachers Pension Scheme
+fundingStreamId: TPS
+tableDefinitions:
+- id: '1789201'
+  name: Teachers Pension Scheme
+  description: Teachers Pension Scheme
+  fieldDefinitions:
+  - id: '1789202'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Unique reference number
+  - id: '1789203'
+    name: UPIN
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1789204'
+    name: Provider Name
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1789205'
+    name: Total Allocation
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+id: '1789200'
+name: Teachers Pension Scheme
+validateProviders: No
+validateProvidersByYearRange: 0

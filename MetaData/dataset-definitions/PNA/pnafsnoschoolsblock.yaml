@@ -1,0 +1,343 @@
+description: PNA Free School New Openers - Schools Block
+fundingStreamId: PNA
+version: '1'
+tableDefinitions:
+- id: '1785101'
+  name: PNA Free School New Openers - Schools Block
+  description: PNA Free School New Openers - Schools Block
+  fieldDefinitions:
+  - id: '1785102'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1785103'
+    name: Provider Name
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1785104'
+    name: Primary FSM Proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Primary free school meals proportion
+  - id: '1785105'
+    name: Primary FSM6 Proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Primary free school meals ever 6 proportion
+  - id: '1785106'
+    name: Secondary FSM Proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Secondary free school meals proportion
+  - id: '1785107'
+    name: Secondary FSM6 Proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Secondary free school meals ever 6 proportion
+  - id: '1785108'
+    name: IDACI Primary Proportion Band F
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: IDACI Primary Proportion Band F
+  - id: '1785109'
+    name: IDACI Primary Proportion Band E
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: IDACI Primary Proportion Band E
+  - id: '1785110'
+    name: IDACI Primary Proportion Band D
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: IDACI Primary Proportion Band D
+  - id: '1785111'
+    name: IDACI Primary Proportion Band C
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: IDACI Primary Proportion Band C
+  - id: '1785112'
+    name: IDACI Primary Proportion Band B
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: IDACI Primary Proportion Band B
+  - id: '1785113'
+    name: IDACI Primary Proportion Band A
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: IDACI Primary Proportion Band A
+  - id: '1785114'
+    name: IDACI Secondary Proportion Band F
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: IDACI Secondary Proportion Band F
+  - id: '1785115'
+    name: IDACI Secondary Proportion Band E
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: IDACI Secondary Proportion Band E
+  - id: '1785116'
+    name: IDACI Secondary Proportion Band D
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: IDACI Secondary Proportion Band D
+  - id: '1785117'
+    name: IDACI Secondary Proportion Band C
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: IDACI Secondary Proportion Band C
+  - id: '1785118'
+    name: IDACI Secondary Proportion Band B
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: IDACI Secondary Proportion Band B
+  - id: '1785119'
+    name: IDACI Secondary Proportion Band A
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: IDACI Secondary Proportion Band A
+  - id: '1785120'
+    name: EAL 1 Primary Proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: English as Additional Language Band 1 primary proportion
+  - id: '1785121'
+    name: EAL 2 Primary Proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: English as Additional Language Band 2 primary proportion
+  - id: '1785122'
+    name: EAL 3 Primary Proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: English as Additional Language Band 3 primary proportion
+  - id: '1785123'
+    name: EAL 1 Secondary Proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: English as Additional Language Band 1 secondary proportion
+  - id: '1785124'
+    name: EAL 2 Secondary Proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: English as Additional Language Band 2 secondary proportion
+  - id: '1785125'
+    name: EAL 3 Secondary Proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: English as Additional Language Band 3 secondary proportion
+  - id: '1785126'
+    name: Looked After Children Proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Looked after children proportion
+  - id: '1785127'
+    name: Low Prior Attainment Under New EYFSP Proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Low Prior Attainment Under New EYFSP primary proportion
+  - id: '1785128'
+    name: Low Prior Attainment Secondary Proportion Y7
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Low Prior Attainment Secondary Proportion Y7
+  - id: '1785129'
+    name: Low Prior Attainment Secondary Proportion Y8
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Low Prior Attainment Secondary Proportion Y8
+  - id: '1785130'
+    name: Low Prior Attainment Secondary Proportion Y9
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Low Prior Attainment Secondary Proportion Y9
+  - id: '1785131'
+    name: Low Prior Attainment Secondary Proportion Y10
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Low Prior Attainment Secondary Proportion Y10
+  - id: '1785132'
+    name: Low Prior Attainment Secondary Proportion Y11
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Low Prior Attainment Secondary Proportion Y11
+  - id: '1785133'
+    name: Mobility Primary Proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Mobility Primary Proportion
+  - id: '1785134'
+    name: Mobility Secondary Proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Mobility Secondary Proportion
+id: '1785100'
+name: PNA Free School New Openers - Schools Block
+validateProviders: Yes
+validateProvidersByYearRange: 2
+converterEligible: No

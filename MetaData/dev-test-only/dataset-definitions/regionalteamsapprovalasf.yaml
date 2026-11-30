@@ -1,0 +1,123 @@
+description: This dataset covers regional teams approval for adults ASF
+fundingStreamId: ASFPMP
+version: '1'
+tableDefinitions:
+- id: '1999201'
+  name: ASF regional teams
+  description: This dataset covers regional teams approval for adults ASF
+  fieldDefinitions:
+  - id: '1999202'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1999203'
+    name: Adult skills fund grant status
+    identifierFieldType:
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adult skills fund grant status
+  - id: '1999204'
+    name: Adult skills fund grant Override
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adult skills fund grant Override
+  - id: '1999205'
+    name: Adult skills tailored learning grant status
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adult skills tailored learning grant status
+  - id: '1999206'
+    name: Adult skills tailored learning grant Override
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adult skills tailored learning grant Override
+  - id: '1999207'
+    name: Free courses for jobs grant status
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Free courses for jobs grant status
+  - id: '1999208'
+    name: Free courses for jobs grant Override
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Free courses for jobs grant Override
+  - id: '1999209'
+    name: Adult skills fund procured status
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adult skills fund procured status
+  - id: '1999210'
+    name: Adult skills fund procured Override
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adult skills fund procured Override
+  - id: '1999211'
+    name: Free courses for jobs procured status
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Free courses for jobs procured status
+  - id: '1999212'
+    name: Free courses for jobs procured Override
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Free courses for jobs procured Override
+id: '1999200'
+name: ASF regional teams
+validateProviders: Yes
+validateProvidersByYearRange: 2
+converterEligible: No

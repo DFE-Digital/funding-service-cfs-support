@@ -1,0 +1,884 @@
+{
+  "fundingPeriods": [
+    {
+      "id": "AY-1",
+      "name": "Test Academic Year 1",
+      "startDate": "09/01/2018 00:00:00",
+      "endDate": "08/31/2019 00:00:00",
+      "period": 1819,
+      "type": "AY"
+    },
+    {
+      "id": "AY-2",
+      "name": "Test Academic Year 2",
+      "startDate": "09/01/2018 00:00:00",
+      "endDate": "08/31/2019 00:00:00",
+      "period": 1819,
+      "type": "AY"
+    },
+    {
+      "id": "AY-3",
+      "name": "Test Academic Year 3",
+      "startDate": "09/01/2018 00:00:00",
+      "endDate": "08/31/2019 00:00:00",
+      "period": 1819,
+      "type": "AY"
+    },
+    {
+      "id": "AY-4",
+      "name": "Test Academic Year 4",
+      "startDate": "09/01/2018 00:00:00",
+      "endDate": "08/31/2019 00:00:00",
+      "period": 1819,
+      "type": "AY"
+    },
+    {
+      "id": "AY-5",
+      "name": "Test Academic Year 5",
+      "startDate": "08/01/2023 00:00:00",
+      "endDate": "07/31/2024 00:00:00",
+      "period": 2324,
+      "type": "AY"
+    },
+    {
+      "id": "AY-6",
+      "name": "Test Academic Year 6",
+      "startDate": "09/01/2018 00:00:00",
+      "endDate": "08/31/2019 00:00:00",
+      "period": 1819,
+      "type": "AY"
+    },
+    {
+      "id": "AY-7",
+      "name": "Test Academic Year 7",
+      "startDate": "09/01/2018 00:00:00",
+      "endDate": "08/31/2019 00:00:00",
+      "period": 1819,
+      "type": "AY"
+    },
+    {
+      "id": "AY-8",
+      "name": "Test Academic Year 8",
+      "startDate": "09/01/2018 00:00:00",
+      "endDate": "08/31/2019 00:00:00",
+      "period": 1819,
+      "type": "AY"
+    },
+    {
+      "id": "AY-9",
+      "name": "Test Academic Year 9",
+      "startDate": "09/01/2018 00:00:00",
+      "endDate": "08/31/2019 00:00:00",
+      "period": 1819,
+      "type": "AY"
+    },
+    {
+      "id": "FY-1",
+      "name": "Test Financial Year 1",
+      "startDate": "09/01/2018 00:00:00",
+      "endDate": "08/31/2019 00:00:00",
+      "period": 1819,
+      "type": "FY"
+    },
+    {
+      "id": "FY-2",
+      "name": "Test Financial Year 2",
+      "startDate": "09/01/2018 00:00:00",
+      "endDate": "08/31/2019 00:00:00",
+      "period": 1819,
+      "type": "FY"
+    },
+    {
+      "id": "FY-3",
+      "name": "Test Financial Year 3",
+      "startDate": "09/01/2018 00:00:00",
+      "endDate": "08/31/2019 00:00:00",
+      "period": 1819,
+      "type": "FY"
+    },
+    {
+      "id": "FY-4",
+      "name": "Test Financial Year 4",
+      "startDate": "09/01/2018 00:00:00",
+      "endDate": "08/31/2019 00:00:00",
+      "period": 1819,
+      "type": "FY"
+    },
+    {
+      "id": "FY-5",
+      "name": "Test Financial Year 5",
+      "startDate": "09/01/2018 00:00:00",
+      "endDate": "08/31/2019 00:00:00",
+      "period": 1819,
+      "type": "FY"
+    },
+    {
+      "id": "FY-6",
+      "name": "Test Financial Year 6",
+      "startDate": "09/01/2018 00:00:00",
+      "endDate": "08/31/2019 00:00:00",
+      "period": 1819,
+      "type": "FY"
+    },
+    {
+      "id": "FY-7",
+      "name": "Test Financial Year 7",
+      "startDate": "09/01/2018 00:00:00",
+      "endDate": "08/31/2019 00:00:00",
+      "period": 1819,
+      "type": "FY"
+    },
+    {
+      "id": "FY-8",
+      "name": "Test Financial Year 8",
+      "startDate": "09/01/2018 00:00:00",
+      "endDate": "08/31/2019 00:00:00",
+      "period": 1819,
+      "type": "FY"
+    },
+    {
+      "id": "AS-1",
+      "name": "Academies and Schools Year 1",
+      "startDate": "08/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AS"
+    },
+    {
+      "id": "AS-2",
+      "name": "Academies and Schools Year 2",
+      "startDate": "08/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AS"
+    },
+    {
+      "id": "AS-3",
+      "name": "Academies and Schools Year 3",
+      "startDate": "08/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AS"
+    },
+    {
+      "id": "AS-4",
+      "name": "Academies and Schools Year 4",
+      "startDate": "08/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AS"
+    },
+    {
+      "id": "AS-5",
+      "name": "Academies and Schools Year 5",
+      "startDate": "08/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AS"
+    },
+    {
+      "id": "AS-6",
+      "name": "Academies and Schools Year 6",
+      "startDate": "08/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AS"
+    },
+    {
+      "id": "AS-7",
+      "name": "Academies and Schools Year 7",
+      "startDate": "08/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AS"
+    },
+    {
+      "id": "AS-8",
+      "name": "Academies and Schools Year 8",
+      "startDate": "08/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AS"
+    },
+    {
+      "id": "AS-9",
+      "name": "Academies and Schools Year 9",
+      "startDate": "08/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AS"
+    },
+    {
+      "id": "AS-10",
+      "name": "Academies and Schools Year 10",
+      "startDate": "08/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AS"
+    },
+    {
+      "id": "AC-1",
+      "name": "Academies Academic Year 1",
+      "startDate": "09/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AC"
+    },
+    {
+      "id": "AC-2",
+      "name": "Academies Academic Year 2",
+      "startDate": "09/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AC"
+    },
+    {
+      "id": "AC-3",
+      "name": "Academies Academic Year 3",
+      "startDate": "09/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AC"
+    },
+    {
+      "id": "AC-4",
+      "name": "Academies Academic Year 4",
+      "startDate": "09/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AC"
+    },
+    {
+      "id": "AC-5",
+      "name": "Academies Academic Year 5",
+      "startDate": "09/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AC"
+    },
+    {
+      "id": "AC-6",
+      "name": "Academies Academic Year 6",
+      "startDate": "09/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AC"
+    },
+    {
+      "id": "AC-7",
+      "name": "Academies Academic Year 7",
+      "startDate": "09/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AC"
+    },
+    {
+      "id": "AC-8",
+      "name": "Academies Academic Year 8",
+      "startDate": "09/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AC"
+    },
+    {
+      "id": "AC-9",
+      "name": "Academies Academic Year 9",
+      "startDate": "09/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AC"
+    },
+    {
+      "id": "AC-10",
+      "name": "Academies Academic Year 10",
+      "startDate": "09/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AC"
+    },
+    {
+      "id": "AY-TEST1",
+      "name": "Test Academic Year 1 - non downstream",
+      "startDate": "09/01/2018 00:00:00",
+      "endDate": "08/31/2019 00:00:00",
+      "period": 1819,
+      "type": "AY"
+    },
+    {
+      "id": "AY-TEST2",
+      "name": "Test Academic Year 2 - non downstream",
+      "startDate": "09/01/2018 00:00:00",
+      "endDate": "08/31/2019 00:00:00",
+      "period": 1819,
+      "type": "AY"
+    },
+    {
+      "id": "AY-TEST3",
+      "name": "Test Academic Year 3 - non downstream",
+      "startDate": "09/01/2018 00:00:00",
+      "endDate": "08/31/2019 00:00:00",
+      "period": 1819,
+      "type": "AY"
+    },
+    {
+      "id": "AY-TEST4",
+      "name": "Test Academic Year 4 - non downstream",
+      "startDate": "09/01/2018 00:00:00",
+      "endDate": "08/31/2019 00:00:00",
+      "period": 1819,
+      "type": "AY"
+    },
+    {
+      "id": "AY-TEST5",
+      "name": "Test Academic Year 5 - non downstream",
+      "startDate": "09/01/2018 00:00:00",
+      "endDate": "08/31/2019 00:00:00",
+      "period": 1819,
+      "type": "AY"
+    },
+    {
+      "id": "AY-TEST6",
+      "name": "Test Academic Year 6 - non downstream",
+      "startDate": "09/01/2018 00:00:00",
+      "endDate": "08/31/2019 00:00:00",
+      "period": 1819,
+      "type": "AY"
+    },
+    {
+      "id": "AY-TEST7",
+      "name": "Test Academic Year 7 - non downstream",
+      "startDate": "09/01/2018 00:00:00",
+      "endDate": "08/31/2019 00:00:00",
+      "period": 1819,
+      "type": "AY"
+    },
+    {
+      "id": "AY-TEST8",
+      "name": "Test Academic Year 8 - non downstream",
+      "startDate": "09/01/2018 00:00:00",
+      "endDate": "08/31/2019 00:00:00",
+      "period": 1819,
+      "type": "AY"
+    },
+    {
+      "id": "AY-TEST9",
+      "name": "Test Academic Year 9 - non downstream",
+      "startDate": "09/01/2018 00:00:00",
+      "endDate": "08/31/2019 00:00:00",
+      "period": 1819,
+      "type": "AY"
+    },
+    {
+      "id": "FY-TEST1",
+      "name": "Test Financial Year 1 - non downstream",
+      "startDate": "09/01/2018 00:00:00",
+      "endDate": "08/31/2019 00:00:00",
+      "period": 1819,
+      "type": "FY"
+    },
+    {
+      "id": "FY-TEST2",
+      "name": "Test Financial Year 2 - non downstream",
+      "startDate": "09/01/2018 00:00:00",
+      "endDate": "08/31/2019 00:00:00",
+      "period": 1819,
+      "type": "FY"
+    },
+    {
+      "id": "FY-TEST3",
+      "name": "Test Financial Year 3 - non downstream",
+      "startDate": "09/01/2018 00:00:00",
+      "endDate": "08/31/2019 00:00:00",
+      "period": 1819,
+      "type": "FY"
+    },
+    {
+      "id": "FY-TEST4",
+      "name": "Test Financial Year 4 - non downstream",
+      "startDate": "09/01/2018 00:00:00",
+      "endDate": "08/31/2019 00:00:00",
+      "period": 1819,
+      "type": "FY"
+    },
+    {
+      "id": "FY-TEST5",
+      "name": "Test Financial Year 5 - non downstream",
+      "startDate": "09/01/2018 00:00:00",
+      "endDate": "08/31/2019 00:00:00",
+      "period": 1819,
+      "type": "FY"
+    },
+    {
+      "id": "FY-TEST6",
+      "name": "Test Financial Year 6 - non downstream",
+      "startDate": "09/01/2018 00:00:00",
+      "endDate": "08/31/2019 00:00:00",
+      "period": 1819,
+      "type": "FY"
+    },
+    {
+      "id": "FY-TEST7",
+      "name": "Test Financial Year 7 - non downstream",
+      "startDate": "09/01/2018 00:00:00",
+      "endDate": "08/31/2019 00:00:00",
+      "period": 1819,
+      "type": "FY"
+    },
+    {
+      "id": "FY-TEST8",
+      "name": "Test Financial Year 8 - non downstream",
+      "startDate": "09/01/2018 00:00:00",
+      "endDate": "08/31/2019 00:00:00",
+      "period": 1819,
+      "type": "FY"
+    },
+    {
+      "id": "AS-TEST1",
+      "name": "Academies and Schools Year 1 - non downstream",
+      "startDate": "08/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AS"
+    },
+    {
+      "id": "AS-TEST2",
+      "name": "Academies and Schools Year 2 - non downstream",
+      "startDate": "08/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AS"
+    },
+    {
+      "id": "AS-TEST3",
+      "name": "Academies and Schools Year 3 - non downstream",
+      "startDate": "08/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AS"
+    },
+    {
+      "id": "AS-TEST4",
+      "name": "Academies and Schools Year 4 - non downstream",
+      "startDate": "08/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AS"
+    },
+    {
+      "id": "AS-TEST5",
+      "name": "Academies and Schools Year 5 - non downstream",
+      "startDate": "08/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AS"
+    },
+    {
+      "id": "AS-TEST6",
+      "name": "Academies and Schools Year 6 - non downstream",
+      "startDate": "08/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AS"
+    },
+    {
+      "id": "AS-TEST7",
+      "name": "Academies and Schools Year 7 - non downstream",
+      "startDate": "08/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AS"
+    },
+    {
+      "id": "AS-TEST8",
+      "name": "Academies and Schools Year 8 - non downstream",
+      "startDate": "08/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AS"
+    },
+    {
+      "id": "AS-TEST9",
+      "name": "Academies and Schools Year 9 - non downstream",
+      "startDate": "08/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AS"
+    },
+    {
+      "id": "AS-TEST10",
+      "name": "Academies and Schools Year 10 - non downstream",
+      "startDate": "08/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AS"
+    },
+    {
+      "id": "AC-TEST1",
+      "name": "Academies Academic Year 2021-22 TEST1",
+      "startDate": "09/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AC"
+    },
+    {
+      "id": "AC-TEST2",
+      "name": "Academies Academic Year 2021-22 TEST2",
+      "startDate": "09/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AC"
+    },
+    {
+      "id": "AC-TEST3",
+      "name": "Academies Academic Year 2021-22 TEST3",
+      "startDate": "09/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AC"
+    },
+    {
+      "id": "AC-TEST4",
+      "name": "Academies Academic Year 2021-22 TEST4",
+      "startDate": "09/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AC"
+    },
+    {
+      "id": "AC-TEST5",
+      "name": "Academies Academic Year 2021-22 TEST5",
+      "startDate": "09/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AC"
+    },
+    {
+      "id": "AC-TEST6",
+      "name": "Academies Academic Year 2021-22 TEST6",
+      "startDate": "09/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AC"
+    },
+    {
+      "id": "AC-TEST7",
+      "name": "Academies Academic Year 2021-22 TEST7",
+      "startDate": "09/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AC"
+    },
+    {
+      "id": "AC-TEST8",
+      "name": "Academies Academic Year 2021-22 TEST8",
+      "startDate": "09/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AC"
+    },
+    {
+      "id": "AC-TEST9",
+      "name": "Academies Academic Year 2021-22 TEST9",
+      "startDate": "09/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AC"
+    },
+    {
+      "id": "AC-TEST10",
+      "name": "Academies Academic Year 2021-22 TEST10",
+      "startDate": "09/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AC"
+    },
+    {
+      "id": "CY-20",
+      "name": "Calendar Year 2020",
+      "startDate": "01/01/2020 00:00:00",
+      "endDate": "12/31/2020 00:00:00",
+      "period": 20,
+      "type": "CY"
+    },
+    {
+      "id": "AS-2223",
+      "name": "Academies and Schools Year 2022-23",
+      "startDate": "08/01/2022 00:00:00",
+      "endDate": "08/31/2023 00:00:00",
+      "period": 2223,
+      "type": "AS"
+    },
+    {
+      "id": "AS-2627",
+      "name": "Academies and Schools Year 2026-27",
+      "startDate": "08/01/2026 00:00:00",
+      "endDate": "08/31/2027 00:00:00",
+      "period": 2627,
+      "type": "AS"
+    },
+    {
+      "id": "AY-2223",
+      "name": "Schools Academic Year 2022-23",
+      "startDate": "08/01/2022 00:00:00",
+      "endDate": "07/31/2023 00:00:00",
+      "period": 2223,
+      "type": "AY"
+    },
+    {
+      "id": "AC-2223",
+      "name": "Academies Academic Year 2022-23",
+      "startDate": "09/01/2022 00:00:00",
+      "endDate": "08/31/2023 00:00:00",
+      "period": 2223,
+      "type": "AC"
+    },
+    {
+      "id": "AC-2627",
+      "name": "Academies Academic Year 2026-27",
+      "startDate": "09/01/2026 00:00:00",
+      "endDate": "08/31/2027 00:00:00",
+      "period": 2627,
+      "type": "AC"
+    },
+    {
+      "id": "AC-2728",
+      "name": "Academies Academic Year 2027-28",
+      "startDate": "09/01/2027 00:00:00",
+      "endDate": "08/31/2028 00:00:00",
+      "period": 2728,
+      "type": "AC"
+    },
+    {
+      "id": "FY-2324",
+      "name": "Financial Year 2023-24",
+      "startDate": "04/01/2023 00:00:00",
+      "endDate": "03/31/2024 00:00:00",
+      "period": 2324,
+      "type": "FY"
+    },
+    {
+      "id": "AY-2324",
+      "name": "Schools Academic Year 2023-24",
+      "startDate": "08/01/2023 00:00:00",
+      "endDate": "07/31/2024 00:00:00",
+      "period": 2324,
+      "type": "AY"
+    },
+    {
+      "id": "AY-2122",
+      "name": "Schools Academic Year 2021-22",
+      "startDate": "08/01/2021 00:00:00",
+      "endDate": "07/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AY"
+    },
+    {
+      "id": "FY-2223",
+      "name": "Financial Year 2022-23",
+      "startDate": "04/01/2022 00:00:00",
+      "endDate": "03/31/2023 00:00:00",
+      "period": 2223,
+      "type": "FY"
+    },
+    {
+      "id": "IL-2223",
+      "name": "ILP Reconciliation Period 2022-23",
+      "startDate": "01/01/2022 00:00:00",
+      "endDate": "03/31/2023 00:00:00",
+      "period": 2223,
+      "type": "IL"
+    },
+    {
+      "id": "IL-2122",
+      "name": "ILP Reconciliation Period 2021-22",
+      "startDate": "01/01/2021 00:00:00",
+      "endDate": "03/31/2022 00:00:00",
+      "period": 2122,
+      "type": "IL"
+    },
+    {
+      "id": "IL-2526",
+      "name": "ILP Reconciliation Period 2025-26",
+      "startDate": "01/01/2026 00:00:00",
+      "endDate": "03/31/2027 00:00:00",
+      "period": 2526,
+      "type": "IL"
+    },
+    {
+      "id": "IL-2627",
+      "name": "ILP Reconciliation Period 2026-27",
+      "startDate": "01/01/2027 00:00:00",
+      "endDate": "03/31/2028 00:00:00",
+      "period": 2627,
+      "type": "IL"
+    },
+    {
+      "id": "AS-2122",
+      "name": "Academies and Schools Year 2021-22",
+      "startDate": "08/01/2021 00:00:00",
+      "endDate": "08/31/2022 00:00:00",
+      "period": 2122,
+      "type": "AS"
+    },
+    {
+      "id": "AS-2324",
+      "name": "Academies and Schools Year 2023-24",
+      "startDate": "08/01/2023 00:00:00",
+      "endDate": "08/31/2024 00:00:00",
+      "period": 2324,
+      "type": "AS"
+    },
+    {
+      "id": "AS-2223",
+      "name": "Academies and Schools Year 2022-23",
+      "startDate": "08/01/2022 00:00:00",
+      "endDate": "08/31/2023 00:00:00",
+      "period": 2223,
+      "type": "AS"
+    },
+    {
+      "id": "IL-2324",
+      "name": "ILP Reconciliation Period 2023-24",
+      "startDate": "01/01/2023 00:00:00",
+      "endDate": "03/31/2024 00:00:00",
+      "period": 2324,
+      "type": "IL"
+    },
+    {
+      "id": "IL-2425",
+      "name": "ILP Reconciliation Period 2024-25",
+      "startDate": "01/01/2025 00:00:00",
+      "endDate": "03/31/2026 00:00:00",
+      "period": 2425,
+      "type": "IL"
+    },
+    {
+      "id": "IL-1",
+      "name": "ILP Reconciliation Period 1",
+      "startDate": "01/01/2025 00:00:00",
+      "endDate": "03/31/2026 00:00:00",
+      "period": 2425,
+      "type": "IL"
+    },
+    {
+      "id": "IL-2",
+      "name": "ILP Reconciliation Period 2",
+      "startDate": "01/01/2025 00:00:00",
+      "endDate": "03/31/2026 00:00:00",
+      "period": 2425,
+      "type": "IL"
+    },
+    {
+      "id": "AS-2425",
+      "name": "Academies and Schools Year 2024-25",
+      "startDate": "08/01/2024 00:00:00",
+      "endDate": "08/31/2025 00:00:00",
+      "period": 2425,
+      "type": "AS"
+    },
+    {
+      "id": "AC-2425",
+      "name": "Academies Academic Year 2024-25",
+      "startDate": "09/01/2024 00:00:00",
+      "endDate": "08/31/2025 00:00:00",
+      "period": 2425,
+      "type": "AC"
+    },
+    {
+      "id": "AC-2526",
+      "name": "Academies Academic Year 2025-26",
+      "startDate": "09/01/2025 00:00:00",
+      "endDate": "08/31/2026 00:00:00",
+      "period": 2526,
+      "type": "AC"
+    },
+    {
+      "id": "AC-2829",
+      "name": "Academies Academic Year 2028-29",
+      "startDate": "09/01/2028 00:00:00",
+      "endDate": "08/31/2029 00:00:00",
+      "period": 2829,
+      "type": "AC"
+    },
+    {
+      "id": "AY-2425",
+      "name": "Schools Academic Year 2024-25",
+      "startDate": "08/01/2024 00:00:00",
+      "endDate": "07/31/2025 00:00:00",
+      "period": 2425,
+      "type": "AY"
+    },
+    {
+      "id": "FY-2425",
+      "name": "Financial Year 2024-25",
+      "startDate": "04/01/2024 00:00:00",
+      "endDate": "03/31/2025 00:00:00",
+      "period": 2425,
+      "type": "FY"
+    },
+    {
+      "id": "FY-2526",
+      "name": "Financial Year 2025-26",
+      "startDate": "04/01/2025 00:00:00",
+      "endDate": "03/31/2026 00:00:00",
+      "period": 2526,
+      "type": "FY"
+    },
+    {
+      "id": "FY-2627",
+      "name": "Financial Year 2026-27",
+      "startDate": "04/01/2026 00:00:00",
+      "endDate": "03/31/2027 00:00:00",
+      "period": 2627,
+      "type": "FY"
+    },
+    {
+      "id": "AY-2526",
+      "name": "Schools Academic Year 2025-26",
+      "startDate": "08/01/2025 00:00:00",
+      "endDate": "07/31/2026 00:00:00",
+      "period": 2526,
+      "type": "AY"
+    },
+    {
+      "id": "AY-2627",
+      "name": "Schools Academic Year 2026-27",
+      "startDate": "08/01/2026 00:00:00",
+      "endDate": "07/31/2027 00:00:00",
+      "period": 2627,
+      "type": "AY"
+    },
+    {
+      "id": "AY-2728",
+      "name": "Schools Academic Year 2027-28",
+      "startDate": "08/01/2027 00:00:00",
+      "endDate": "07/31/2028 00:00:00",
+      "period": 2728,
+      "type": "AY"
+    },
+    {
+      "id": "FY-2728",
+      "name": "Financial Year 2027-28",
+      "startDate": "04/01/2027 00:00:00",
+      "endDate": "03/31/2028 00:00:00",
+      "period": 2728,
+      "type": "FY"
+    },
+    {
+      "id": "FY-2829",
+      "name": "Financial Year 2028-29",
+      "startDate": "04/01/2028 00:00:00",
+      "endDate": "03/31/2029 00:00:00",
+      "period": 2829,
+      "type": "FY"
+    },
+    {
+      "id": "AS-2728",
+      "name": "Academies and Schools Year 2027-28",
+      "startDate": "08/01/2027 00:00:00",
+      "endDate": "08/31/2028 00:00:00",
+      "period": 2728,
+      "type": "AS"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+description: Test data for facility and bursary values split by growth and reduction
+fundingStreamId: ALLPMP
+version: '1'
+tableDefinitions:
+- id: '1999101'
+  name: Test data for facility and bursary
+  description: Test data for facility and bursary values split by growth and reduction
+  fieldDefinitions:
+  - id: '1999102'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1999103'
+    name: Loans Facility PMP Growth Total
+    identifierFieldType:
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1999104'
+    name: Loans Facility PMP Reduction Total
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Facility Override
+  - id: '1999105'
+    name: Loans Bursary PMP Growth Total
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Loans Bursary Status
+  - id: '1999106'
+    name: Loans Bursary PMP Reduction Total
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Loans Bursary Override
+id: '1999100'
+name: Test data for facility and bursary
+validateProviders: Yes
+validateProvidersByYearRange: 2
+converterEligible: No

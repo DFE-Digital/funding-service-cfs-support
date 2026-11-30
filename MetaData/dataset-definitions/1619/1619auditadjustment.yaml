@@ -1,0 +1,243 @@
+description: This dataset covers adjustments for providers following an audit
+fundingStreamId: 1619
+version: '1'
+tableDefinitions:
+- id: '1786001'
+  name: 16-19 Audit Adjustment
+  description: This dataset covers adjustments for providers following an audit
+  fieldDefinitions:
+  - id: '1786002'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1786003'
+    name: UPIN
+    identifierFieldType:
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1786004'
+    name: Audit adj Programme
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Audit adjustment for total programme funding formula
+  - id: '1786005'
+    name: Audit adj High Needs
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Audit adjustment for high needs total allocation
+  - id: '1786006'
+    name: Audit adj Bursary
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Audit adjustment for bursary allocation
+  - id: '1786007'
+    name: Audit adj Free Meals
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Audit adjustment for free meals allocation
+  - id: '1786008'
+    name: Audit adj Capacity and Delivery
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Audit adjustment for capacity and delivery allocation
+  - id: '1786009'
+    name: Audit adj Advanced Maths
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Audit adjustment for advanced maths allocation
+  - id: '1786010'
+    name: Audit adj High Value Course Premium
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Audit adjustment for high value courses premium allocation
+  - id: '1786011'
+    name: Audit adj Care Standards
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Audit adjustment for care standards allocation
+  - id: '1786012'
+    name: Audit adj 16-19 Teachers Pension Scheme
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Audit adjustment for 16-19 teachers pension scheme allocation
+  - id: '1786013'
+    name: Audit adj Residential Bursary Fund
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Audit adjustment for RBF
+  - id: '1786014'
+    name: Audit adj Residential Support Scheme
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Audit adjustment for RSS
+  - id: '1786015'
+    name: Audit adj Disadvantage Accommodation costs
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Audit adjustment for Disadvantage Accommodation costs
+  - id: '1786016'
+    name: Audit adj Alternative Completions Sea Fishing
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Audit adjustment for Alternative Completions Sea Fishing
+  - id: '1786017'
+    name: Audit adj Alternative Completions Creative Sector
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Audit adjustment for Alternative completions Creative Sector
+  - id: '1786018'
+    name: Audit adj POG Per Pupil Resources
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Audit adjustment for POG Per Pupil Resources
+  - id: '1786019'
+    name: Audit adj POG Leadership Diseconomies
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Audit adjustment for POG Leadership Diseconomies
+  - id: '1786020'
+    name: Audit adj Start Up Grant Part A
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Audit adjustment for Start Up Grant Part A
+  - id: '1786021'
+    name: Audit adj Start Up Grant Part B
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Audit adjustment for Start Up Grant Part B
+  - id: '1786022'
+    name: Audit adj Maths Top Up
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Audit adjustment for Maths Top Up
+  - id: '1786023'
+    name: Audit adj 16-19 Tuition Fund
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Audit adjustment for 16-19 Tuition Fund
+  - id: '1786024'
+    name: Comment Audit adj
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+id: '1786000'
+name: 16-19 Audit Adjustment
+validateProviders: Yes
+validateProvidersByYearRange: 2
+converterEligible: Yes

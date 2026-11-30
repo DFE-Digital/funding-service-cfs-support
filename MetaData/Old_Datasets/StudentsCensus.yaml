@@ -1,0 +1,11 @@
+id: 91841
+name: Students Census
+description: Students Census
+tableDefinitions:
+- id: 91891
+  name: Students Census
+  description: Students Census
+  fieldDefinitions:
+  - id: 91891
+    name: Students Census
+    description: Students Census

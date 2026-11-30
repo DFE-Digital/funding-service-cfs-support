@@ -1,0 +1,48 @@
+description: Decimal Test
+tableDefinitions:
+- id: '9500'
+  name: Decimal Test
+  description: Decimal Test
+  fieldDefinitions:
+  - id: '9501'
+    name: UKPRN
+    identifierFieldType: UKPRN 
+    matchExpression: 
+    description: The UKPRN identifier for the academy
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:  
+  - id: '9502'
+    name: Total Variance
+    identifierFieldType:  
+    matchExpression: 
+    description: Total Variance
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '9503'
+    name: Loans facility grouping
+    identifierFieldType:  
+    matchExpression: 
+    description: Loans facility grouping
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '9504'
+    name: Commitment against loans facility
+    identifierFieldType:  
+    matchExpression: 
+    description: Commitment against loans facility
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+id: '9499'
+name: Decimal Test

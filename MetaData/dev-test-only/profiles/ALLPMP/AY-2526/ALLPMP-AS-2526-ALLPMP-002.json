@@ -1,0 +1,55 @@
+{
+  "pattern": {
+    "fundingPeriodId": "AY-2526",
+    "fundingStreamId": "ALLPMP",
+    "fundingLineId": "ALLPMP-002",
+    "profilePatternDisplayName": "Loans Facility PMP 1 Apr to Jul difference",
+    "profilePatternDescription": "Loans Facility PMP 1 Apr to Jul difference",
+    "fundingStreamPeriodStartDate": "2026-04-01T00:00:00",
+    "fundingStreamPeriodEndDate": "2026-07-31T23:59:59",
+    "allowUserToEditProfilePattern": false,
+    "roundingStrategy": "MidpointTwoDecimalPlaces",
+    "profilePattern": [
+      {
+        "periodType": "CalendarMonth",
+        "period": "April",
+        "periodStartDate": "2026-04-01T00:00:00",
+        "periodEndDate": "2026-04-30T23:59:59",
+        "periodYear": 2026,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2627",
+        "periodPatternPercentage": 25.22
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "May",
+        "periodStartDate": "2026-05-01T00:00:00",
+        "periodEndDate": "2026-05-31T23:59:59",
+        "periodYear": 2026,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2627",
+        "periodPatternPercentage": 24.93
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "June",
+        "periodStartDate": "2026-06-01T00:00:00",
+        "periodEndDate": "2026-06-30T23:59:59",
+        "periodYear": 2026,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2627",
+        "periodPatternPercentage": 25.03
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "July",
+        "periodStartDate": "2026-07-01T00:00:00",
+        "periodEndDate": "2026-07-31T23:59:59",
+        "periodYear": 2026,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2627",
+        "periodPatternPercentage": 24.82
+      }
+    ]
+  }
+}

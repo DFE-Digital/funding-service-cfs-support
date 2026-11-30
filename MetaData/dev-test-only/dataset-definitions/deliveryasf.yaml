@@ -1,0 +1,353 @@
+description: This dataset covers the delivery values for the last two years
+fundingStreamId: ASF
+version: '1'
+tableDefinitions:
+- id: '1880401'
+  name: Delivery ASF
+  description: This dataset covers the delivery values for the last two years
+  fieldDefinitions:
+  - id: '1880402'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '1880403'
+    name: Del Adult Skills Curr Yr minus2 grant
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: false
+    description: 
+  - id: '1880404'
+    name: Del Adult Skills NonDev Curr yr minus2 grant
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: false
+    description: 
+  - id: '1880405'
+    name: Del Adult Skills Curr Yr minus1 grant
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: false
+    description: 
+  - id: '1880406'
+    name: Del Adult Skills NonDev Curr yr minus1 grant
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: false
+    description: 
+  - id: '1880407'
+    name: Perf Adult Skills Curr Yr minus2 grant
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: false
+    description: Percentage - will need to be uploaded as decimal
+  - id: '1880408'
+    name: Perf Adult Skills Curr Yr minus1 grant
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: false
+    description: Percentage - will need to be uploaded as decimal
+  - id: '1880409'
+    name: Del FCFJ Curr Yr minus2 grant
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: false
+    description: 
+  - id: '1880410'
+    name: Del FCFJ NonDev Del Curr Yr minus2 grant
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: false
+    description: 
+  - id: '1880411'
+    name: Del FCFJ Curr Yr minus1 grant
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: false
+    description: 
+  - id: '1880412'
+    name: Del FCFJ NonDev Del Curr Yr minus1 grant
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: false
+    description: 
+  - id: '1880413'
+    name: Perf FCFJ Curr Yr minus2 grant
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: false
+    description: Percentage - will need to be uploaded as decimal
+  - id: '1880414'
+    name: Perf FCFJ Curr Yr minus1 grant
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: false
+    description: Percentage - will need to be uploaded as decimal
+  - id: '1880415'
+    name: Del CL Curr Yr minus1 grant
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: false
+    description: 
+  - id: '1880416'
+    name: Del Lnr Supp Curr Yr minus1 grant
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: false
+    description: 
+  - id: '1880417'
+    name: Del Lnr Supp Curr Yr minus2 grant
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: false
+    description: 
+  - id: '1880418'
+    name: Del Adult Skills Curr Yr minus2 CFS
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: false
+    description: 
+  - id: '1880419'
+    name: Del Adult Skills NonDev Curr yr minus2 CFS
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: false
+    description: 
+  - id: '1880420'
+    name: Del Adult Skills Curr Yr minus1 CFS
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: false
+    description: 
+  - id: '1880421'
+    name: Del Adult Skills NonDev Curr yr minus1 CFS
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: false
+    description: 
+  - id: '1880422'
+    name: Perf Adult Skills Curr Yr minus2 CFS
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: false
+    description: Percentage - will need to be uploaded as decimal
+  - id: '1880423'
+    name: Perf Adult Skills Curr Yr minus1 CFS
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: false
+    description: Percentage - will need to be uploaded as decimal
+  - id: '1880424'
+    name: Del FCFJ Curr Yr minus2 CFS
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: false
+    description: 
+  - id: '1880425'
+    name: Del FCFJ NonDev Del Curr Yr minus2 CFS
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: false
+    description: 
+  - id: '1880426'
+    name: Del FCFJ Curr Yr minus1 CFS
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: false
+    description: 
+  - id: '1880427'
+    name: Del FCFJ NonDev Del Curr Yr minus1 CFS
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: false
+    description: 
+  - id: '1880428'
+    name: Perf FCFJ Curr Yr minus2 CFS
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: false
+    description: Percentage - will need to be uploaded as decimal
+  - id: '1880429'
+    name: Perf FCFJ Curr Yr minus1 CFS
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: false
+    description: Percentage - will need to be uploaded as decimal
+  - id: '1880430'
+    name: Del CL Curr Yr minus1 CFS
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: false
+    description: 
+  - id: '1880431'
+    name: Del Lnr Supp Curr Yr minus1 CFS
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: false
+    description: 
+  - id: '1880432'
+    name: Del Lnr Supp Curr Yr minus2 CFS
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: false
+    description: 
+id: '1880400'
+name: Delivery ASF
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: No

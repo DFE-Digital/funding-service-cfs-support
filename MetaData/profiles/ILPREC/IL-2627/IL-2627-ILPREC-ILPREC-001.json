@@ -1,0 +1,166 @@
+{
+  "pattern": {
+    "profilePatternDisplayName": "ILP Reconcilliation Period 2026-27",
+    "profilePatternDescription": "ILP Reconcilliation Period 2026-27",
+    "fundingPeriodId": "IL-2627",
+    "fundingStreamId": "ILPREC",
+    "fundingLineId": "ILPREC-001",
+    "profilePatternKey": null,
+    "fundingStreamPeriodStartDate": "2026-04-01T00:00:00",
+    "fundingStreamPeriodEndDate": "2027-04-30T23:59:59",
+    "roundingStrategy": "RoundDown",
+    "profilePatternType": "Calculation",
+    "profilePattern": [
+      {
+        "periodType": "CalendarMonth",
+        "period": "January",
+        "periodStartDate": "2027-01-01T00:00:00",
+        "periodEndDate": "2027-01-31T23:59:59",
+        "periodYear": 2027,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2627",
+        "periodPatternCalculationId": 3
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "February",
+        "periodStartDate": "2027-02-01T00:00:00",
+        "periodEndDate": "2027-02-28T23:59:59",
+        "periodYear": 2027,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2627",
+        "periodPatternCalculationId": 5
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "March",
+        "periodStartDate": "2027-03-01T00:00:00",
+        "periodEndDate": "2027-03-31T23:59:59",
+        "periodYear": 2027,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2627",
+        "periodPatternCalculationId": 7
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "April",
+        "periodStartDate": "2027-04-01T00:00:00",
+        "periodEndDate": "2027-04-30T23:59:59",
+        "periodYear": 2027,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2728",
+        "periodPatternCalculationId": 9
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "May",
+        "periodStartDate": "2027-05-01T00:00:00",
+        "periodEndDate": "2027-05-31T23:59:59",
+        "periodYear": 2027,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2728",
+        "periodPatternCalculationId": 10
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "June",
+        "periodStartDate": "2027-06-01T00:00:00",
+        "periodEndDate": "2027-06-30T23:59:59",
+        "periodYear": 2027,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2728",
+        "periodPatternCalculationId": 26
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "July",
+        "periodStartDate": "2027-07-01T00:00:00",
+        "periodEndDate": "2027-07-31T23:59:59",
+        "periodYear": 2027,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2728",
+        "periodPatternCalculationId": 27
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "August",
+        "periodStartDate": "2027-08-01T00:00:00",
+        "periodEndDate": "2027-08-31T23:59:59",
+        "periodYear": 2027,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2728",
+        "periodPatternCalculationId": 28
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "September",
+        "periodStartDate": "2027-09-01T00:00:00",
+        "periodEndDate": "2027-09-30T23:59:59",
+        "periodYear": 2027,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2728",
+        "periodPatternCalculationId": 29
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "October",
+        "periodStartDate": "2027-10-01T00:00:00",
+        "periodEndDate": "2027-10-31T23:59:59",
+        "periodYear": 2027,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2728",
+        "periodPatternCalculationId": 30
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "November",
+        "periodStartDate": "2027-11-01T00:00:00",
+        "periodEndDate": "2027-11-30T23:59:59",
+        "periodYear": 2027,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2728",
+        "periodPatternCalculationId": 31
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "December",
+        "periodStartDate": "2027-12-01T00:00:00",
+        "periodEndDate": "2027-12-31T23:59:59",
+        "periodYear": 2027,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2728",
+        "periodPatternCalculationId": 32
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "January",
+        "periodStartDate": "2028-01-01T00:00:00",
+        "periodEndDate": "2028-01-31T23:59:59",
+        "periodYear": 2028,
+        "occurrence": 2,
+        "distributionPeriod": "FY-2728",
+        "periodPatternCalculationId": 33
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "February",
+        "periodStartDate": "2028-02-01T00:00:00",
+        "periodEndDate": "2028-02-29T23:59:59",
+        "periodYear": 2028,
+        "occurrence": 2,
+        "distributionPeriod": "FY-2728",
+        "periodPatternCalculationId": 34
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "March",
+        "periodStartDate": "2028-03-01T00:00:00",
+        "periodEndDate": "2028-03-31T23:59:59",
+        "periodYear": 2028,
+        "occurrence": 2,
+        "distributionPeriod": "FY-2728",
+        "periodPatternCalculationId": 436
+      }
+    ]
+  }
+}

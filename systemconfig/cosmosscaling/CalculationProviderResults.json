@@ -1,0 +1,31 @@
+{
+    "repositoryType": "CalculationProviderResults",
+    "baseRequestUnits": 3000,
+    "maxRequestUnits": 200000,
+    "jobRequestUnitConfigs": [
+        {
+            "jobDefinitionId": "CreateInstructAllocationJob",
+            "jobRequestUnits": 200000
+        },
+        {
+            "jobDefinitionId": "PublishProviderResultsJob",
+            "jobRequestUnits": 50000
+        },
+        {
+            "jobDefinitionId": "RefreshFundingJob",
+            "jobRequestUnits": 100000
+        },
+        {
+            "jobDefinitionId": "MergeSpecificationInformationForProviderJob",
+            "jobRequestUnits": 50000
+        },
+        {
+            "jobDefinitionId": "GenerateCalcCsvResultsJob",
+            "jobRequestUnits": 5000
+        },
+        {
+            "jobDefinitionId": "PopulateCalculationResultsQaDatabaseJob",
+            "jobRequestUnits": 200000
+        }
+    ]
+}

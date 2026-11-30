@@ -1,0 +1,95 @@
+{
+  "pattern": {
+    "fundingPeriodId": "AY-1",
+    "fundingStreamId": "ALL",
+    "fundingLineId": "ALL-001",
+    "profilePatternDisplayName": "Loans facility",
+    "profilePatternDescription": "Loans facility",
+    "fundingStreamPeriodStartDate": "2024-08-01T00:00:00",
+    "fundingStreamPeriodEndDate": "2025-07-31T23:59:59",
+    "allowUserToEditProfilePattern": false,
+    "roundingStrategy": "MidpointTwoDecimalPlaces",
+    "profilePattern": [
+      {
+        "periodType": "CalendarMonth",
+        "period": "August",
+        "periodStartDate": "2024-08-01T00:00:00",
+        "periodEndDate": "2024-08-31T23:59:59",
+        "periodYear": 2024,
+        "occurrence": 1,
+        "distributionPeriod": "AY-1",
+        "periodPatternPercentage": 0.77
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "September",
+        "periodStartDate": "2024-09-01T00:00:00",
+        "periodEndDate": "2024-09-30T23:59:59",
+        "periodYear": 2024,
+        "occurrence": 1,
+        "distributionPeriod": "AY-1",
+        "periodPatternPercentage": 8.6
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "October",
+        "periodStartDate": "2024-10-01T00:00:00",
+        "periodEndDate": "2024-10-31T23:59:59",
+        "periodYear": 2024,
+        "occurrence": 1,
+        "distributionPeriod": "AY-1",
+        "periodPatternPercentage": 8.96
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "November",
+        "periodStartDate": "2024-11-01T00:00:00",
+        "periodEndDate": "2024-11-30T23:59:59",
+        "periodYear": 2024,
+        "occurrence": 1,
+        "distributionPeriod": "AY-1",
+        "periodPatternPercentage": 8.93
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "December",
+        "periodStartDate": "2024-12-01T00:00:00",
+        "periodEndDate": "2024-12-31T23:59:59",
+        "periodYear": 2024,
+        "occurrence": 1,
+        "distributionPeriod": "AY-1",
+        "periodPatternPercentage": 8.99
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "January",
+        "periodStartDate": "2025-01-01T00:00:00",
+        "periodEndDate": "2025-01-31T23:59:59",
+        "periodYear": 2025,
+        "occurrence": 1,
+        "distributionPeriod": "AY-1",
+        "periodPatternPercentage": 9.22
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "February",
+        "periodStartDate": "2025-02-01T00:00:00",
+        "periodEndDate": "2025-02-28T23:59:59",
+        "periodYear": 2025,
+        "occurrence": 1,
+        "distributionPeriod": "AY-1",
+        "periodPatternPercentage": 8.81
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "March",
+        "periodStartDate": "2025-03-01T00:00:00",
+        "periodEndDate": "2025-03-31T23:59:59",
+        "periodYear": 2025,
+        "occurrence": 1,
+        "distributionPeriod": "AY-1",
+        "periodPatternPercentage": 45.72
+      }
+    ]
+  }
+}

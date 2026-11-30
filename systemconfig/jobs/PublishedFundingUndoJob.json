@@ -1,0 +1,19 @@
+{
+    "id": "PublishedFundingUndoJob",
+    "messageBusQueue": "publishing-published-funding-undo",
+    "messageBusTopic": "",
+    "supersedeExistingRunningJobOnEnqueue": false,
+    "requireSpecificationId": true,
+    "requireEntityId": false,
+    "requireMessageBody": false,
+    "requireMessageProperties": [
+        "specification-id",
+        "for-correlation-id",
+        "is-hard-delete"
+    ],
+    "itemCountIsPercentage": false,
+    "timeout": "01:00:00",
+    "completionOutcomeTemplateSuccess": "",
+    "completionOutcomeTemplateFailure": "",
+    "copyOutcomeFromLogWhenSingleLogReported": false
+}

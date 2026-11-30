@@ -1,0 +1,198 @@
+description: Estimate pupils  
+tableDefinitions:
+- id: '1204000'
+  name: Estimate pupils
+  description: Estimate pupils
+  fieldDefinitions:
+  - id: '1204001'
+    name: UPIN
+    identifierFieldType: UPIN
+    matchExpression: 
+    description: The UPIN identifier 
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1204002'
+    name: Est Reception Difference
+    identifierFieldType:  
+    matchExpression: 
+    description: Est Reception Difference
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1204003'
+    name: Est FTE Nursery
+    identifierFieldType: 
+    matchExpression: 
+    description:  Est FTE Nursery
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '1204004'
+    name: Pupil Number estimates are approved
+    identifierFieldType:  
+    matchExpression: 
+    description: Pupil Number estimates are approved
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1204005'
+    name: Est NOR Reception
+    identifierFieldType:  
+    matchExpression: 
+    description: Est NOR Reception
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1204006'
+    name: Est NOR Y1
+    identifierFieldType:  
+    matchExpression: 
+    description: Est NOR Y1
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '1204007'
+    name: Est NOR Y2
+    identifierFieldType: 
+    matchExpression: 
+    description: Est NOR Y2
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1204008'
+    name: Est NOR Y3
+    identifierFieldType:  
+    matchExpression: 
+    description: Est NOR Y3
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1204009'
+    name: Est NOR Y4
+    identifierFieldType:  
+    matchExpression: 
+    description: Est NOR Y4
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1204010'
+    name: Est NOR Y5
+    identifierFieldType:  
+    matchExpression: 
+    description: Est NOR Y5
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1204011'
+    name: Est NOR Y6
+    identifierFieldType:  
+    matchExpression: 
+    description: Est NOR Y6
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1204012'
+    name: Est NOR Y7
+    identifierFieldType:  
+    matchExpression: 
+    description: Est NOR Y7
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1204013'
+    name: Est NOR Y8
+    identifierFieldType:  
+    matchExpression: 
+    description: Est NOR Y8
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1204014'
+    name: Est NOR Y9
+    identifierFieldType:  
+    matchExpression: 
+    description: Est NOR Y9
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1204015'
+    name: Est NOR Y10
+    identifierFieldType:  
+    matchExpression: 
+    description: Est NOR Y10
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1204016'
+    name: Est NOR Y11
+    identifierFieldType:  
+    matchExpression: 
+    description: Est NOR Y11
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1204017'
+    name: Est NOR Y12
+    identifierFieldType:  
+    matchExpression: 
+    description: Est NOR Y12
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1204018'
+    name: Est NOR Y13
+    identifierFieldType:  
+    matchExpression: 
+    description: Est NOR Y13
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1204019'
+    name: Est NOR Y14
+    identifierFieldType:  
+    matchExpression: 
+    description: Est NOR Y14
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+id: '1203999'
+name: Estimate Pupils 1819

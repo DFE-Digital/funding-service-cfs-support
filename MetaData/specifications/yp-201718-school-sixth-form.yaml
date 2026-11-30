@@ -1,0 +1,64 @@
+academicYear:
+  id: 1718
+  name: 1718
+fundingStream:
+  id: YPLRC
+  name: School Sixth Form
+description: TODO - add description for YP 201718 School Sixth Form
+policies:
+- description: TODO - add description for SSF Programme Funding
+  calculations:
+  - description: TODO - add description for F4_1a Programme Funding SSF
+    allocationLine:
+      id: YPC13
+      name: SSF Total Programme funding
+    name: F4_1a Programme Funding SSF
+  subPolicies: &o0 []
+  name: SSF Programme Funding
+- description: TODO - add description for SSF High Needs
+  calculations:
+  - description: TODO - add description for F4_2 High Needs SSF
+    allocationLine:
+      id: YPC15
+      name: SSF High Needs Element 2
+    name: F4_2 High Needs SSF
+  - description: TODO - add description for F4_2b Maintained Special HN Funding
+    allocationLine:
+      id: YPC16
+      name: Maintained Special SSF E2
+    name: F4_2b Maintained Special HN Funding
+  subPolicies: *o0
+  name: SSF High Needs
+- description: TODO - add description for SSF Learner Support
+  calculations:
+  - description: TODO - add description for F4_3a Bursary Fund SSF
+    allocationLine:
+      id: YPC12
+      name: SSF Bursary Funds
+    name: F4_3a Bursary Fund SSF
+  - description: TODO - add description for F4_3c Bursary Fund MSS
+    allocationLine:
+      id: YPC17
+      name: Maintained Special SSF Student Support
+    name: F4_3c Bursary Fund MSS
+  subPolicies: *o0
+  name: SSF Learner Support
+- description: TODO - add description for FPF SSF
+  calculations:
+  - description: TODO - add description for F4_5a Formula Protection Funding SSF
+    allocationLine:
+      id: YPC14
+      name: SSF Formula Protection Funding
+    name: F4_5a Formula Protection Funding SSF
+  subPolicies: *o0
+  name: FPF SSF
+- description: TODO - add description for S02 1516 SSF
+  calculations:
+  - description: TODO - add description for V2_8b 1617 S02 inc exceptions to lagged SSF
+    allocationLine:
+      id: YPC13
+      name: SSF Total Programme funding
+    name: V2_8b 1617 S02 inc exceptions to lagged SSF
+  subPolicies: *o0
+  name: S02 1516 SSF
+name: YP 201718 School Sixth Form

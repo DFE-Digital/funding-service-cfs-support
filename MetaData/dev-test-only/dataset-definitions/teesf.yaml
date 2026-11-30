@@ -1,0 +1,51 @@
+description: Technical Education - Employer Support Fund
+fundingStreamId: TEESF
+tableDefinitions:
+- id: '1789601'
+  name: Technical Education - Employer Support Fund
+  description: Technical Education - Employer Support Fund
+  fieldDefinitions:
+  - id: '1789602'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Unique reference number
+  - id: '1789603'
+    name: UPIN
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1789604'
+    name: Provider Name
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1789605'
+    name: Total Allocation
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+id: '1789600'
+name: Technical Education - Employer Support Fund
+validateProviders: No
+validateProvidersByYearRange: 0

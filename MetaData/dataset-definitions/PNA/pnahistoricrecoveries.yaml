@@ -1,0 +1,83 @@
+description: This will allow the recovery of any historic PNA recoveries an academy may have.
+fundingStreamId: PNA
+version: '1'
+tableDefinitions:
+- id: '1784801'
+  name: PNA Historic Recoveries
+  description: This will allow the recovery of any historic PNA recoveries an academy may have.
+  fieldDefinitions:
+  - id: '1784802'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1784803'
+    name: LAESTAB
+    identifierFieldType:
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1784804'
+    name: Provider Name
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1784805'
+    name: Pre16 Historic PNA Recovery Amount
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Pre16 adjustment for an academy not in scope for the currecy academic year PNA - figure will push to Business Central if the Historic PNA Recovery to be applied flag is set to 'Yes'
+  - id: '1784806'
+    name: Pre16 Historic PNA Recovery Comments
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Open field for comments
+  - id: '1784807'
+    name: Post16 Historic PNA Recovery Amount
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Post16 adjustment for an academy not in scope for the currecy academic year PNA - figure will push to Business Central if the Historic PNA Recovery to be applied flag is set to 'Yes'
+  - id: '1784808'
+    name: Post16 Historic PNA Recovery Comments
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Open field for comments
+id: '1784800'
+name: PNA Historic Recoveries
+validateProviders: Yes
+validateProvidersByYearRange: 2
+converterEligible: No

@@ -1,0 +1,211 @@
+description: This dataset covers non learning grants
+fundingStreamId: NFF
+tableDefinitions:
+- id: '1783001'
+  name: 16-19 Other Non Formula Funding
+  description: This dataset covers non learning grants
+  fieldDefinitions:
+  - id: '1783002'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '1783003'
+    name: UPIN
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '1783004'
+    name: NFF Cadets Vocational Funding
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Only applicable to 1 institution - CVQO LTD (UPIN 118547). Funding rolled over from previous year
+  - id: '1783005'
+    name: NFF AR Transition Grant
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: grants/recoveries of up to �100,000 to support each significant change resulting from an area review.  The grants are to ensure providers can access the best change management skills and have the capacity to make the changes at the pace required.
+  - id: '1783006'
+    name: NFF DSG - Post16 factor removal transition funding
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1783007'
+    name: NFF Centre of Excellence Maths
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Lump sum amount
+  - id: '17830013'
+    name: Employer Incentive Fund
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Lump sum funding for T-Level Providers
+  - id: '17830014'
+    name: Employer Incentive Fund Reconciliation
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation amount for T-level providers
+  - id: '17830015'
+    name: NFF Centre of Excellence Maths August
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Monthly payment for Maths centre of excellence
+  - id: '17830016'
+    name: NFF Centre of Excellence Maths September
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Monthly payment for Maths centre of excellence
+  - id: '17830017'
+    name: NFF Centre of Excellence Maths October
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Monthly payment for Maths centre of excellence
+  - id: '17830018'
+    name: NFF Centre of Excellence Maths November
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Monthly payment for Maths centre of excellence
+  - id: '17830019'
+    name: NFF Centre of Excellence Maths December
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Monthly payment for Maths centre of excellence
+  - id: '17830020'
+    name: NFF Centre of Excellence Maths January
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Monthly payment for Maths centre of excellence
+  - id: '17830021'
+    name: NFF Centre of Excellence Maths February
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Monthly payment for Maths centre of excellence
+  - id: '17830022'
+    name: NFF Centre of Excellence Maths March
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Monthly payment for Maths centre of excellence
+  - id: '17830023'
+    name: NFF Centre of Excellence Maths April
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Monthly payment for Maths centre of excellence
+  - id: '17830024'
+    name: NFF Centre of Excellence Maths May
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Monthly payment for Maths centre of excellence
+  - id: '17830025'
+    name: NFF Centre of Excellence Maths June
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Monthly payment for Maths centre of excellence
+  - id: '17830026'
+    name: NFF Centre of Excellence Maths July
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Monthly payment for Maths centre of excellence
+id: '1783000'
+name: 16-19 Other Non Formula Funding
+validateProviders: No
+validateProvidersByYearRange: 0

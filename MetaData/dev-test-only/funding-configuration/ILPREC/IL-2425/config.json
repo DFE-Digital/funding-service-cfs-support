@@ -1,0 +1,123 @@
+{
+  "approvalMode": "Batches",
+  "providerSource": "FDZ",
+  "paymentOrganisationSource": "PaymentOrganisationFields",
+  "allowedPublishedFundingStreamsIdsToReference": [
+    "ILPREC",
+    "1619"
+  ],
+  "releaseChannels": [
+    {
+      "channelCode": "Payment",
+      "isVisible": true,
+      "organisationGroupings": [
+        {
+          "groupTypeIdentifier": "UKPRN",
+          "groupingReason": "Payment",
+          "groupTypeClassification": "LegalEntity",
+          "organisationGroupTypeCode": "Provider",
+          "providerTypeMatch": []
+        }
+      ]
+    },
+    {
+      "channelCode": "Statement",
+      "isVisible": true,
+      "organisationGroupings": [
+        {
+          "groupTypeIdentifier": "UKPRN",
+          "groupingReason": "Information",
+          "groupTypeClassification": "LegalEntity",
+          "organisationGroupTypeCode": "Provider",
+          "providerTypeMatch": []
+        }
+      ]
+    }
+  ],
+  "releaseActionGroups": [
+    {
+      "sortOrder": 1,
+      "description": "Release for statements",
+      "channelCodes": [
+        "Statement"
+      ],
+      "id": "statement",
+      "name": "Statement"
+    },
+    {
+      "sortOrder": 2,
+      "description": "Release for payment",
+      "channelCodes": [
+        "Payment"
+      ],
+      "id": "payment",
+      "name": "Payment"
+    }
+  ],
+  "specToSpecChannelCode": "Contracting",
+  "errorDetectors": [
+    "FundingLineValueProfileMismatchErrorDetector",
+    "ProviderNotFundedErrorDetector",
+    "NoApplicableProfilingUpdateVariationErrorDetector"
+  ],
+  "variations": [
+    {
+      "name": "TemplateUpdated",
+      "order": 0
+    },
+    {
+      "name": "FundingSchemaUpdated",
+      "order": 1
+    },
+    {
+      "name": "ProfilingUpdated",
+      "order": 2
+    },
+    {
+      "name": "CalculationValuesUpdated",
+      "order": 3
+    },
+    {
+      "name": "ProviderMetadata",
+      "order": 4
+    },
+    {
+      "name": "FundingUpdated",
+      "order": 5
+    }
+  ],
+  "releaseManagementVariations": [
+    {
+      "name": "TemplateUpdated",
+      "order": 0
+    },
+    {
+      "name": "FundingSchemaUpdated",
+      "order": 1
+    },
+    {
+      "name": "ProviderMetadata",
+      "order": 2
+    },
+    {
+      "name": "FundingUpdated",
+      "order": 3
+    },
+    {
+      "name": "ProfilingUpdated",
+      "order": 4
+    },
+    {
+      "name": "CalculationValuesUpdated",
+      "order": 5
+    }
+  ],
+  "defaultTemplateVersion": null,
+  "updateCoreProviderVersion": "ToLatest",
+  "runCalculationEngineAfterCoreProviderUpdate": true,
+  "enableUserEditableCustomProfiles": true,
+  "enableUserEditableRuleBasedProfiles": false,
+  "enableConverterDataMerge": false,
+  "useFDSData": true,
+  "enableCarryForward": false
+}

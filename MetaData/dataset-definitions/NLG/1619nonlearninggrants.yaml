@@ -1,0 +1,41 @@
+description: This dataset covers non learning grants
+fundingStreamId: NLG
+tableDefinitions:
+- id: '1782901'
+  name: 16-19 Non Learning Grants
+  description: This dataset covers non learning grants
+  fieldDefinitions:
+  - id: '1782902'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '1782903'
+    name: UPIN
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '1782904'
+    name: NFF Isles of Scilly Boarding Allowance
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Accommodation and travel fund that applies to Isles of Scilly LA
+id: '1782900'
+name: 16-19 Non Learning Grants
+validateProviders: No
+validateProvidersByYearRange: 0

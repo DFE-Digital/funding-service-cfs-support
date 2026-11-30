@@ -1,0 +1,19 @@
+{
+    "repositoryType": "ProviderSourceDatasets",
+    "baseRequestUnits": 1000,
+    "maxRequestUnits": 100000,
+    "jobRequestUnitConfigs": [
+        {
+            "jobDefinitionId": "MapDatasetJob",
+            "jobRequestUnits": 45000
+        },
+        {
+            "jobDefinitionId": "CreateInstructAllocationJob",
+            "jobRequestUnits": 50000
+        },
+        {
+            "jobDefinitionId": "CreateInstructGenerateAggregationsAllocationJob",
+            "jobRequestUnits": 50000
+        }
+    ]
+}

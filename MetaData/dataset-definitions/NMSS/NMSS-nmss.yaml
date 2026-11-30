@@ -1,0 +1,303 @@
+description: This dataset covers all the student data for NMSS revenue funding allocations and funding for pre 16 grants
+fundingStreamId: NMSS
+version: '1'
+tableDefinitions:
+- id: '1782601'
+  name: 16-19 NMSS
+  description: This dataset covers all the student data for NMSS revenue funding allocations and funding for pre 16 grants
+  fieldDefinitions:
+  - id: '1782602'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '1782603'
+    name: UPIN
+    identifierFieldType: 
+    matchExpression: 
+    type: Integer
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details 
+  - id: '1782604'
+    name: NFF Primary PE and sports premium
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Funding amount for additional and sustainable improvements to the provision of PE and sport, for the benefit of primary-aged pupils to encourage the development of healthy, active lifestyles. Pre 16 grant
+  - id: '1782605'
+    name: NFF Pre 16 Universal Infant FSM
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Funding amount for all government funded schools to offer free school meals to pupils in reception, year 1 and year 2. Pre 16 grant
+  - id: '1782606'
+    name: NFF NMSS Total Students
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total number of pre and post-16 NMSS pupils from the October census
+  - id: '1782607'
+    name: NFF NMSS October Census two year prior
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total number of high needs students (pre and post 16)
+  - id: '1782608'
+    name: NFF NMSS January Census prior year
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total number of high needs students (pre and post 16)
+  - id: '1782609'
+    name: NFF NMSS Pre16 October Census prior year
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total number of Pre-16 high needs students
+  - id: '1782610'
+    name: NFF NMSS Post16 October Census prior year
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total number of Post-16 high needs students
+  - id: '1782621'
+    name: Financial Disadvantage Instances
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The number of instances per student where students home postcode is in the top 27% most deprived areas according to the Index of Multiple Deprivation 2015 (IMD) at provider level.
+  - id: '1782622'
+    name: Travel Instances
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The number of instances per student where students where their home postcodes are in the top 60% most deprived areas, according to the Index of Multiple Deprivation 2015 (IMD) at provider level.
+  - id: '1782617'
+    name: Bursary Baseline
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Bursary baseline fixed data based on 2019/20 allocation
+  - id: '1782618'
+    name: Comment Bursary Baseline
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1782619'
+    name: Bursary In Year Growth
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Additional bursary funding awarded in year
+  - id: '1782620'
+    name: Unspent Bursary Recovery
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Bursary funding cannot be carried forward for more than one year. We will recover the unspent funds.
+  - id: '1782611'
+    name: NFF Teachers Pay Grant (NMSS) (SeptMar)
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Funding for schools to support the teachers pay award (TPG) for the period September-March. FY allocation paid over AY. Pre 16 grant
+  - id: '1782612'
+    name: NFF Teachers Pay Grant (NMSS) (AprAug)
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Funding for schools to support the teachers pay award TPG) for the period September-March. FY allocation paid over AY. Pre 16 grant
+  - id: '1782613'
+    name: NFF Teachers Pension Scheme (NMSS) (SeptMar)
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Funding amount to contribute to the Teachers Pension Scheme (TPS) for the period September-March. FY allocation paid over AY. Pre 16 grant
+  - id: '1782614'
+    name: NFF Teachers Pension Scheme (NMSS) (AprAug)
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Funding amount to contribute to the Teachers Pension Scheme (TPS) for the period April-August. FY allocation paid over AY. Pre 16 grant
+  - id: '1782615'
+    name: NFF Pupil Premium (NMSS)
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Grant provides additional funding for publicly funded schools in England to support disadvantaged pupils. Pre 16 grant
+  - id: '1782616'
+    name: Comment Grant Funding
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1782623'
+    name: Recovery Premium
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total allocation for NMSS in receipt of Recovery Premium to be paid over 4 installments
+  - id: '1782624'
+    name: Tutoring Grant
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total allocation for NMSS in receipt of Tutoring Grant to be paid over 3 installments
+  - id: '1782625'
+    name: TPAG Payment 1
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Payment relating to TPAG
+  - id: '1782626'
+    name: TPAG Payment 2
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Payment relating to TPAG
+  - id: '1782627'
+    name: TPAG Comments
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1782628'
+    name: HTPP High Needs Payment 1
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Payment relating to HTTP High Needs
+  - id: '1782629'
+    name: HTPP High Needs Payment 2
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Payment relating to HTTP High Needs
+  - id: '1782630'
+    name: HTPP High Needs Comments
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+id: '1782600'
+name: 16-19 NMSS
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: No

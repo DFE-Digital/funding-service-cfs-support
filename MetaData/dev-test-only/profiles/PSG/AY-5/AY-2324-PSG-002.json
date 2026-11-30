@@ -1,0 +1,24 @@
+{
+  "pattern": {
+    "profilePatternDisplayName": "April Payment",
+    "profilePatternDescription": "PE and Sport Premium April Payment",
+    "fundingPeriodId": "AY-5",
+    "fundingStreamId": "PSG",
+    "fundingLineId": "PSG-002",
+    "fundingStreamPeriodStartDate": "2024-04-01T00:00:00",
+    "fundingStreamPeriodEndDate": "2024-08-31T23:59:59",
+    "roundingStrategy": "RoundUp",
+    "profilePattern": [
+      {
+        "periodType": "CalendarMonth",
+        "period": "April",
+        "periodStartDate": "2024-04-01T00:00:00",
+        "periodEndDate": "2024-08-31T23:59:59",
+        "periodYear": 2024,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2425",
+        "periodPatternPercentage": 100
+      }
+    ]
+  }
+}

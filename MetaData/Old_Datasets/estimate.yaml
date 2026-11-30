@@ -1,0 +1,68 @@
+id: 8053
+name: Estimate
+description: Estimate
+tableDefinitions:
+- id: 8054
+  name: AAAPTEstimateISBData
+  description: ISB Data
+  fieldDefinitions:
+  - id: 8054
+    name: AAAPTEstimateISBData
+    description: ISB Data
+  - id: 8055
+    name: AAAPTEstimateFactors
+    description: Factors
+  - id: 8056
+    name: AAAPTEstimateLocalFactors
+    description: Local Factors
+  - id: 8057
+    name: AAAPTEstimateBaselines
+    description: Baselines
+- id: 8055
+  name: AAAPTEstimateFactors
+  description: Factors
+  fieldDefinitions:
+  - id: 8054
+    name: AAAPTEstimateISBData
+    description: ISB Data
+  - id: 8055
+    name: AAAPTEstimateFactors
+    description: Factors
+  - id: 8056
+    name: AAAPTEstimateLocalFactors
+    description: Local Factors
+  - id: 8057
+    name: AAAPTEstimateBaselines
+    description: Baselines
+- id: 8056
+  name: AAAPTEstimateLocalFactors
+  description: Local Factors
+  fieldDefinitions:
+  - id: 8054
+    name: AAAPTEstimateISBData
+    description: ISB Data
+  - id: 8055
+    name: AAAPTEstimateFactors
+    description: Factors
+  - id: 8056
+    name: AAAPTEstimateLocalFactors
+    description: Local Factors
+  - id: 8057
+    name: AAAPTEstimateBaselines
+    description: Baselines
+- id: 8057
+  name: AAAPTEstimateBaselines
+  description: Baselines
+  fieldDefinitions:
+  - id: 8054
+    name: AAAPTEstimateISBData
+    description: ISB Data
+  - id: 8055
+    name: AAAPTEstimateFactors
+    description: Factors
+  - id: 8056
+    name: AAAPTEstimateLocalFactors
+    description: Local Factors
+  - id: 8057
+    name: AAAPTEstimateBaselines
+    description: Baselines

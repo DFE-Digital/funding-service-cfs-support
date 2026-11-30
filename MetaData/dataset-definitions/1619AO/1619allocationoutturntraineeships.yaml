@@ -1,0 +1,153 @@
+description: This dataset covers outturn traineeship numbers and baseline for 16-19 providers
+fundingStreamId: 1619AO
+version: '1'
+tableDefinitions:
+- id: '1785201'
+  name: 16-19 Allocation Outturn Traineeships
+  description: This dataset covers outturn traineeship numbers and baseline for 16-19 providers
+  fieldDefinitions:
+  - id: '1785202'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '1785203'
+    name: Traineeship Band 1 FTE R10
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Outturn Traineeship Number - Band 1 FTE R10
+  - id: '1785204'
+    name: Traineeship Band 1 Students R10
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Outturn Traineeship Number - Band 1 Students R10
+  - id: '1785205'
+    name: Traineeship Band 2 Students R10
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Outturn Traineeship Number - Band 2 Students R10
+  - id: '1785206'
+    name: Traineeship Band 3 Students R10
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Outturn Traineeship Number - Band 3 Students R10
+  - id: '1785207'
+    name: Traineeship Band 4 Students R10
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Outturn Traineeship Number - Band 4 Students R10
+  - id: '1785208'
+    name: Traineeship Band 5 Students R10
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Outturn Traineeship Number - Band 5 Students R10
+  - id: '1785209'
+    name: Traineeship Band 1 FTE R14
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Outturn Traineeship Number - Band 1 FTE R14
+  - id: '1785210'
+    name: Traineeship Band 1 Students R14
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Outturn Traineeship Number - Band 1 Students R14
+  - id: '1785211'
+    name: Traineeship Band 2 Students R14
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Outturn Traineeship Number - Band 2 Students R14
+  - id: '1785212'
+    name: Traineeship Band 3 Students R14
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Outturn Traineeship Number - Band 3 Students R14
+  - id: '1785213'
+    name: Traineeship Band 4 Students R14
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Outturn Traineeship Number - Band 4 Students R14
+  - id: '1785214'
+    name: Traineeship Band 5 Students R14
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Outturn Traineeship Number - Band 5 Students R14
+  - id: '1785215'
+    name: Traineeship Baseline
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Traineeship Baseline
+id: '1785200'
+name: 16-19 Allocation Outturn Traineeships
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: No

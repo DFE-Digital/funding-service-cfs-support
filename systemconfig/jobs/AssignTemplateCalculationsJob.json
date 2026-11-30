@@ -1,0 +1,20 @@
+{
+    "id": "AssignTemplateCalculationsJob",
+    "messageBusQueue": "apply-template-calculations",
+    "messageBusTopic": "",
+    "supersedeExistingRunningJobOnEnqueue": false,
+    "requireSpecificationId": true,
+    "requireEntityId": false,
+    "requireMessageBody": false,
+    "requireMessageProperties": [
+        "specification-id",
+        "fundingstream-id",
+        "fundingperiod-id"
+    ],
+    "sessionMessageProperty": "specification-id",
+    "itemCountIsPercentage": true,
+    "timeout": "01:00:00",
+    "completionOutcomeTemplateSuccess": "",
+    "completionOutcomeTemplateFailure": "",
+    "copyOutcomeFromLogWhenSingleLogReported": false
+}

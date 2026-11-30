@@ -1,0 +1,18 @@
+{
+  "id": "ReleaseManagementDataMigrationJob",
+  "messageBusQueue": "release-management-data-migration",
+  "messageBusTopic": "",
+  "supersedeExistingRunningJobOnEnqueue": false,
+  "requireSpecificationId": false,
+  "requireEntityId": false,
+  "requireMessageBody": false,
+  "requireMessageProperties": [
+    "migration-key"
+  ],
+  "sessionMessageProperty": "migration-key",
+  "itemCountIsPercentage": false,
+  "timeout": "01:00:00",
+  "completionOutcomeTemplateSuccess": "",
+  "completionOutcomeTemplateFailure": "",
+  "copyOutcomeFromLogWhenSingleLogReported": false
+}

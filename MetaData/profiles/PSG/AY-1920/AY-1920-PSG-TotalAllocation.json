@@ -1,0 +1,34 @@
+{
+  "pattern": {
+    "profilePatternDisplayName": "National Pattern",
+    "profilePatternDescription": "National Pattern for PSG total allocation",
+    "fundingPeriodId": "AY-1920",
+    "fundingStreamId": "PSG",
+    "fundingLineId": "TotalAllocation",
+    "fundingStreamPeriodStartDate": "2019-09-01T00:00:00",
+    "fundingStreamPeriodEndDate": "2020-08-31T23:59:59",
+    "roundingStrategy": "RoundUp",
+    "profilePattern": [
+      {
+        "periodType": "CalendarMonth",
+        "period": "October",
+        "periodStartDate": "2019-09-01T00:00:00",
+        "periodEndDate": "2020-03-31T23:59:59",
+        "periodYear": 2019,
+        "occurrence": 1,
+        "distributionPeriod": "FY-1920",
+        "periodPatternPercentage": 58.3333333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "April",
+        "periodStartDate": "2020-04-01T00:00:00",
+        "periodEndDate": "2020-08-31T23:59:59",
+        "periodYear": 2020,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2021",
+        "periodPatternPercentage": 41.6666667
+      }
+    ]
+  }
+}

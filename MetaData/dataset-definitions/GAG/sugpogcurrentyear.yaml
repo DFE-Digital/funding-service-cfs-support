@@ -1,0 +1,73 @@
+description: SUG and POG current year
+fundingStreamId: GAG
+version: '1'
+tableDefinitions:
+- id: '1782801'
+  name: SUG and POG current year
+  description: SUG and POG current year
+  fieldDefinitions:
+  - id: '1782802'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '1782803'
+    name: SUGA Override
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment to SUG A in Master dataset
+  - id: '1782804'
+    name: SUGB Formulaic Override
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment to SUG B Formulaic in Master dataset
+  - id: '1782805'
+    name: POG LD Override
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment to POG LD in Master dataset
+  - id: '1782806'
+    name: POG PPR Override
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment to Pog PPR in Master dataset
+  - id: '1782807'
+    name: SUG POG Hold
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Field to determine whether provider can be released for funding
+id: '1782800'
+name: SUG and POG current year
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: Yes

@@ -1,0 +1,24 @@
+{
+  "pattern": {
+    "profilePatternDisplayName": "October Payment",
+    "profilePatternDescription": "PE and Sport Premium October Payment",
+    "fundingPeriodId": "AY-2526",
+    "fundingStreamId": "PSG",
+    "fundingLineId": "PSG-001",
+    "fundingStreamPeriodStartDate": "2025-09-01T00:00:00",
+    "fundingStreamPeriodEndDate": "2026-03-31T23:59:59",
+    "roundingStrategy": "RoundUp",
+    "profilePattern": [
+      {
+        "periodType": "CalendarMonth",
+        "period": "October",
+        "periodStartDate": "2025-09-01T00:00:00",
+        "periodEndDate": "2026-03-31T23:59:59",
+        "periodYear": 2025,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2526",
+        "periodPatternPercentage": 100
+      }
+    ]
+  }
+}

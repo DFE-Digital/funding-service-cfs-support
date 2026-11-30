@@ -1,0 +1,63 @@
+description: This dataset covers regional teams approval for adults ALL
+fundingStreamId: ALLPMP
+version: '1'
+tableDefinitions:
+- id: '1999001'
+  name: ALL regional teams
+  description: This dataset covers regional teams approval for adults ALL
+  fieldDefinitions:
+  - id: '1999002'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1999003'
+    name: Facility Status
+    identifierFieldType:
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1999004'
+    name: Facility Override
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Facility Override
+  - id: '1999005'
+    name: Loans Bursary Status
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Loans Bursary Status
+  - id: '1999006'
+    name: Loans Bursary Override
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Loans Bursary Override
+id: '1999000'
+name: ALL regional teams
+validateProviders: Yes
+validateProvidersByYearRange: 1
+converterEligible: No
