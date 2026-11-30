@@ -1,0 +1,11 @@
+{
+    "repositoryType": "Datasets",
+    "baseRequestUnits": 400,
+    "maxRequestUnits": 50000,
+    "jobRequestUnitConfigs": [
+        {
+            "jobDefinitionId": "DeleteDatasetsJob",
+            "jobRequestUnits": 50000
+        }
+    ]
+}

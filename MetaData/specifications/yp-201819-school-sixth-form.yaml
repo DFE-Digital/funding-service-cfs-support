@@ -1,0 +1,50 @@
+academicYear:
+  id: 1819
+  name: 1819
+fundingStream:
+  id: YPLRC
+  name: School Sixth Form
+description: TODO - add description for YP 201819 School Sixth Form
+policies:
+- description: TODO - add description for SSF Programme Funding
+  calculations:
+  - description: TODO - add description for F4_1a Programme Funding SSF
+    allocationLine:
+      id: YPC13
+      name: SSF Total Programme funding
+    name: F4_1a Programme Funding SSF
+  subPolicies: &o0 []
+  name: SSF Programme Funding
+- description: TODO - add description for SSF High Needs
+  calculations:
+  - description: TODO - add description for F4_2 High Needs SSF
+    allocationLine:
+      id: YPC15
+      name: SSF High Needs Element 2
+    name: F4_2 High Needs SSF
+  - description: TODO - add description for F4_2b Maintained Special HN Funding
+    allocationLine:
+      id: YPC17
+      name: Maintained Special SSF Student Support
+    name: F4_2b Maintained Special HN Funding
+  subPolicies: *o0
+  name: SSF High Needs
+- description: TODO - add description for SSF Learner Support
+  calculations:
+  - description: TODO - add description for F4_3a Bursary Fund SSF
+    allocationLine:
+      id: YPC12
+      name: SSF Bursary Funds
+    name: F4_3a Bursary Fund SSF
+  subPolicies: *o0
+  name: SSF Learner Support
+- description: TODO - add description for FPF SSF
+  calculations:
+  - description: TODO - add description for F4_5a Formula Protection Funding SSF
+    allocationLine:
+      id: YPC14
+      name: SSF Formula Protection Funding
+    name: F4_5a Formula Protection Funding SSF
+  subPolicies: *o0
+  name: FPF SSF
+name: YP 201819 School Sixth Form

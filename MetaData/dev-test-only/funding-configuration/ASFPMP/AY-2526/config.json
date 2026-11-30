@@ -1,0 +1,245 @@
+{
+  "approvalMode": "Batches",
+  "providerSource": "FDZ",
+  "paymentOrganisationSource": "PaymentOrganisationFields",
+  "allowedPublishedFundingStreamsIdsToReference": [
+    "ASF",
+    "ASFG",
+    "ASFC"
+  ],
+  "releaseChannels": [
+    {
+      "channelCode": "Statement",
+      "isVisible": true,
+      "organisationGroupings": [
+        {
+          "groupingReason": "Contracting",
+          "organisationGroupTypeCode": "AcademyTrust",
+          "groupTypeIdentifier": "UKPRN",
+          "groupTypeClassification": "LegalEntity",
+          "providerTypeMatch": [
+            {
+              "providerType": "Academies",
+              "providerSubType": "Academy 16-19 converter"
+            },
+            {
+              "providerType": "Academies",
+              "providerSubType": "Academy sponsor led"
+            },
+            {
+              "providerType": "Free schools",
+              "providerSubType": "University technical college"
+            }
+          ]
+        },
+        {
+          "groupTypeIdentifier": "UKPRN",
+          "groupingReason": "Contracting",
+          "groupTypeClassification": "LegalEntity",
+          "organisationGroupTypeCode": "Provider",
+          "providerTypeMatch": [
+            {
+              "providerType": "16-19 provider",
+              "providerSubType": "Independent learning provider"
+            },
+            {
+              "providerType": "16-19 provider",
+              "providerSubType": "Other"
+            },
+            {
+              "providerType": "Charitable Trust",
+              "providerSubType": "Direct Funded Organisation"
+            },
+            {
+              "providerType": "Colleges",
+              "providerSubType": "Further education"
+            },
+            {
+              "providerType": "Community Interest Company",
+              "providerSubType": "Direct Funded Organisation"
+            },
+
+            {
+              "providerType": "Independent schools",
+              "providerSubType": "Other independent school"
+            },
+            {
+              "providerType": "Limited Liability Partnership",
+              "providerSubType": "Direct Funded Organisation"
+            },
+            {
+              "providerType": "Local Authority",
+              "providerSubType": "Local Authority"
+            },
+            {
+              "providerType": "Local authority maintained schools",
+              "providerSubType": "Community school"
+            },
+            {
+              "providerType": "Other Public Funded",
+              "providerSubType": "Central Government Department"
+            },
+            {
+              "providerType": "Other types",
+              "providerSubType": "Miscellaneous"
+            },
+            {
+              "providerType": "Other types",
+              "providerSubType": "Special post 16 institution"
+            },
+            {
+              "providerType": "PRI/LTD BY GUAR/NSC",
+              "providerSubType": "Direct Funded Organisation"
+            },
+            {
+              "providerType": "PRI/LTD BY GUAR/NSC",
+              "providerSubType": "Other"
+            },
+            {
+              "providerType": "PRI/LTD BY GUAR/NSC",
+              "providerSubType": "Other Organisation"
+            },
+            {
+              "providerType": "Private Limited Company",
+              "providerSubType": "Direct Funded Organisation"
+            },
+            {
+              "providerType": "Private Limited Company",
+              "providerSubType": "Other Organisation"
+            },
+            {
+              "providerType": "Private Sector",
+              "providerSubType": "Private Sector"
+            },
+            {
+              "providerType": "Private Sector Public Funded",
+              "providerSubType": "Private Unlimited Company"
+            },
+            {
+              "providerType": "Public Limited Company",
+              "providerSubType": "Direct Funded Organisation"
+            },
+            {
+              "providerType": "Sole Trader",
+              "providerSubType": "Direct Funded Organisation"
+            },
+            {
+              "providerType": "Universities",
+              "providerSubType": "Higher education institutions"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "releaseActionGroups": [
+    {
+      "sortOrder": 1,
+      "description": "Release for statement",
+      "channelCodes": [
+        "Statement"
+      ],
+      "id": "statement",
+      "name": "Statement"
+    }
+  ],
+  "specToSpecChannelCode": "Statement",
+  "nonRestrictedProviderMetaData": [
+    "URN",
+    "Authority",
+    "DfeEstablishmentNumber",
+    "DateOpened",
+    "EstablishmentNumber",
+    "LACode",
+    "Name",
+    "PhaseOfEducation",
+    "TrustCode",
+    "PaymentOrganisationIdentifier",
+    "PaymentOrganisationName"
+  ],
+  "errorDetectors": [
+    "FundingLineValueProfileMismatchErrorDetector",
+    "ProviderNotFundedErrorDetector",
+    "NoApplicableProfilingUpdateVariationErrorDetector"
+  ],
+  "variations": [
+    {
+      "name": "TemplateUpdated",
+      "order": 0
+    },
+    {
+      "name": "FundingSchemaUpdated",
+      "order": 1
+    },
+    {
+      "name": "ProfilingUpdated",
+      "order": 2
+    },
+    {
+      "name": "CalculationValuesUpdated",
+      "order": 3
+    },
+    {
+      "name": "ProviderMetadata",
+      "order": 4
+    },
+    {
+      "name": "FundingUpdated",
+      "order": 5
+    },
+    {
+      "name": "ConverterReProfiling",
+      "order": 6
+    },
+    {
+      "name": "MidYearReProfiling",
+      "order": 7
+    },
+    {
+      "name": "MidYearClosureReProfiling",
+      "order": 8
+    },
+    {
+      "name": "DistributionProfile",
+      "order": 9
+    }
+  ],
+  "releaseManagementVariations": [
+    {
+      "name": "TemplateUpdated",
+      "order": 0
+    },
+    {
+      "name": "FundingSchemaUpdated",
+      "order": 1
+    },
+    {
+      "name": "ProviderMetadata",
+      "order": 2
+    },
+    {
+      "name": "FundingUpdated",
+      "order": 3
+    },
+    {
+      "name": "ProfilingUpdated",
+      "order": 4
+    },
+    {
+      "name": "CalculationValuesUpdated",
+      "order": 5
+    },
+    {
+      "name": "IndicativeToLive",
+      "order": 6
+    }
+  ],
+  "defaultTemplateVersion": null,
+  "updateCoreProviderVersion": "ToLatest",
+  "runCalculationEngineAfterCoreProviderUpdate": true,
+  "enableUserEditableCustomProfiles": true,
+  "enableUserEditableRuleBasedProfiles": false,
+  "enableConverterDataMerge": false,
+  "enableCarryForward": false,
+  "useFDSData": true
+}

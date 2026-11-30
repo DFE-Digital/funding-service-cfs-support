@@ -1,0 +1,11 @@
+id: 9135
+name: FreeSchoolsInputDataSheet
+description: Input Data Sheet (Cost Model)
+tableDefinitions:
+- id: 9136
+  name: Acquisition / Property Costs
+  description: Acquisition / Property Costs
+  fieldDefinitions:
+  - id: 9136
+    name: Acquisition / Property Costs
+    description: Acquisition / Property Costs

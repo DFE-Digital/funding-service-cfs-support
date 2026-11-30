@@ -1,0 +1,123 @@
+description: UIFSM New Openers
+fundingStreamId: UIFSM
+version: '1'
+tableDefinitions:
+- id: '1785801'
+  name: UIFSM New Openers
+  description: UIFSM New Openers
+  fieldDefinitions:
+  - id: '1785802'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1785803'
+    name: URN
+    identifierFieldType:
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1785804'
+    name: LA Code
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1785805'
+    name: LA Name
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1785806'
+    name: Establishment Name
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1785807'
+    name: Establishment Type
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1785808'
+    name: Reception Pupils
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1785809'
+    name: Year 1 Pupils
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1785810'
+    name: Year 2 Pupils
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1785811'
+    name: Primary FSM Percentage
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1785812'
+    name: LA Meal Take Up Rate
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+id: '1785800'
+name: UIFSM New Openers
+validateProviders: Yes
+validateProvidersByYearRange: 2
+converterEligible: No

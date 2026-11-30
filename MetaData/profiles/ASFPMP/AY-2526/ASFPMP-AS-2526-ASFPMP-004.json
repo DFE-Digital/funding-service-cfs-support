@@ -1,0 +1,55 @@
+{
+  "pattern": {
+    "fundingPeriodId": "AY-2526",
+    "fundingStreamId": "ASFPMP",
+    "fundingLineId": "ASFPMP-004",
+    "profilePatternDisplayName": "Free courses for jobs (grant) Apr to Jul",
+    "profilePatternDescription": "Free courses for jobs (grant) Apr to Jul",
+    "fundingStreamPeriodStartDate": "2026-04-01T00:00:00",
+    "fundingStreamPeriodEndDate": "2026-07-31T23:59:59",
+    "allowUserToEditProfilePattern": false,
+    "roundingStrategy": "MidpointTwoDecimalPlaces",
+    "profilePattern": [
+      {
+        "periodType": "CalendarMonth",
+        "period": "April",
+        "periodStartDate": "2026-04-01T00:00:00",
+        "periodEndDate": "2026-04-30T23:59:59",
+        "periodYear": 2026,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2627",
+        "periodPatternPercentage": 25.022502250225
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "May",
+        "periodStartDate": "2026-05-01T00:00:00",
+        "periodEndDate": "2026-05-31T23:59:59",
+        "periodYear": 2026,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2627",
+        "periodPatternPercentage": 24.992499249925
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "June",
+        "periodStartDate": "2026-06-01T00:00:00",
+        "periodEndDate": "2026-06-30T23:59:59",
+        "periodYear": 2026,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2627",
+        "periodPatternPercentage": 24.992499249925
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "July",
+        "periodStartDate": "2026-07-01T00:00:00",
+        "periodEndDate": "2026-07-31T23:59:59",
+        "periodYear": 2026,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2627",
+        "periodPatternPercentage": 24.992499249925
+      }
+    ]
+  }
+}

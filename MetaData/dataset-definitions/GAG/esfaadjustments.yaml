@@ -1,0 +1,133 @@
+description: Adjustments to current year and baseline data based on exceptional cicrumstances and special cases
+fundingStreamId: GAG
+version: '1'
+tableDefinitions:
+- id: '1781001'
+  name: ESFA Adjustments
+  description: Adjustments to current year and baseline data based on exceptional cicrumstances and special cases
+  fieldDefinitions:
+  - id: '1781002'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Unique reference number
+  - id: '1781003'
+    name: MFG prior year positive NOR adjustment
+    identifierFieldType: 
+    matchExpression: 
+    type: Integer
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: To account for any pupil numbers the ESFA deem necessary to add into the baseline year MFG pupil count in exceptional circumstances
+  - id: '1781004'
+    name: MFG prior year negative NOR adjustment
+    identifierFieldType: 
+    matchExpression: 
+    type: Integer
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: To account for any pupil numbers the ESFA deem necessary to deduct from the baseline year MFG pupil count in exceptional circumstances
+  - id: '1781005'
+    name: MFG current year positive NOR adjustment
+    identifierFieldType: 
+    matchExpression: 
+    type: Integer
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: To account for any pupil numbers the ESFA deem necessary to add into the current year MFG pupil count in exceptional circumstances
+  - id: '1781006'
+    name: MFG current year negative NOR adjustment
+    identifierFieldType: 
+    matchExpression: 
+    type: Integer
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: To account for any pupil numbers the ESFA deem necessary to deduct from the current year MFG pupil count in exceptional circumstances
+  - id: '1781007'
+    name: MFG prior year negative adjustment
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: To account for any funding the ESFA deem necessary to deduct from the baseline year funding applied in the MFG calculation in exceptional circumstances
+  - id: '1781008'
+    name: MFG prior year positive adjustment
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: To account for any funding the ESFA deem necessary to add into the baseline year funding applied in the MFG calculation in exceptional circumstances
+  - id: '1781009'
+    name: MFG current year negative adjustment
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: To account for any funding the ESFA deem necessary to deduct from the current year SBS funding applied in the MFG calculation in exceptional circumstances
+  - id: '1781010'
+    name: MFG current year positive adjustment
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: To account for any funding the ESFA deem necessary to add into tMFG calculation in exceptional circumstances
+  - id: '1781011'
+    name: APT adjustment relating to prior year SBS
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustments applicable to the previous year SBS as directed by the local authority
+  - id: '1781012'
+    name: SBS outcome adjustment
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: To adjust the overall SBS funding e.g. for mergers/de-merger cases
+  - id: '1781013'
+    name: MFG outcome adjustment
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: To adjust the overall MFG funding e.g. for mergers/de-merger cases
+id: '1781000'
+name: ESFA Adjustments
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: Yes

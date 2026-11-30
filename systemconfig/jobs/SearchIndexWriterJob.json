@@ -1,0 +1,20 @@
+{
+    "id": "SearchIndexWriterJob",
+    "messageBusQueue": "search-index-writer",
+    "messageBusTopic": "",
+    "supersedeExistingRunningJobOnEnqueue": false,
+    "requireSpecificationId": true,
+    "requireEntityId": false,
+    "requireMessageBody": true,
+    "requireMessageProperties": [
+        "specification-id",
+        "specification-name",
+        "index-writer-type"
+    ],
+    "sessionMessageProperty": "specification-id",
+    "itemCountIsPercentage": true,
+    "timeout": "00:20:00",
+    "completionOutcomeTemplateSuccess": "",
+    "completionOutcomeTemplateFailure": "",
+    "copyOutcomeFromLogWhenSingleLogReported": false
+}

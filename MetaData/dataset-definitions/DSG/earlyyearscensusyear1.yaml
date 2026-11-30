@@ -1,0 +1,123 @@
+description: Early Years Census Data Year 1
+fundingStreamId: DSG
+version: '1'
+tableDefinitions:
+- id: '0001000'
+  name: Early Years Census Year 1						
+  description: Early Years Census Data Year 1
+  fieldDefinitions:
+  - id: '0001003'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    description: UKPRN
+    type: Integer
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001004'
+    name: PVI Universal Entitlement 2YO
+    identifierFieldType:
+    matchExpression: 
+    description: Private, Voluntary and Independent Providers Universal Entitlement 2 Year Olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001005'
+    name: PVI Universal Entitlement 3YO
+    identifierFieldType:
+    matchExpression: 
+    description: Private, Voluntary and Independent Providers Universal Entitlement 3 Year Olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001006'
+    name: PVI Universal Entitlement Rising 4
+    identifierFieldType:
+    matchExpression: 
+    description: Private, Voluntary and Independent Providers Universal Entitlement Rising 4 Year Olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001007'
+    name: PVI Universal Entitlement 4YO
+    identifierFieldType:
+    matchExpression: 
+    description: Private, Voluntary and Independent Providers Universal Entitlement 4 Year Olds (Capped at 15 hours)
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch:
+  - id: '0001008'
+    name: PVI Additional Hours 3YO
+    identifierFieldType:
+    matchExpression: 
+    description: Private, Voluntary and Independent Providers Additional Hours 3 Year Olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001009'
+    name: PVI Additional Hours Rising 4
+    identifierFieldType:
+    matchExpression: 
+    description: Private, Voluntary and Independent Providers Additional Hours Rising 4 Year Olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch:
+  - id: '0001010'
+    name: PVI Additional Hours 4 YO
+    identifierFieldType:
+    matchExpression: 
+    description: Private, Voluntary and Independent Providers Additional Hours 4 Year Olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch:	
+  - id: '0001011'
+    name: PVI Pupil Premium 3YO
+    identifierFieldType:
+    matchExpression: 
+    description: Private, Voluntary and Independent Providers Pupil Premium 3 Year Olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch:
+  - id: '0001012'
+    name: PVI Pupil Premium Rising 4
+    identifierFieldType:
+    matchExpression: 
+    description: Private, Voluntary and Independent Providers Pupil Premium Rising 4 Year Olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch:
+  - id: '0001013'
+    name: PVI Pupil Premium 4 YO
+    identifierFieldType:
+    matchExpression: 
+    description: Private, Voluntary and Independent Providers Pupil Premium 4 Year Olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch:
+id: '0000999'
+name: Early Years Census Year 1
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: No

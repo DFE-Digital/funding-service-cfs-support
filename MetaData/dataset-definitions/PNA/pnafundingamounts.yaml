@@ -1,0 +1,73 @@
+description: The fundng amounts are required in order to calculate the per pupil rate, and the PNA outcome.
+fundingStreamId: PNA
+version: '1'
+tableDefinitions:
+- id: '1784701'
+  name: PNA Funding Amounts
+  description: The fundng amounts are required in order to calculate the per pupil rate, and the PNA outcome.
+  fieldDefinitions:
+  - id: '1784702'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1784703'
+    name: LAESTAB
+    identifierFieldType:
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1784704'
+    name: Provider Name
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1784705'
+    name: Pre16 Total Funding
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total Pre16 funding as per GAG Allocation
+  - id: '1784706'
+    name: Post16 Total Funding
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total Post16 funding as per GAG Allocation
+  - id: '1784707'
+    name: Pre16 Basic Growth Funding
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total basic need Growth Funding paid by Local Authority (if applicable). Provided in the in-scope list.
+id: '1784700'
+name: PNA Funding Amounts
+validateProviders: Yes
+validateProvidersByYearRange: 2
+converterEligible: No

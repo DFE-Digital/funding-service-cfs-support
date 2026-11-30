@@ -1,0 +1,18 @@
+{
+  "id": "ReIndexSpecificationJob",
+  "messageBusQueue": "publishing-reindex-specification",
+  "messageBusTopic": "",
+  "supersedeExistingRunningJobOnEnqueue": false,
+  "requireSpecificationId": true,
+  "requireEntityId": false,
+  "requireMessageBody": false,
+  "requireMessageProperties": [
+    "specification-id"
+  ],
+  "sessionMessageProperty": "specification-id",
+  "itemCountIsPercentage": false,
+  "timeout": "00:15:00",
+  "completionOutcomeTemplateSuccess": "",
+  "completionOutcomeTemplateFailure": "",
+  "copyOutcomeFromLogWhenSingleLogReported": false
+}

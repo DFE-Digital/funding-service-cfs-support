@@ -1,0 +1,100 @@
+academicYear:
+  id: 1819
+  name: 1819
+fundingStream:
+  id: YPLRN
+  name: Non Formula Funded Activity
+description: TODO - add description for YP 201819 Non Formula Funded Activity
+policies:
+- description: TODO - add description for 1619 Learner Support
+  calculations:
+  - description: TODO - add description for F1_10d Residential Bursary Funding
+    allocationLine:
+      id: YPN16
+      name: Residential Bursary Fund
+    name: F1_10d Residential Bursary Funding
+  - description: TODO - add description for F1_10e Residential Student Support 1619
+    allocationLine:
+      id: YPN46
+      name: Residential Support Scheme
+    name: F1_10e Residential Student Support 1619
+  subPolicies: &o0 []
+  name: 1619 Learner Support
+- description: TODO - add description for Non Formula Funding
+  calculations:
+  - description: TODO - add description for F1_12 19 plus bursary SFA
+    allocationLine:
+      id: YPN47
+      name: 19+ Cont Learners in SFC (Student Support)
+    name: F1_12 19 plus bursary SFA
+  - description: TODO - add description for F3_1 NMF pre16 funding High Needs Funding
+    allocationLine:
+      id: YPN40
+      name: NMF Pre-16 Funding (NMSS)
+    name: F3_1 NMF pre16 funding High Needs Funding
+  - description: TODO - add description for F3_2 Closing Schools
+    allocationLine:
+      id: YPN25
+      name: Closing Schools
+    name: F3_2 Closing Schools
+  - description: TODO - add description for F3_3 Pre 16 Universal Infant Free School Meals
+    allocationLine:
+      id: YPN44
+      name: Pre-16 Universal Infant Free School Meals
+    name: F3_3 Pre 16 Universal Infant Free School Meals
+  - description: TODO - add description for F3_4 Primary PE and Sport Premium
+    allocationLine:
+      id: YPN45
+      name: Primary PE and Sport Premium
+    name: F3_4 Primary PE and Sport Premium
+  - description: TODO - add description for F3_5 Cadets Vocational Programme
+    allocationLine:
+      id: YPN30
+      name: Cadets Vocational Programme
+    name: F3_5 Cadets Vocational Programme
+  - description: TODO - add description for F3_6 1819 AR Transition Grant
+    allocationLine:
+      id: YPN48
+      name: Area Review Transition Grant
+    name: F3_6 1819 AR Transition Grant
+  - description: TODO - add description for F2_20a Post16 Factor removal SSF
+    allocationLine:
+      id: YPN50
+      name: 16+ Factor Removal (DSG) SSF
+    name: F2_20a Post16 Factor removal SSF
+  - description: TODO - add description for F3_7 1819 Alternative completions  sea fishing
+    allocationLine:
+      id: YPN52
+      name: Alternative completions â€“ sea fishing
+    name: F3_7 1819 Alternative completions  sea fishing
+  - description: TODO - add description for F3_8 1819 AASE sporting excellence funding
+    allocationLine:
+      id: YPN51
+      name: Alternative completions â€“ AASE sporting excellence
+    name: F3_8 1819 AASE sporting excellence funding
+  - description: TODO - add description for F3_9 1819 Alternative completions Creative Sector
+    allocationLine:
+      id: YPN53
+      name: Alternative completions â€“ creative sector
+    name: F3_9 1819 Alternative completions Creative Sector
+  subPolicies: *o0
+  name: Non Formula Funding
+- description: TODO - add description for SSF Learner Support
+  calculations:
+  - description: TODO - add description for F2_11d Residential Student Support SSF
+    allocationLine:
+      id: YPN46
+      name: Residential Support Scheme
+    name: F2_11d Residential Student Support SSF
+  subPolicies: *o0
+  name: SSF Learner Support
+- description: TODO - add description for SSF Free Meals Funding
+  calculations:
+  - description: TODO - add description for F4_3e Free Meals Funding SSF
+    allocationLine:
+      id: YPN42
+      name: SSF Free Meals
+    name: F4_3e Free Meals Funding SSF
+  subPolicies: *o0
+  name: SSF Free Meals Funding
+name: YP 201819 Non Formula Funded Activity

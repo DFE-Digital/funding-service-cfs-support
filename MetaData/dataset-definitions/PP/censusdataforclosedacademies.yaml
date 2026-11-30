@@ -1,0 +1,213 @@
+description: Census data for closed academies 
+fundingStreamId: PP
+version: '1'
+tableDefinitions:
+- id: '1785501'
+  name: 22-23 PP census data for closed academies 
+  description: Census data for closed academies 
+  fieldDefinitions:
+  - id: '1785502'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '1785504'
+    name: LOCAL AUTHORITY NAME
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1785505'
+    name: PRIMAY FSM6 FOR ACADEMIES CLOSED IN JUNE
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1785506'
+    name: PRIMAY NRPF FOR ACADEMIES CLOSED IN JUNE
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1785507'
+    name: SECONDARY FSM6 FOR ACADEMIES CLOSED IN JUNE
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1785508'
+    name: SECONDARY NRPF FOR ACADEMIES CLOSED IN JUNE
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1785509'
+    name: PRIMAY FSM6 FOR ACADEMIES CLOSED IN SEPT
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1785510'
+    name: PRIMAY NRPF FOR ACADEMIES CLOSED IN SEPT
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1785511'
+    name: SECONDARY FSM6 FOR ACADEMIES CLOSED IN SEPT
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1785512'
+    name: SECONDARY NRPF FOR ACADEMIES CLOSED IN SEPT
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1785513'
+    name: PRIMAY FSM6 FOR ACADEMIES CLOSED IN DEC
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1785514'
+    name: PRIMAY NRPF FOR ACADEMIES CLOSED IN DEC
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1785515'
+    name: SECONDARY FSM6 FOR ACADEMIES CLOSED IN DEC
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1785516'
+    name: SECONDARY NRPF FOR ACADEMIES CLOSED IN DEC
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1785517'
+    name: SERVICE CHILDREN FOR ACADEMIES CLOSED IN JUNE
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1785518'
+    name: SERVICE CHILDREN FOR ACADEMIES CLOSED IN SEPT
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1785519'
+    name: SERVICE CHILDREN FOR ACADEMIES CLOSED IN DEC
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1785520'
+    name: POST LAC FOR ACADEMIES CLOSED IN JUNE
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1785521'
+    name: POST LAC FOR ACADEMIES CLOSED IN SEPT
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1785522'
+    name: POST LAC FOR ACADEMIES CLOSED IN DEC
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+id: '1785500'
+name: 22-23 PP census data for closed academies 
+validateProviders: Yes
+validateProvidersByYearRange: 2
+converterEligible: No

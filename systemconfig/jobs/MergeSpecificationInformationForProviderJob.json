@@ -1,0 +1,16 @@
+{
+  "id": "MergeSpecificationInformationForProviderJob",
+  "messageBusQueue": "merge-specification-information-for-provider-with-results",
+  "messageBusTopic": "",
+  "supersedeExistingRunningJobOnEnqueue": false,
+  "requireSpecificationId": false,
+  "requireEntityId": false,
+  "requireMessageBody": true,
+  "requireMessageProperties": null,
+  "sessionMessageProperty": null,
+  "itemCountIsPercentage": false,
+  "timeout": "01:00:00",
+  "completionOutcomeTemplateSuccess": "",
+  "completionOutcomeTemplateFailure": "",
+  "copyOutcomeFromLogWhenSingleLogReported": false
+}

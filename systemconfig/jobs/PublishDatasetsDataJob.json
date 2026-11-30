@@ -1,0 +1,18 @@
+{
+    "id": "PublishDatasetsDataJob",
+    "messageBusQueue": "publishing-datasets-data-copy",
+    "messageBusTopic": "",
+    "supersedeExistingRunningJobOnEnqueue": true,
+    "requireSpecificationId": true,
+    "requireEntityId": false,
+    "requireMessageBody": false,
+    "requireMessageProperties": [
+        "specification-id"
+    ],
+    "sessionMessageProperty": "specification-id",
+    "itemCountIsPercentage": true,
+    "timeout": "01:00:00",
+    "completionOutcomeTemplateSuccess": "",
+    "completionOutcomeTemplateFailure": "",
+    "copyOutcomeFromLogWhenSingleLogReported": false
+}

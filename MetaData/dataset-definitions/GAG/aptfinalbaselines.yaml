@@ -1,0 +1,183 @@
+description: Baseline data from the previous year determined by the local authority
+fundingStreamId: GAG
+version: '1'
+tableDefinitions:
+- id: '1781801'
+  name: APT Final Baselines
+  description: Baseline data from the previous year determined by the local authority
+  fieldDefinitions:
+  - id: '1781802'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Unique reference number
+  - id: '1781803'
+    name: Additional lump sum for schools amalgamating 2 years prior
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Additional lump sum received in the previous year for amalgamating schools
+  - id: '1781804'
+    name: Adjusted prior year MFG NOR
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjusted number on roll used for MFG calculations in the previous year
+  - id: '1781805'
+    name: Adjusted additional lump sum for schools amalgamating 2 years prior
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjusted additional lump sum for amalgamating schools in the previous year
+  - id: '1781806'
+    name: Adjustments relating to infrastructure changes (Prior year approved MFG exemptions 1)
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment to remove any baseline funding related to infrastructure changes in the previous year
+  - id: '1781807'
+    name: Prior year approved MFG exemptions 2
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Baseline funding to be removed to allow for accurate calculation of MFG funding
+  - id: '1781808'
+    name: Prior year approved MFG exemptions 3
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Baseline funding to be removed to allow for accurate calculation of MFG funding
+  - id: '1781809'
+    name: Prior year approved MFG exemptions 4
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Baseline funding to be removed to allow for accurate calculation of MFG funding
+  - id: '1781810'
+    name: Removal of LAC funding from the MFG SBS total (prior year technical adjustment 1)
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment to remove any baseline funding for LAC
+  - id: '1781811'
+    name: Prior year technical adjustment 2
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Technical adjustment to the baseline funding. This value is deducted to allow for accurate caclulation of MFG
+  - id: '1781812'
+    name: Prior year technical adjustment 3
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Technical adjustment to the baseline funding. This value is deducted to allow for accurate caclulation of MFG
+  - id: '1781813'
+    name: Total protected grants funding
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Teachers Pay and Pensions Grants total to be included in the baseline funding
+  - id: '1781814'
+    name: Adjusted protected grants funding
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment to total protected grants funding
+  - id: '1781815'
+    name: Previous year adjusted post MFG budget including funding previously allocated through teachers pay and pension grant
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjusted Baseline Funding Including the teachers pay and pensions grant
+  - id: '1781816'
+    name: Prior year MFG NOR
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Number on roll used for MFG calculations in the previous year
+  - id: '1781817'
+    name: Mainstream Schools Additional Grant
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Mainstream Schools Additional Grant
+  - id: '1781818'
+    name: Prior Year Technical Adjustment 1
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Prior Year Technical Adjustment 1
+id: '1781800'
+name: APT Final Baselines
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: Yes

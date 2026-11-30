@@ -1,0 +1,803 @@
+description: PNA Free School New Openers
+fundingStreamId: PNA
+version: '1'
+tableDefinitions:
+- id: '1784901'
+  name: PNA Free School New Openers
+  description: PNA Free School New Openers
+  fieldDefinitions:
+  - id: '1784902'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1784903'
+    name: Provider Name
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1784904'
+    name: Basic Entitlement Primary Amount Per Pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of basic pupil led funding for Primary school pupils
+  - id: '1784905'
+    name: Basic Entitlement KS3 Amount Per Pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of basic pupil led funding for KS3 pupils
+  - id: '1784906'
+    name: Basic Entitlement KS4 Amount Per Pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of basic pupil led funding for KS4 pupils
+  - id: '1784907'
+    name: FSM Primary Amount Per Pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Primary school pupils eligible for free school meals
+  - id: '1784908'
+    name: FSM Secondary Amount Per Pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Secondary school pupils eligible for free school meals
+  - id: '1784909'
+    name: FSM6 Primary Amount Per Pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Primary school pupils eligible for free school meals at any point in previous 6 years
+  - id: '1784910'
+    name: FSM6 Secondary Amount Per Pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Secondary school pupils eligible for free school meals in previous 6 years
+  - id: '1784911'
+    name: IDACI Primary BF Amount Per Pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Primary pupils in IDACI band F
+  - id: '1784912'
+    name: IDACI Secondary BF Amount Per Pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Secondary pupils in IDACI band F
+  - id: '1784913'
+    name: IDACI Primary BE Amount Per Pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Primary pupils in IDACI band E
+  - id: '1784914'
+    name: IDACI Secondary BE Amount Per Pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Secondary pupils in IDACI band E
+  - id: '1784915'
+    name: IDACI Primary BD Amount Per Pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Primary pupils in IDACI band D
+  - id: '1784916'
+    name: IDACI Secondary BD Amount Per Pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Secondary pupils in IDACI band D
+  - id: '1784917'
+    name: IDACI Primary BC Amount Per Pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Primary pupils in IDACI band C
+  - id: '1784918'
+    name: IDACI Secondary BC Amount Per Pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Secondary pupils in IDACI band C
+  - id: '1784919'
+    name: IDACI Primary BB Amount Per Pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Primary pupils in IDACI band B
+  - id: '1784920'
+    name: IDACI Secondary BB Amount Per Pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Secondary pupils in IDACI band B
+  - id: '1784921'
+    name: IDACI Primary BA Amount Per Pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Primary pupils in IDACI band A
+  - id: '1784922'
+    name: IDACI Secondary BA Amount Per Pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Secondary pupils in IDACI band A
+  - id: '1784923'
+    name: Looked After Children Amount Per Pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for children looked after in the care of the local authority
+  - id: '1784978'
+    name: EAL Primary Band 1 Amount Per Pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Primary pupils with English as an additional language - Band 1
+  - id: '1784979'
+    name: EAL Primary Band 2 Amount Per Pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Primary pupils with English as an additional language - Band 2
+  - id: '1784980'
+    name: EAL Primary Band 3 Amount Per Pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Primary pupils with English as an additional language - Band 3
+  - id: '1784981'
+    name: EAL Secondary Band 1 Amount Per Pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Secondary pupils with English as an additional language - Band 1
+  - id: '1784982'
+    name: EAL Secondary Band 2 Amount Per Pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Secondary pupils with English as an additional language - Band 2
+  - id: '1784983'
+    name: EAL Secondary Band 3 Amount Per Pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Secondary pupils with English as an additional language - Band 3
+  - id: '1784928'
+    name: Mobility Primary Amount Per Pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Primary pupils who meet the mobility criteria
+  - id: '1784929'
+    name: Mobility Secondary Amount Per Pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Secondary pupils who meet the mobility criteria
+  - id: '1784930'
+    name: Prior Attainment Primary Amount Per Pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Primary pupils (year 1 to 6) identified as not meeting the expected level of development in EYFSP
+  - id: '1784931'
+    name: Secondary Low Attainment (Year 7) Weighting
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Weighting applied for year 7 pupils not meeting the expected standard in one or more subject in the key stage 2 tests
+  - id: '1784932'
+    name: Secondary Low Attainment (Year 8) Weighting
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Weighting applied for year 8 pupils not meeting the expected standard in one or more subjects in the key stage 2 tests
+  - id: '1784933'
+    name: Secondary Low Attainment (Year 9) Weighting
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Weighting applied for year 9 pupils not meeting the expected standard in one or more subjects in the keys stage 2 tests
+  - id: '1784934'
+    name: Secondary Low Attainment (Year 10) Weighting
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Weighting applied for year 10 pupils not meeting the expected standard in one or more subjects in the keys stage 2 tests
+  - id: '1784935'
+    name: Secondary Low Attainment (Year 11) Weighting
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Weighting applied for year 11 pupils not meeting the expected standard in one or more subjects in the keys stage 2 tests
+  - id: '1784936'
+    name: Prior Attainment Secondary Amount Per Pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Secondary pupils not meeting the expected standard in key stage 2 tests
+  - id: '1784937'
+    name: NOR
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total number on roll
+  - id: '1784938'
+    name: NOR Primary
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Number on roll - primary
+  - id: '1784939'
+    name: NOR Secondary
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Number on roll - secondary
+  - id: '1784940'
+    name: NOR KS3
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Number on roll - key stage 3
+  - id: '1784941'
+    name: NOR KS4
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Number on roll - key stage 4
+  - id: '1784942'
+    name: NOR Y7
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Number on roll - year 7
+  - id: '1784943'
+    name: NOR Y8
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Number on roll - year 8
+  - id: '1784944'
+    name: NOR Y9
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Number on roll - year 9
+  - id: '1784945'
+    name: NOR Y10
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Number on roll - year 10
+  - id: '1784946'
+    name: NOR Y11
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Number on roll - year 11
+  - id: '1784947'
+    name: Primary FSM Proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Primary free school meals proportion
+  - id: '1784948'
+    name: Primary FSM6 Proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Primary free school meals ever 6 proportion
+  - id: '1784949'
+    name: Secondary FSM Proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Secondary free school meals proportion
+  - id: '1784950'
+    name: Secondary FSM6 Proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Secondary free school meals ever 6 proportion
+  - id: '1784951'
+    name: IDACI Primary Proportion Band F
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: IDACI Primary Proportion Band F
+  - id: '1784952'
+    name: IDACI Primary Proportion Band E
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: IDACI Primary Proportion Band E
+  - id: '1784953'
+    name: IDACI Primary Proportion Band D
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: IDACI Primary Proportion Band D
+  - id: '1784954'
+    name: IDACI Primary Proportion Band C
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: IDACI Primary Proportion Band C
+  - id: '1784955'
+    name: IDACI Primary Proportion Band B
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: IDACI Primary Proportion Band B
+  - id: '1784956'
+    name: IDACI Primary Proportion Band A
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: IDACI Primary Proportion Band A
+  - id: '1784957'
+    name: IDACI Secondary Proportion Band F
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: IDACI Secondary Proportion Band F
+  - id: '1784958'
+    name: IDACI Secondary Proportion Band E
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: IDACI Secondary Proportion Band E
+  - id: '1784959'
+    name: IDACI Secondary Proportion Band D
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: IDACI Secondary Proportion Band D
+  - id: '1784960'
+    name: IDACI Secondary Proportion Band C
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: IDACI Secondary Proportion Band C
+  - id: '1784961'
+    name: IDACI Secondary Proportion Band B
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: IDACI Secondary Proportion Band B
+  - id: '1784962'
+    name: IDACI Secondary Proportion Band A
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: IDACI Secondary Proportion Band A
+  - id: '1784963'
+    name: EAL 1 Primary Proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: English as Additional Language Band 1 primary proportion
+  - id: '1784964'
+    name: EAL 2 Primary Proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: English as Additional Language Band 2 primary proportion
+  - id: '1784965'
+    name: EAL 3 Primary Proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: English as Additional Language Band 3 primary proportion
+  - id: '1784966'
+    name: EAL 1 Secondary Proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: English as Additional Language Band 1 secondary proportion
+  - id: '1784967'
+    name: EAL 2 Secondary Proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: English as Additional Language Band 2 secondary proportion
+  - id: '1784968'
+    name: EAL 3 Secondary Proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: English as Additional Language Band 3 secondary proportion
+  - id: '1784969'
+    name: Looked After Children Proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Looked after children proportion
+  - id: '1784970'
+    name: Low Prior Attainment Under New EYFSP Proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Low Prior Attainment Under New EYFSP primary proportion
+  - id: '1784971'
+    name: Low Prior Attainment Secondary Proportion Y7
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Low Prior Attainment Secondary Proportion Y7
+  - id: '1784972'
+    name: Low Prior Attainment Secondary Proportion Y8
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Low Prior Attainment Secondary Proportion Y8
+  - id: '1784973'
+    name: Low Prior Attainment Secondary Proportion Y9
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Low Prior Attainment Secondary Proportion Y9
+  - id: '1784974'
+    name: Low Prior Attainment Secondary Proportion Y10
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Low Prior Attainment Secondary Proportion Y10
+  - id: '1784975'
+    name: Low Prior Attainment Secondary Proportion Y11
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Low Prior Attainment Secondary Proportion Y11
+  - id: '1784976'
+    name: Mobility Primary Proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Mobility Primary Proportion
+  - id: '1784977'
+    name: Mobility Secondary Proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Mobility Secondary Proportion
+  - id: '1784984'
+    name: FPS Protection Per Pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: FPS Protection Per Pupil
+id: '1784900'
+name: PNA Free School New Openers
+validateProviders: Yes
+validateProvidersByYearRange: 2
+converterEligible: No

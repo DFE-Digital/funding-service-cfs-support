@@ -1,0 +1,15 @@
+{
+  "id": "ReIndexTemplatesJob",
+  "messageBusQueue": "policy-reindex-templates",
+  "messageBusTopic": "",
+  "supersedeExistingRunningJobOnEnqueue": false,
+  "requireSpecificationId": false,
+  "requireEntityId": false,
+  "requireMessageBody": false,
+  "requireMessageProperties": null,
+  "itemCountIsPercentage": false,
+  "timeout": "01:00:00",
+  "completionOutcomeTemplateSuccess": "",
+  "completionOutcomeTemplateFailure": "",
+  "copyOutcomeFromLogWhenSingleLogReported": false
+}

@@ -1,0 +1,51 @@
+description: Principals Reference Group
+fundingStreamId: PRG
+tableDefinitions:
+- id: '1789801'
+  name: Principals Reference Group
+  description: Principals Reference Group
+  fieldDefinitions:
+  - id: '1789802'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Unique reference number
+  - id: '1789803'
+    name: UPIN
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1789804'
+    name: Provider Name
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1789805'
+    name: Total Allocation
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+id: '1789800'
+name: Principals Reference Group
+validateProviders: No
+validateProvidersByYearRange: 0

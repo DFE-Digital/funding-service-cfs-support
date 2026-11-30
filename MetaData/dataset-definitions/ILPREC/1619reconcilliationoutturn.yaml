@@ -1,0 +1,453 @@
+description: This dataset covers reconciliation outturn student numbers for 16-19 providers.
+fundingStreamId: ILPREC
+version: '1'
+tableDefinitions:
+- id: '1784001'
+  name: 16-19 Reconciliation Outturn
+  description: This dataset covers reconciliation outturn student numbers for 16-19 providers.
+  fieldDefinitions:
+  - id: '1784002'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '1784003'
+    name: Outturn Band 1 FTE R04
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784004'
+    name: Outturn Band 1 Students R04
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784005'
+    name: Outturn Band 2 Students R04
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784006'
+    name: Outturn Band 3 Students R04
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784007'
+    name: Outturn Band 4 Students R04
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784008'
+    name: Outturn Band 5 Students R04
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784009'
+    name: Outturn Band 6 Students R04
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784010'
+    name: Outturn Band 7 Students R04
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784011'
+    name: Outturn Band 8 Students R04
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784012'
+    name: Outturn Band 9 Students R04
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784013'
+    name: Outturn Band 1 FTE R06
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784014'
+    name: Outturn Band 1 Students R06
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784015'
+    name: Outturn Band 2 Students R06
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784016'
+    name: Outturn Band 3 Students R06
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784017'
+    name: Outturn Band 4 Students R06
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784018'
+    name: Outturn Band 5 Students R06
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784019'
+    name: Outturn Band 6 Students R06
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784020'
+    name: Outturn Band 7 Students R06
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784021'
+    name: Outturn Band 8 Students R06
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784022'
+    name: Outturn Band 9 Students R06
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784023'
+    name: Outturn Band 1 FTE R10
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784024'
+    name: Outturn Band 1 Students R10
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784025'
+    name: Outturn Band 2 Students R10
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784026'
+    name: Outturn Band 3 Students R10
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784027'
+    name: Outturn Band 4 Students R10
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784028'
+    name: Outturn Band 5 Students R10
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784029'
+    name: Outturn Band 6 Students R10
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784030'
+    name: Outturn Band 7 Students R10
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784031'
+    name: Outturn Band 8 Students R10
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784032'
+    name: Outturn Band 9 Students R10
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784033'
+    name: Outturn Band 1 FTE R14
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784034'
+    name: Outturn Band 1 Students R14
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784035'
+    name: Outturn Band 2 Students R14
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784036'
+    name: Outturn Band 3 Students R14
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784037'
+    name: Outturn Band 4 Students R14
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784038'
+    name: Outturn Band 5 Students R14
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784039'
+    name: Outturn Band 6 Students R14
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784040'
+    name: Outturn Band 7 Students R14
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784041'
+    name: Outturn Band 8 Students R14
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784042'
+    name: Outturn Band 9 Students R14
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784043'
+    name: Provider Payment Code
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation Outturn Student Number
+  - id: '1784044'
+    name: Comment Payment Code
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Payment Codes
+  - id: '1784045'
+    name: T Level Tolerance
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: T Level reconciliation tolerance
+id: '1784000'
+name: 16-19 Reconciliation Outturn
+validateProviders: Yes
+validateProvidersByYearRange: 2
+converterEligible: No

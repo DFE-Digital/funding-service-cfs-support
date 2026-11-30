@@ -1,0 +1,53 @@
+description: Number of children looked after
+fundingStreamId: PP
+version: '1'
+tableDefinitions:
+- id: '1783701'
+  name: LAC data
+  description: Number of children looked after
+  fieldDefinitions:
+  - id: '1783702'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1783703'
+    name: LACode
+    identifierFieldType:
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1783704'
+    name: LA Name
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1783705'
+    name: Number of children looked after
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+id: '1783700'
+name: LAC data
+validateProviders: Yes
+validateProvidersByYearRange: 2
+converterEligible: No

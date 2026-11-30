@@ -1,0 +1,19 @@
+{
+    "id": "GeneratePublishedProviderEstateCsvJob",
+    "messageBusQueue": "publishing-generate-published-provider-estate-csv",
+    "messageBusTopic": "",
+    "supersedeExistingRunningJobOnEnqueue": false,
+    "requireSpecificationId": true,
+    "requireEntityId": true,
+    "requireMessageBody": false,
+    "requireMessageProperties": [
+        "specification-id"
+    ],
+    "itemCountIsPercentage": false,
+    "timeout": "01:00:00",
+    "completionOutcomeTemplateSuccess": "",
+    "completionOutcomeTemplateFailure": "",
+    "copyOutcomeFromLogWhenSingleLogReported": false,
+    "sessionMessageProperty": null,
+    "preCompletionJobs": null
+}

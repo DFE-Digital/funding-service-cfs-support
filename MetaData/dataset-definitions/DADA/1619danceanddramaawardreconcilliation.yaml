@@ -1,0 +1,143 @@
+description: This dataset covers DADA reconciliation
+fundingStreamId: DADA
+version: '1'
+tableDefinitions:
+- id: '1785901'
+  name: Dance and Drama Award Reconciliation
+  description: This dataset covers DADA reconciliation
+  fieldDefinitions:
+  - id: '1785902'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '1785903'
+    name: UPIN
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '1785904'
+    name: Total Fee Support For New Students Spent In Current AY 
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: DaDa Reconciliation
+  - id: '1785905'
+    name: Total Maintenance Funding For New Students Spent In Current AY
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: DaDa Reconciliation
+  - id: '1785906'
+    name: Total Fee Support For Continuing Students In Current AY Who Started In Previous AY
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: DaDa Reconciliation
+  - id: '1785907'
+    name: Total Maintenance Funding For Continuing Students In Current AY Who Started In Previous AY
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: DaDa Reconciliation
+  - id: '1785908'
+    name: Total Fee Support For Continuing Students In Current AY Who Started 2 Years Prior
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: DaDa Reconciliation
+  - id: '1785909'
+    name: Total Maintenance Funding For Continuing Students In Current AY Who Started 2 Years Prior
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: DaDa Reconciliation
+  - id: '1785910'
+    name: Total Amount Spent On Administrative Costs
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: DaDa Reconciliation
+  - id: '1785911'
+    name: Total Funding Spent On DSA Payment Under General Allowance
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: DaDa Reconciliation
+  - id: '1785912'
+    name: Total Funding Spent On DSA Payment Under Specialist Equipment Allowance
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: DaDa Reconciliation
+  - id: '1785913'
+    name: Total Funding Spent On DSA Payment Under Non Medical Helper Allowance
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: DaDa Reconciliation
+  - id: '1785914'
+    name: Total Funding Spent On DSA Payment Under Travel Allowance
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: DaDa Reconciliation
+id: '1785900'
+name: Dance and Drama Award Reconciliation
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: No

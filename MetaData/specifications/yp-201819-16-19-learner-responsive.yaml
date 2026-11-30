@@ -1,0 +1,18 @@
+academicYear:
+  id: 1819
+  name: 1819
+fundingStream:
+  id: YPLRA
+  name: 16-19 Learner Responsive
+description: TODO - add description for YP 201819 16-19 Learner Responsive
+policies:
+- description: TODO - add description for 1619FE Programme Funding
+  calculations:
+  - description: TODO - add description for F4_1 Programme Funding 1619
+    allocationLine:
+      id: YPA14
+      name: 16-19 Total Programme Funding
+    name: F4_1 Programme Funding 1619
+  subPolicies: []
+  name: 1619FE Programme Funding
+name: YP 201819 16-19 Learner Responsive

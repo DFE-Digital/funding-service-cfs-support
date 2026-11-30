@@ -1,0 +1,6 @@
+{
+    "repositoryType": "Users",
+    "baseRequestUnits": 400,
+    "maxRequestUnits": 50000,
+    "jobRequestUnitConfigs": []
+}

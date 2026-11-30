@@ -1,0 +1,263 @@
+description: This dataset covers adjustments and residential bursary funds.
+fundingStreamId: 1619
+version: '1'
+tableDefinitions:
+- id: '1780501'
+  name: 16-19 Formula Adjustments
+  description: This dataset covers adjustments and residential bursary funds.
+  fieldDefinitions:
+  - id: '1780502'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '1780503'
+    name: UPIN
+    identifierFieldType: 
+    matchExpression: 
+    type: Integer
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '1780504'
+    name: Merger_Converter adj Programme
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment for total programme funding formula
+  - id: '1780505'
+    name: Merger_Converter adj High Needs
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment for high needs total allocation
+  - id: '1780506'
+    name: Merger_Converter adj Bursary
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment for bursary allocation
+  - id: '1780507'
+    name: Merger_Converter adj Free Meals
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment for free meals allocation
+  - id: '1780508'
+    name: Merger_Converter adj Capacity and Delivery
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment for capacity and delivery allocation
+  - id: '1780509'
+    name: Merger_Converter adj Advanced Maths
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment for advanced maths allocation
+  - id: '1780510'
+    name: Merger_Converter adj High Value Course Premium
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment for high value courses premium allocation
+  - id: '1780514'
+    name: Merger_Converter adj HVC school and college leavers 
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1780511'
+    name: Merger adj Care Standards
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment for care standards allocation
+  - id: '1780512'
+    name: Merger adj 16-19 Teachers Pension Scheme
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment for 16-19 teachers pension scheme allocation
+  - id: '1780515'
+    name: Merger_Converter adj Residential Bursary Fund
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment for RBF
+  - id: '1780516'
+    name: Merger_Converter adj Residential Support Scheme
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment for RSS
+  - id: '1780517'
+    name: Merger_Converter adj Disadvantage Accommodation costs
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment for Disadvantage Accommodation costs
+  - id: '1780518'
+    name: Merger_Converter adj Alternative Completions Sporting Excellence
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment for Alternative Completions Sporting Excellence
+  - id: '1780519'
+    name: Merger_Converter adj Alternative Completions Sea Fishing
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment for Alternative Completions Sea Fishing
+  - id: '1780520'
+    name: Merger_Converter adj Alternative completions Creative Sector
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment for Alternative completions Creative Sector
+  - id: '1780521'
+    name: Merger_Converter adj POG Per Pupil Resources
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment for POG Per Pupil Resources
+  - id: '1780522'
+    name: Merger_Converter adj POG Leadership Diseconomies
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment for POG Leadership Diseconomies
+  - id: '1780523'
+    name: Merger_Converter adj Start Up Grant Part A
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment for Start Up Grant Part A
+  - id: '1780524'
+    name: Merger_Converter adj Start Up Grant Part B
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment for Start Up Grant Part B
+  - id: '1780525'
+    name: Merger_Converter adj Maths Top Up
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment for Maths Top Up
+  - id: '1780526'
+    name: Merger_Converter adj 16-19 Tuition Fund
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment for 16-19 Tuition Fund
+  - id: '1780513'
+    name: Comment Merger_Converter adj
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+id: '1780500'
+name: 16-19 Formula Adjustments
+validateProviders: Yes
+validateProvidersByYearRange: 2
+converterEligible: No

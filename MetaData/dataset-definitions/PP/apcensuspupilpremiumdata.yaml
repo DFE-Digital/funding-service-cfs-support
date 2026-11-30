@@ -1,0 +1,123 @@
+description: Number of pupils eligible for pupil premium
+fundingStreamId: PP
+version: '1'
+tableDefinitions:
+- id: '1783801'
+  name: AP census pupil premium data
+  description: Number of pupils eligible for pupil premium
+  fieldDefinitions:
+  - id: '1783802'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '1783803'
+    name: LACode
+    identifierFieldType:
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1783804'
+    name: LA Name
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1783805'
+    name: Total number of pupils on roll aged 4 to 10
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1783806'
+    name: Total number of pupils on roll aged 11 to 15
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1783807'
+    name: FSM ever6 pupils aged 4 to 10
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1783808'
+    name: FSM ever6 pupils aged 11 to 15
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1783809'
+    name: SC ever6 pupils aged 4 to 10
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1783810'
+    name: SC ever6 pupils aged 11 to 15
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1783811'
+    name: Post LAC pupils aged 4 to 10
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1783812'
+    name: Post LAC pupils aged 11 to 15
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+id: '1783800'
+name: AP census pupil premium data
+validateProviders: Yes
+validateProvidersByYearRange: 2
+converterEligible: No

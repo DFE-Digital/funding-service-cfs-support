@@ -1,0 +1,50 @@
+{
+  "approvalMode": "All",
+  "paymentOrganisationSource" : "PaymentOrganisationAsProvider",
+	"errorDetectors": [
+		"TrustIdMismatchErrorDetector",
+		"FundingLineValueProfileMismatchErrorDetector",
+		"PostPaymentOutOfScopeProviderErrorDetector",
+		"ProviderNotFundedErrorDetector"
+	],
+  "variations": [
+    {
+      "name": "TemplateUpdated",
+      "order": 0
+    },
+    {
+      "name": "FundingSchemaUpdated",
+      "order": 1
+    },
+    {
+      "name": "ProviderMetadata",
+      "order": 2
+    },
+    {
+      "name": "Closure",
+      "order": 3
+    },
+    {
+      "name": "ClosureWithSuccessor",
+      "order": 4
+    },
+    {
+      "name": "FundingUpdated",
+      "order": 5
+    },
+    {
+      "name": "ProfilingUpdated",
+      "order": 6
+    },
+    {
+      "name": "PupilNumberSuccessor",
+      "order": 7
+    }
+  ],
+  "defaultTemplateVersion": "1.0",
+  "updateCoreProviderVersion": "Manual",
+  "enableUserEditableCustomProfiles": false,
+  "enableUserEditableRuleBasedProfiles": false,
+  "successorCheck": true,
+  "enableCarryForward": false
+}

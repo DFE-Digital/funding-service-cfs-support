@@ -1,0 +1,153 @@
+description: Lump Sum Funding for DSG
+fundingStreamId: DSG
+version: '1'
+tableDefinitions:
+- id: '0001400'
+  name: Lump Sum Funding																		
+  description: Lump Sum Funding for DSG							
+  fieldDefinitions:
+  - id: '0001401'
+    name: LA Number
+    identifierFieldType:
+    matchExpression: 	
+    description: LA Number
+    type: Integer
+    required: true 
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '0001402'
+    name: LA Name
+    identifierFieldType:  
+    matchExpression: 
+    description: LA Name
+    type: String
+    required: true
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '0001403'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    description: UKPRN
+    type: Integer
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001404'
+    name: Schools Block Recoupment
+    identifierFieldType:
+    matchExpression: 
+    description: Schools Block Recoupment
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001405'
+    name: Schools Block Growth Funding
+    identifierFieldType:
+    matchExpression: 
+    description: Schools Block Growth Funding
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001406'
+    name: High Needs Deductions
+    identifierFieldType:
+    matchExpression: 
+    description: High Needs Deductions
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001407'
+    name: High Needs Additional Funding for Special Free Schools
+    identifierFieldType:
+    matchExpression: 
+    description: High Needs Additional Funding for Special Free Schools
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch:
+  - id: '0001408'
+    name: High Needs Import Export Pupil Numbers
+    identifierFieldType:
+    matchExpression: 
+    description: High Needs Import Export Pupil Numbers
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001409'
+    name: High Needs Import Export Cash Adjustment
+    identifierFieldType:
+    matchExpression: 
+    description: High Needs Import Export Cash Adjustment
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001410'
+    name: Early Years Block DAF
+    identifierFieldType:
+    matchExpression: 
+    description: Early Years Block DAF
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001411'
+    name: Schools Block Adjustments
+    identifierFieldType:
+    matchExpression: 
+    description: Schools Block Adjustments
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001412'
+    name: High Needs Block Adjustments
+    identifierFieldType:
+    matchExpression: 
+    description: High Needs Block Adjustments
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001413'
+    name: CSSB Adjustments
+    identifierFieldType:
+    matchExpression: 
+    description: CSSB Adjustments
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001414'
+    name: Early Years Block Adjustments
+    identifierFieldType:
+    matchExpression: 
+    description: Early Years Block Adjustments
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+id: '0001399'
+name: Lump Sum Funding
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: No

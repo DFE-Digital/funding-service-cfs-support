@@ -1,0 +1,55 @@
+{
+  "pattern": {
+    "fundingPeriodId": "AY-2627",
+    "fundingStreamId": "ASFPMP",
+    "fundingLineId": "ASFPMP-008",
+    "profilePatternDisplayName": "Adult skills core (grant) Apr to Jul",
+    "profilePatternDescription": "Adult skills core (grant) Apr to Jul",
+    "fundingStreamPeriodStartDate": "2027-04-01T00:00:00",
+    "fundingStreamPeriodEndDate": "2027-07-31T23:59:59",
+    "allowUserToEditProfilePattern": false,
+    "roundingStrategy": "MidpointTwoDecimalPlaces",
+    "profilePattern": [
+      {
+        "periodType": "CalendarMonth",
+        "period": "April",
+        "periodStartDate": "2027-04-01T00:00:00",
+        "periodEndDate": "2027-04-30T23:59:59",
+        "periodYear": 2027,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2728",
+        "periodPatternPercentage": 25.022502250225
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "May",
+        "periodStartDate": "2027-05-01T00:00:00",
+        "periodEndDate": "2027-05-31T23:59:59",
+        "periodYear": 2027,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2728",
+        "periodPatternPercentage": 24.992499249925
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "June",
+        "periodStartDate": "2027-06-01T00:00:00",
+        "periodEndDate": "2027-06-30T23:59:59",
+        "periodYear": 2027,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2728",
+        "periodPatternPercentage": 24.992499249925
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "July",
+        "periodStartDate": "2027-07-01T00:00:00",
+        "periodEndDate": "2027-07-31T23:59:59",
+        "periodYear": 2027,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2728",
+        "periodPatternPercentage": 24.992499249925
+      }
+    ]
+  }
+}

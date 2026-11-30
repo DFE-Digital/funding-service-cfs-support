@@ -1,0 +1,220 @@
+{
+  "approvalMode": "Batches",
+  "providerSource": "FDZ",
+  "paymentOrganisationSource": "PaymentOrganisationFields",
+  "allowedPublishedFundingStreamsIdsToReference": [
+    "GAG"
+  ],
+  "nonRestrictedProviderMetaData": [
+    "URN",
+    "Authority",
+    "DfeEstablishmentNumber",
+    "DateOpened",
+    "EstablishmentNumber",
+    "LACode",
+    "Name",
+    "PhaseOfEducation",
+    "TrustCode",
+    "PaymentOrganisationIdentifier",
+    "PaymentOrganisationName"
+  ],
+  "releaseChannels": [
+    {
+      "channelCode": "Payment",
+      "isVisible": true,
+      "organisationGroupings": [
+        {
+          "groupingReason": "Payment",
+          "organisationGroupTypeCode": "AcademyTrust",
+          "groupTypeIdentifier": "UKPRN",
+          "groupTypeClassification": "LegalEntity",
+          "providerTypeMatch": [],
+          "providerStatus": []
+        }
+      ],
+      "providerStatus": [
+        "Open",
+        "Open, but proposed to close",
+        "Closed"
+      ]
+    },
+    {
+      "channelCode": "Statement",
+      "isVisible": true,
+      "organisationGroupings": [
+        {
+          "groupingReason": "Payment",
+          "organisationGroupTypeCode": "AcademyTrust",
+          "groupTypeIdentifier": "UKPRN",
+          "groupTypeClassification": "LegalEntity",
+          "providerTypeMatch": [],
+          "providerStatus": [
+            "Open",
+            "Open, but proposed to close",
+            "Closed"
+          ]
+        },
+        {
+          "groupingReason": "Indicative",
+          "organisationGroupTypeCode": "AcademyTrust",
+          "groupTypeIdentifier": "UKPRN",
+          "groupTypeClassification": "LegalEntity",
+          "providerTypeMatch": [],
+          "providerStatus": [
+            "Proposed to open",
+            "Pending approval"
+          ]
+        }
+      ],
+      "providerStatus": [
+        "Open",
+        "Open, but proposed to close",
+        "Closed",
+        "Proposed to open",
+        "Pending approval"
+      ]
+    }
+  ],
+  "releaseActionGroups": [
+    {
+      "sortOrder": 1,
+      "description": "Release for statements",
+      "channelCodes": [
+        "Statement"
+      ],
+      "id": "statement",
+      "name": "Statement"
+    },
+    {
+      "sortOrder": 2,
+      "description": "Release for payment",
+      "channelCodes": [
+        "Payment"
+      ],
+      "id": "payment",
+      "name": "Payment"
+    }
+  ],
+  "specToSpecChannelCode": "Payment",
+  "errorDetectors": [
+    "FundingLineValueProfileMismatchErrorDetector",
+    "PostPaymentOutOfScopeProviderErrorDetector",
+    "ProviderNotFundedErrorDetector",
+    "NoApplicableProfilingUpdateVariationErrorDetector"
+  ],
+  "variations": [
+    {
+      "name": "TemplateUpdated",
+      "order": 0
+    },
+    {
+      "name": "FundingSchemaUpdated",
+      "order": 1
+    },
+    {
+      "name": "ProviderMetadata",
+      "order": 2
+    },
+    {
+      "name": "FundingUpdated",
+      "order": 3
+    },
+    {
+      "name": "ProfilingUpdated",
+      "order": 4
+    },
+    {
+      "name": "CalculationValuesUpdated",
+      "order": 5
+    },
+    {
+      "name": "IndicativeToLive",
+      "order": 6
+    },
+    {
+      "name": "ConverterReProfiling",
+      "order": 7
+    },
+    {
+      "name": "MidYearClosureReProfiling",
+      "order": 8
+    },
+    {
+      "name": "ReProfiling",
+      "order": 9
+    },
+    {
+      "name": "MidYearReProfiling",
+      "order": 10
+    }
+  ],
+  "releaseManagementVariations": [
+    {
+      "name": "TemplateUpdated",
+      "order": 0
+    },
+    {
+      "name": "FundingSchemaUpdated",
+      "order": 1
+    },
+    {
+      "name": "ProviderMetadata",
+      "order": 2
+    },
+    {
+      "name": "FundingUpdated",
+      "order": 3
+    },
+    {
+      "name": "ProfilingUpdated",
+      "order": 4
+    },
+    {
+      "name": "CalculationValuesUpdated",
+      "order": 5
+    },
+    {
+      "name": "IndicativeToLive",
+      "order": 6
+    }
+  ],
+  "defaultTemplateVersion": null,
+  "updateCoreProviderVersion": "ToLatest",
+  "runCalculationEngineAfterCoreProviderUpdate": true,
+  "enableUserEditableCustomProfiles": true,
+  "enableUserEditableRuleBasedProfiles": true,
+  "enableConverterDataMerge": true,
+  "indicativeOpenerProviderStatus": [
+    "Proposed to open",
+    "Pending approval"
+  ],
+  "enableCarryForward": false,
+  "reProfilingOnDemandEnabled": true,
+  "reprofilingOnDemandVariations": [
+    {
+      "name": "ProfilingUpdated",
+      "order": 0,
+      "fundingLineCodes": null
+    },
+    {
+      "name": "IndicativeToLive",
+      "order": 1,
+      "fundingLineCodes": null
+    },
+    {
+      "name": "ConverterReProfiling",
+      "order": 2,
+      "fundingLineCodes": null
+    },
+    {
+      "name": "ReProfiling",
+      "order": 3,
+      "fundingLineCodes": null
+    },
+    {
+      "name": "MidYearReProfiling",
+      "order": 4,
+      "fundingLineCodes": null
+    }
+  ]
+}

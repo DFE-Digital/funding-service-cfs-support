@@ -1,0 +1,223 @@
+description: PE and Sport Grant
+fundingStreamId: PSG
+version: '1'
+tableDefinitions:
+- id: '1491000'
+  name: PE and Sport Grant
+  description: PE and Sport Grant
+  fieldDefinitions:
+  - id: '1491001'
+    name: URN
+    identifierFieldType:
+    matchExpression: 	
+    description: The URN identifier for the provider
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1491002'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    description: Provider Details
+    type: String
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '1491003'
+    name: LA 
+    identifierFieldType:  
+    matchExpression: 
+    description: The local authority code assosciated with the provider
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1491004'
+    name: LA Name
+    identifierFieldType:  
+    matchExpression: 
+    description: Local authority name 
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '1491005'
+    name: LAEstab
+    identifierFieldType:  
+    matchExpression: 
+    description: Local authority establishement number
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1491006'
+    name: School Name
+    identifierFieldType:  
+    matchExpression: 
+    description: School Name
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1491007'
+    name: School type
+    identifierFieldType:  
+    matchExpression: 
+    description: School type
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1491008'
+    name: Phase of Education
+    identifierFieldType: 
+    matchExpression: 
+    description: Phase of education (Pri/Sec etc)
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1491009'
+    name: Number of sole registered of sole main of pupils in year group 1
+    identifierFieldType:  
+    matchExpression: 
+    description: Number of sole registered of sole main of pupils in year group 1
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1491010'
+    name: Number of sole registered of sole main of pupils in year group 2
+    identifierFieldType:  
+    matchExpression: 
+    description: Number of sole registered of sole main of pupils in year group 2
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+  - id: '1491011'
+    name: Number of sole registered of sole main of pupils in year group 3
+    identifierFieldType:  
+    matchExpression: 
+    description: Number of sole registered of sole main of pupils in year group 3
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1491012'
+    name: Number of sole registered of sole main of pupils in year group 4
+    identifierFieldType:  
+    matchExpression: 
+    description: Number of sole registered of sole main of pupils in year group 4
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:  
+  - id: '1491013'
+    name: Number of sole registered of sole main of pupils in year group 5
+    identifierFieldType:  
+    matchExpression: 
+    description: Number of sole registered of sole main of pupils in year group 5
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:       
+  - id: '1491014'
+    name: Number of sole registered of sole main of pupils in year group 6
+    identifierFieldType:  
+    matchExpression: 
+    description: Number of sole registered of sole main of pupils in year group 6
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1491015'
+    name: Number of dual main of pupils in year group 1
+    identifierFieldType:  
+    matchExpression: 
+    description: Number of dual main of pupils in year group 1
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+  - id: '1491016'
+    name: Number of dual main of pupils in year group 2
+    identifierFieldType:  
+    matchExpression: 
+    description: Number of dual main of pupils in year group 2
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1491017'
+    name: Number of dual main of pupils in year group 3
+    identifierFieldType:  
+    matchExpression: 
+    description: Number of dual main of pupils in year group 3
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:  
+  - id: '1491018'
+    name: Number of dual main of pupils in year group 4
+    identifierFieldType:  
+    matchExpression: 
+    description: Number of dual main of pupils in year group 4
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:  
+  - id: '1491019'
+    name: Number of dual main of pupils in year group 5
+    identifierFieldType:  
+    matchExpression: 
+    description: Number of dual main of pupils in year group 5
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1491020'
+    name: Number of dual main of pupils in year group 6
+    identifierFieldType:  
+    matchExpression: 
+    description: Number of dual main of pupils in year group 6
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1491021'
+    name: Number of pupils (sole and dual run) in year group - Not Followed - age 5 to 10
+    identifierFieldType:  
+    matchExpression: 
+    description: Number of pupils (sole and dual run) in year group - Not Followed - age 5 to 10
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+id: '1490999'
+name: PE and Sport Grant
+validateProviders: Yes
+validateProvidersByYearRange: 2
+converterEligible: No

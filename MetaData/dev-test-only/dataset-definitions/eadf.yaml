@@ -1,0 +1,51 @@
+description: Early Adopter Development Fund (T-Levels)
+fundingStreamId: EADF
+tableDefinitions:
+- id: '1789501'
+  name: Early Adopter Development Fund (T-Levels)
+  description: Early Adopter Development Fund (T-Levels)
+  fieldDefinitions:
+  - id: '1789502'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Unique reference number
+  - id: '1789503'
+    name: UPIN
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1789504'
+    name: Provider Name
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1789505'
+    name: Total Allocation
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+id: '1789500'
+name: Early Adopter Development Fund (T-Levels)
+validateProviders: No
+validateProvidersByYearRange: 0

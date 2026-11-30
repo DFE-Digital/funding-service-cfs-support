@@ -1,0 +1,34 @@
+name: $(rev:.r)
+
+pool:
+  vmImage: ubuntu-latest
+
+trigger:
+  batch: true
+  branches:
+    include:
+      - providers
+      - releases/*
+  paths:
+    include:
+      - /providers
+      - provider-profiles-importer.ps1
+
+variables:
+- name: BuildConfiguration
+  value: 'release'
+- name: BuildPlatform 
+  value: 'any cpu'
+
+steps:
+- task: PublishBuildArtifacts@1
+  displayName: 'Publish Providers Artifact'
+  inputs:
+    PathtoPublish: providers
+    ArtifactName: providers
+
+- task: PublishBuildArtifacts@1
+  displayName: 'Publish Artifact: provider-profiles-importer'
+  inputs:
+    PathtoPublish: 'provider-profiles-importer.ps1'
+    ArtifactName: 'provider-profiles-importer'

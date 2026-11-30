@@ -1,0 +1,23 @@
+{
+    "id": "DeleteSpecificationJob",
+    "messageBusQueue": "",
+    "messageBusTopic": "",
+    "supersedeExistingRunningJobOnEnqueue": false,
+    "requireSpecificationId": true,
+    "requireEntityId": false,
+    "requireMessageBody": false,
+    "requireMessageProperties": [
+        "specification-id",
+        "user-id",
+        "user-name",
+        "deletion-type"
+    ],
+    "itemCountIsPercentage": true,
+    "timeout": "00:05:00",
+    "completionOutcomeTemplateSuccess": "",
+    "completionOutcomeTemplateFailure": "",
+    "copyOutcomeFromLogWhenSingleLogReported": false,
+    "preCompletionJobs" : [
+        "DeleteSpecificationCleanUpJob"
+    ]
+}

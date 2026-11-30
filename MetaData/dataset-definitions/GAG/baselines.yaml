@@ -1,0 +1,293 @@
+description: Data from The Store previous academic year needed for initial calculations in CFS
+fundingStreamId: GAG
+version: '1'
+tableDefinitions:
+- id: '1782501'
+  name: Baseline Data
+  description: Data from The Store previous academic year needed for initial calculations in CFS
+  fieldDefinitions:
+  - id: '1782502'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Unique reference number
+  - id: '1782503'
+    name: Previous year Basis of Funding
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Academy's funding basis for the previous academic year (P07_FinalFundingBasis)
+  - id: '1782504'
+    name: Previous year NOR Primary
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Previous year Primary number on roll (P22_Total_NOR_PRI_SBS)
+  - id: '1782505'
+    name: Previous year NOR KS3
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Previous year KS3 number on roll (P23_Total_NOR_KS3_SBS)
+  - id: '1782506'
+    name: Previous year NOR KS4
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Previous year KS4 number on roll (P24_Total_NOR_KS4_SBS)
+  - id: '1782507'
+    name: Previous year Total NOR
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Previous year NOR number on roll (P26_Total_NOR_SBS)
+  - id: '1782508'
+    name: Previous year baseline NOR excluding RU
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Previous year number on roll excluding reception uplift (P39_2021_MFG_NOR)
+  - id: '1782509'
+    name: Previous year adjusted NOR
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Previous year adjusted number on roll (P33a_2021_Adjusted_NOR)
+  - id: '1782510'
+    name: Previous year baseline SBS
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Previous year SBS funding (P288_SBSFundingTotal)
+  - id: '1782511'
+    name: Previous year net MFG adjustment
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Previous year net MFG adjustment (P65a_Total_Overall_NetAdj)
+  - id: '1782512'
+    name: Previous year free school protection
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Previous year free school protection funding (FSP_P56_TotalProtection_FY)
+  - id: '1782513'
+    name: Previous year LAC funding
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Previous year looked after children funding (P117_LACSubtotal)
+  - id: '1782514'
+    name: Previous year base NOR from SBS
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Previous year number on roll from SBS (P26_Total_NOR_SBS)
+  - id: '1782515'
+    name: Previous year base RU
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Previous year reception uplift (P01_NOR_RU)
+  - id: '1782516'
+    name: Previous year base pre 16 HN places
+    identifierFieldType: 
+    matchExpression: 
+    type: Integer
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Previous year pre 16 high needs places (P18_NOR_HNP_HN_Pre16)
+  - id: '1782517'
+    name: Previous year base pre 16 AP places
+    identifierFieldType: 
+    matchExpression: 
+    type: Integer
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Previous year pre 16 alternative provision places (P19_NOR_HNP_AP_Pre16)
+  - id: '1782518'
+    name: Previous year base Hospital places
+    identifierFieldType: 
+    matchExpression: 
+    type: Integer
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Previous year hospital places (P20_NOR_HNP_Hosp_Pl)
+  - id: '1782519'
+    name: Previous year EFA positive adjustment NOR
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Previous year EFA positive NOR number on roll (P22_Total_NOR_NOR_SBS)
+  - id: '1782520'
+    name: Previous year EFA negative adjustment NOR
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Previous year EFA negative NOR number on roll (P22_Total_NOR_NOR_SBS)
+  - id: '1782521'
+    name: Previous year IY adjusted NOR
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Previous year in year adjusted number on roll (P60_IY_2021_AdjNOR)
+  - id: '1782522'
+    name: Previous year base post 16 NOR
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Previous year post 16 number on roll (P21_NOR_P16)
+  - id: '1782523'
+    name: Previous year base post 16 HN
+    identifierFieldType: 
+    matchExpression: 
+    type: Integer
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Previous year post 16 HN places (P21b_NOR_P16_HN)
+  - id: '1782524'
+    name: Previous year prior year adjustment
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Previous year prior year adjustment applied (P286_PriorYearAdjustmentSubtotal)
+  - id: '1782525'
+    name: Previous year year days
+    identifierFieldType: 
+    matchExpression: 
+    type: Integer
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Previous year number of days in academic year (P25_YearDays_2021)
+  - id: '1782526'
+    name: Previous year days open
+    identifierFieldType: 
+    matchExpression: 
+    type: Integer
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Previous year number of days open in academic year (P001_2021DaysOpen)
+  - id: '1782527'
+    name: Previous year positive adjustment to MFG NOR
+    identifierFieldType: 
+    matchExpression: 
+    type: Integer
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Previous year positive adjustment made to pupil numbers in MFG (P32_2021_EFA_PosAdj_NOR)
+  - id: '1782528'
+    name: Previous year negative adjustment to MFG NOR
+    identifierFieldType: 
+    matchExpression: 
+    type: Integer
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Previous year negative adjustment made to pupil numbers in MFG (P31_2021_EFA_NegAdj_NOR)
+  - id: '1782529'
+    name: Previous year SUGPOG total
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Previous year funding amount received for SUG and POG
+id: '1782500'
+name: Baseline Data
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: Yes

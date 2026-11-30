@@ -1,0 +1,93 @@
+description: 
+fundingStreamId: GAG
+version: '1'
+tableDefinitions:
+- id: '1781301'
+  name: Funding Agreements Master
+  description: 
+  fieldDefinitions:
+  - id: '1781302'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Unique reference number
+  - id: '1781303'
+    name: FA Pre 16 Capacity
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Capacity of pre 16 pupils based on ESFA funding agreement
+  - id: '1781304'
+    name: FA Post 16 Capacity
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Capacity of post 16 pupils based on ESFA funding agreement
+  - id: '1781305'
+    name: FA Minimum Age
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Minimum age of pupils attending the establishment as shown in ESFA funding agreement
+  - id: '1781306'
+    name: FA Maximum Age
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Maximum age of pupils attending the establishment as shown in ESFA funding agreement
+  - id: '1781307'
+    name: Percentage of capacity clause
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Clause shown in the ESFA funding agreement to determine whether the basis of funding will change based on number on roll as a percentage of the capacity of the establishment
+  - id: '1781308'
+    name: Remain on census clause
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Clause shown in the ESFA funding agreement to determine whether the basis of funding can revert back to Estimate after previously being Census based
+  - id: '1781309'
+    name: All planned year groups clause
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Clause shown in the ESFA funding agreement to determine whether the basis of funding will change based on the number of year groups present at the estabslishment
+id: '1781300'
+name: Funding Agreements Master
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: Yes

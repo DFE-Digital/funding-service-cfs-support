@@ -1,0 +1,348 @@
+description: Local Factors
+tableDefinitions:
+- id: '1210000'
+  name: Local Factors
+  description: Local Factors
+  fieldDefinitions:
+  - id: '1210001'
+    name: UPIN
+    identifierFieldType: UPIN
+    matchExpression: 
+    description: The UPIN identifier for the academy
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:  
+  - id: '1210002'
+    name: URN
+    identifierFieldType:  
+    matchExpression: 
+    description: URN
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1210003'
+    name: LAESTAB
+    identifierFieldType:  
+    matchExpression: 
+    description: Local authority establishement number
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1210004'
+    name: Provider_Name
+    identifierFieldType:  
+    matchExpression: 
+    description: Name of the provider
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '1210005'
+    name: Opening / Closing
+    identifierFieldType: 
+    matchExpression: 
+    description: Opening / Closing
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1210006'
+    name: Growing School 
+    identifierFieldType:  
+    matchExpression: 
+    description: Growing School
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1210007'
+    name: High Needs Unit
+    identifierFieldType:  
+    matchExpression: 
+    description: High Needs Unit
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1210008'
+    name: Total number of Pre-16 high needs places in 2017-18
+    identifierFieldType:  
+    matchExpression: 
+    description: Total number of Pre-16 high needs places in 2017-18
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1210009'
+    name: Number of primary (excluding nursery class) current and main registered pupils in the school occupying HN places in 2017-18
+    identifierFieldType:  
+    matchExpression: 
+    description: Number of primary (excluding nursery class) current and main registered pupils in the school occupying HN places in 2017-18
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1210010'
+    name: Number of KS3 current and main registered pupils in the school occupying high needs places in 2017-18
+    identifierFieldType:  
+    matchExpression: 
+    description: Number of KS3 current and main registered pupils in the school occupying high needs places in 2017-18
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1210011'
+    name: Number of KS4 current and main registered pupils in the school occupying high needs places in 2017-18
+    identifierFieldType:  
+    matchExpression: 
+    description: Number of KS4 current and main registered pupils in the school occupying high needs places in 2017-18
+    type: Integer
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1210012'
+    name: Reason for variance in 2017-18 place number provided compared to place number information previously supplied to ESFA
+    identifierFieldType:  
+    matchExpression: 
+    description: Reason for variance in 2017-18 place number provided compared to place number information previously supplied to ESFA
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1210013'
+    name: 18–19 Split Sites 
+    identifierFieldType:  
+    matchExpression: 
+    description: 18–19 Split Sites 
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1210014'
+    name: 18–19 Rates
+    identifierFieldType:  
+    matchExpression: 
+    description: 18–19 Rates
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1210015'
+    name: Adjustment to 17-18 Rates
+    identifierFieldType:  
+    matchExpression: 
+    description: Adjustment to 17-18 Rates
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1210016'
+    name: 18–19 PFI
+    identifierFieldType:  
+    matchExpression: 
+    description: 18–19 PFI
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1210017'
+    name: Other Adjustment to 17-18 Budget shares
+    identifierFieldType:  
+    matchExpression: 
+    description: Other Adjustment to 17-18 Budget shares
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1210018'
+    name: 18-19 Approved Exceptional Circumstance 1:Reserved for Additional lump sum for schools amalgamated during FY17-18 
+    identifierFieldType:  
+    matchExpression: 
+    description: 18-19 Approved Exceptional Circumstance 1:Reserved for Additional lump sum for schools amalgamated during FY17-18 
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1210019'
+    name: 18-19 Approved Exceptional Circumstance 2:Reserved for additional sparsity lump sum
+    identifierFieldType:  
+    matchExpression: 
+    description: 18-19 Approved Exceptional Circumstance 2:Reserved for additional sparsity lump sum
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1210020'
+    name: 18-19 Approved Exceptional  Circumstance 3:Reserved for additional funding under the minimum per pupil level of funding factor
+    identifierFieldType:  
+    matchExpression: 
+    description: 18-19 Approved Exceptional  Circumstance 3:Reserved for additional funding under the minimum per pupil level of funding factor
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1210021'
+    name: 18-19 Approved Exceptional Circumstance 4
+    identifierFieldType:  
+    matchExpression: 
+    description: 18-19 Approved Exceptional Circumstance 4
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1210022'
+    name: 18-19 Approved Exceptional Circumstance 5
+    identifierFieldType:  
+    matchExpression: 
+    description: 18-19 Approved Exceptional Circumstance 5
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1210023'
+    name: 18-19 Approved Exceptional Circumstance 6 
+    identifierFieldType:  
+    matchExpression: 
+    description: 18-19 Approved Exceptional Circumstance 6 
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1210024'
+    name: 18-19 Approved Exceptional Circumstance 7
+    identifierFieldType:  
+    matchExpression: 
+    description: 18-19 Approved Exceptional Circumstance 7
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+  - id: '1210025'
+    name: 18-19 Approved Exceptional Circ:total of additional premises costs to exclude from minimum pp funding calculation
+    identifierFieldType:  
+    matchExpression: 
+    description: 18-19 Approved Exceptional Circ:total of additional premises costs to exclude from minimum pp funding calculation
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1210026'
+    name: 18-19 Approved MFG Exemptions 1:Reserved for adjustments relating to alternative gains cap
+    identifierFieldType:  
+    matchExpression: 
+    description: 18-19 Approved MFG Exemptions 1:Reserved for adjustments relating to alternative gains cap
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1210027'
+    name: 18-19 Approved MFG Exemptions 2
+    identifierFieldType:  
+    matchExpression: 
+    description: 18-19 Approved MFG Exemptions 2
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1210028'
+    name: 18-19 Approved MFG Exemptions 3
+    identifierFieldType:  
+    matchExpression: 
+    description: 18-19 Approved MFG Exemptions 3
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:  
+  - id: '1210029'
+    name: 18-19 Approved MFG Exemptions 4
+    identifierFieldType:  
+    matchExpression: 
+    description: 18-19 Approved MFG Exemptions 4
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1210030'
+    name: 18-19 Technical adjustments 1:Reserved for New delegation
+    identifierFieldType:  
+    matchExpression: 
+    description: 18-19 Technical adjustments 1:Reserved for New delegation
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1210031'
+    name: 18-19 Technical adjustments 2
+    identifierFieldType:  
+    matchExpression: 
+    description: 18-19 Technical adjustments 2
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1210032'
+    name: 18-19 Technical adjustments 3
+    identifierFieldType:  
+    matchExpression: 
+    description: 18-19 Technical adjustments 3
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1210033'
+    name: 18-19 adjustment to MFG for 17-18 funding included in18-19 allocation
+    identifierFieldType:  
+    matchExpression: 
+    description: 18-19 adjustment to MFG for 17-18 funding included in18-19 allocation
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1210034'
+    name: 18-19 Total Approved MFG Exemptions and technical adjustments
+    identifierFieldType:  
+    matchExpression: 
+    description: 18-19 Total Approved MFG Exemptions and technical adjustments
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:                                                                                        
+id: '1209999'
+name: Local Factors

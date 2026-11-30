@@ -1,0 +1,552 @@
+{
+  "approvalMode": "All",
+  "paymentOrganisationSource": "PaymentOrganisationFields",
+  "providerSource": "FDZ",
+  "nonRestrictedProviderMetaData": [
+    "URN",
+    "Authority",
+    "DfeEstablishmentNumber",
+    "DateOpened",
+    "EstablishmentNumber",
+    "LACode",
+    "Name",
+    "PhaseOfEducation",
+    "TrustCode",
+    "PaymentOrganisationIdentifier",
+    "PaymentOrganisationName",
+    "ParliamentaryConstituencyCode",
+    "GovernmentOfficeRegionCode",
+    "LondonRegionCode",
+    "CountryCode"
+  ],
+  "releaseChannels": [
+    {
+      "channelCode": "Payment",
+      "isVisible": true,
+      "organisationGroupings": [
+        {
+          "groupingReason": "Payment",
+          "organisationGroupTypeCode": "LocalAuthority",
+          "groupTypeIdentifier": "UKPRN",
+          "groupTypeClassification": "LegalEntity",
+          "providerTypeMatch": [
+            {
+              "providerType": "Local authority maintained schools",
+              "providerSubType": "Community school"
+            },
+            {
+              "providerType": "Local authority maintained schools",
+              "providerSubType": "Foundation school"
+            },
+            {
+              "providerType": "Local authority maintained schools",
+              "providerSubType": "Pupil referral unit"
+            },
+            {
+              "providerType": "Local authority maintained schools",
+              "providerSubType": "Voluntary aided school"
+            },
+            {
+              "providerType": "Local authority maintained schools",
+              "providerSubType": "Voluntary controlled school"
+            },
+            {
+              "providerType": "Local Authority",
+              "providerSubtype": "Local Authority"
+            },
+            {
+              "providerType": "Special schools",
+              "providerSubType": "Community special school"
+            },
+            {
+              "providerType": "Special schools",
+              "providerSubType": "Foundation special school"
+            }
+          ]
+        },
+        {
+          "groupingReason": "Payment",
+          "organisationGroupTypeCode": "AcademyTrust",
+          "groupTypeIdentifier": "UKPRN",
+          "groupTypeClassification": "LegalEntity",
+          "providerTypeMatch": [
+            {
+              "providerType": "Free schools",
+              "providerSubType": "Free schools"
+            },
+            {
+              "providerType": "Free schools",
+              "providerSubType": "Free schools alternative provision"
+            },
+            {
+              "providerType": "Free schools",
+              "providerSubType": "Free schools special"
+            },
+            {
+              "providerType": "Free schools",
+              "providerSubType": "Free schools 16 to 19"
+            },
+            {
+              "providerType": "Free schools",
+              "providerSubtype": "Studio schools"
+            },
+            {
+              "providerType": "Free schools",
+              "providerSubtype": "University technical college"
+            },
+            {
+              "providerType": "Independent schools",
+              "providerSubType": "City technology college"
+            },
+            {
+              "providerType": "Academies",
+              "providerSubType": "Academy alternative provision converter"
+            },
+            {
+              "providerType": "Academies",
+              "providerSubType": "Academy alternative provision sponsor led"
+            },
+            {
+              "providerType": "Academies",
+              "providerSubType": "Academy converter"
+            },
+            {
+              "providerType": "Academies",
+              "providerSubType": "Academy special converter"
+            },
+            {
+              "providerType": "Academies",
+              "providerSubType": "Academy special sponsor led"
+            },
+            {
+              "providerType": "Academies",
+              "providerSubType": "Academy sponsor led"
+            },
+            {
+              "providerType": "Academies",
+              "providerSubType": "Academy 16 to 19 sponsor led"
+            },
+            {
+              "providerType": "Academies",
+              "providerSubType": "Academy 16-19 converter"
+            }
+          ]
+        }
+      ],
+      "providerTypeMatch": [
+        {
+          "providerType": "Local authority maintained schools",
+          "providerSubType": "Community school"
+        },
+        {
+          "providerType": "Local authority maintained schools",
+          "providerSubType": "Foundation school"
+        },
+        {
+          "providerType": "Local authority maintained schools",
+          "providerSubType": "Pupil referral unit"
+        },
+        {
+          "providerType": "Local authority maintained schools",
+          "providerSubType": "Voluntary aided school"
+        },
+        {
+          "providerType": "Local authority maintained schools",
+          "providerSubType": "Voluntary controlled school"
+        },
+        {
+          "providerType": "Local Authority",
+          "providerSubtype": "Local Authority"
+        },
+        {
+          "providerType": "Special schools",
+          "providerSubType": "Community special school"
+        },
+        {
+          "providerType": "Special schools",
+          "providerSubType": "Foundation special school"
+        },
+        {
+          "providerType": "Free schools",
+          "providerSubType": "Free schools"
+        },
+        {
+          "providerType": "Free schools",
+          "providerSubType": "Free schools alternative provision"
+        },
+        {
+          "providerType": "Free schools",
+          "providerSubType": "Free schools special"
+        },
+        {
+          "providerType": "Free schools",
+          "providerSubType": "Free schools 16 to 19"
+        },
+        {
+          "providerType": "Free schools",
+          "providerSubtype": "Studio schools"
+        },
+        {
+          "providerType": "Free schools",
+          "providerSubtype": "University technical college"
+        },
+        {
+          "providerType": "Independent schools",
+          "providerSubType": "City technology college"
+        },
+        {
+          "providerType": "Academies",
+          "providerSubType": "Academy alternative provision converter"
+        },
+        {
+          "providerType": "Academies",
+          "providerSubType": "Academy alternative provision sponsor led"
+        },
+        {
+          "providerType": "Academies",
+          "providerSubType": "Academy converter"
+        },
+        {
+          "providerType": "Academies",
+          "providerSubType": "Academy special converter"
+        },
+        {
+          "providerType": "Academies",
+          "providerSubType": "Academy special sponsor led"
+        },
+        {
+          "providerType": "Academies",
+          "providerSubType": "Academy sponsor led"
+        },
+        {
+          "providerType": "Academies",
+          "providerSubType": "Academy 16 to 19 sponsor led"
+        },
+        {
+          "providerType": "Academies",
+          "providerSubType": "Academy 16-19 converter"
+        }
+      ]
+    },
+    {
+      "channelCode": "Statement",
+      "isVisible": true,
+      "organisationGroupings": [
+        {
+          "groupingReason": "Information",
+          "organisationGroupTypeCode": "LocalAuthority",
+          "groupTypeIdentifier": "LACode",
+          "groupTypeClassification": "GeographicalBoundary",
+          "providerTypeMatch": []
+        },
+        {
+          "groupingReason": "Information",
+          "organisationGroupTypeCode": "ParliamentaryConstituency",
+          "groupTypeIdentifier": "ParliamentaryConstituencyCode",
+          "groupTypeClassification": "GeographicalBoundary",
+          "providerTypeMatch": []
+        },
+        {
+          "groupingReason": "Information",
+          "organisationGroupTypeCode": "GovernmentOfficeRegion",
+          "groupTypeIdentifier": "GovernmentOfficeRegionCode",
+          "groupTypeClassification": "GeographicalBoundary",
+          "providerTypeMatch": []
+        },
+        {
+          "groupingReason": "Information",
+          "organisationGroupTypeCode": "LondonRegion",
+          "groupTypeIdentifier": "LondonRegionCode",
+          "groupTypeClassification": "GeographicalBoundary",
+          "providerTypeMatch": []
+        },
+        {
+          "groupTypeIdentifier": "CountryCode",
+          "groupingReason": "Information",
+          "groupTypeClassification": "GeographicalBoundary",
+          "organisationGroupTypeCode": "Country",
+          "providerTypeMatch": [],
+          "providerStatus": null
+        },
+        {
+          "groupTypeIdentifier": "CountryCode",
+          "groupingReason": "Information",
+          "groupTypeClassification": "GeographicalBoundary",
+          "organisationGroupTypeCode": "Mainstream",
+          "providerTypeMatch": [
+            {
+              "providerType": "Local authority maintained schools",
+              "providerSubtype": "Community school"
+            },
+            {
+              "providerType": "Local authority maintained schools",
+              "providerSubtype": "Foundation school"
+            },
+            {
+              "providerType": "Local authority maintained schools",
+              "providerSubtype": "Voluntary aided school"
+            },
+            {
+              "providerType": "Local authority maintained schools",
+              "providerSubtype": "Voluntary controlled school"
+            },
+            {
+              "providerType": "Academies",
+              "providerSubtype": "Academy sponsor led"
+            },
+            {
+              "providerType": "Academies",
+              "providerSubtype": "Academy converter"
+            },
+            {
+              "providerType": "Independent schools",
+              "providerSubtype": "City technology college"
+            },
+            {
+              "providerType": "Free schools",
+              "providerSubtype": "Studio schools"
+            },
+            {
+              "providerType": "Free schools",
+              "providerSubtype": "University technical college"
+            },
+            {
+              "providerType": "Free schools",
+              "providerSubtype": "Free Schools"
+            }
+          ],
+          "providerStatus": null
+        },
+        {
+          "groupTypeIdentifier": "CountryCode",
+          "groupingReason": "Information",
+          "groupTypeClassification": "GeographicalBoundary",
+          "organisationGroupTypeCode": "NonMaintainedSpecialSchools",
+          "providerTypeMatch": [
+            {
+              "providerType": "Special schools",
+              "providerSubtype": "Non-maintained special school"
+            }
+          ],
+          "providerStatus": null
+        },
+        {
+          "groupTypeIdentifier": "CountryCode",
+          "groupingReason": "Information",
+          "groupTypeClassification": "GeographicalBoundary",
+          "organisationGroupTypeCode": "PupilReferralUnit",
+          "providerTypeMatch": [
+            {
+              "providerType": "Local authority maintained schools",
+              "providerSubtype": "Pupil referral unit"
+            }
+          ],
+          "providerStatus": null
+        },
+        {
+          "groupTypeIdentifier": "CountryCode",
+          "groupingReason": "Information",
+          "groupTypeClassification": "GeographicalBoundary",
+          "organisationGroupTypeCode": "AcademyAlternativeProvision",
+          "providerTypeMatch": [
+            {
+              "providerType": "Academies",
+              "providerSubtype": "Academy alternative provision converter"
+            },
+            {
+              "providerType": "Academies",
+              "providerSubtype": "Academy alternative provision sponsor led"
+            },
+            {
+              "providerType": "Free schools",
+              "providerSubtype": "Free schools alternative provision"
+            }
+          ],
+          "providerStatus": null
+        },
+        {
+          "groupTypeIdentifier": "CountryCode",
+          "groupingReason": "Information",
+          "groupTypeClassification": "GeographicalBoundary",
+          "organisationGroupTypeCode": "SpecialAcademies",
+          "providerTypeMatch": [
+            {
+              "providerType": "Academies",
+              "providerSubtype": "Academy special converter"
+            },
+            {
+              "providerType": "Academies",
+              "providerSubtype": "Academy special sponsor led"
+            },
+            {
+              "providerType": "Free schools",
+              "providerSubtype": "Free schools special"
+            }
+          ],
+          "providerStatus": null
+        },
+        {
+          "groupTypeIdentifier": "CountryCode",
+          "groupingReason": "Information",
+          "groupTypeClassification": "GeographicalBoundary",
+          "organisationGroupTypeCode": "LocalAuthorityMss",
+          "providerTypeMatch": [
+            {
+              "providerType": "Special schools",
+              "providerSubtype": "Community special school"
+            },
+            {
+              "providerType": "Special schools",
+              "providerSubtype": "Foundation special school"
+            }
+          ],
+          "providerStatus": null
+        },
+        {
+          "groupTypeIdentifier": "CountryCode",
+          "groupingReason": "Information",
+          "groupTypeClassification": "GeographicalBoundary",
+          "organisationGroupTypeCode": "AlternativeProvision",
+          "providerTypeMatch": [
+            {
+              "providerType": "Local authority",
+              "providerSubtype": "Local authority"
+            }
+          ],
+          "providerStatus": null
+        }
+      ]
+    },
+    {
+      "channelCode": "Contracting",
+      "isVisible": true,
+      "organisationGroupings": [
+        {
+          "groupingReason": "Contracting",
+          "organisationGroupTypeCode": "Provider",
+          "groupTypeIdentifier": "UKPRN",
+          "groupTypeClassification": "LegalEntity",
+          "providerTypeMatch": [
+            {
+              "providerType": "Special schools",
+              "providerSubType": "Non-maintained special school"
+            }
+          ]
+        }
+      ],
+      "providerTypeMatch": [
+        {
+          "providerType": "Special schools",
+          "providerSubType": "Non-maintained special school"
+        }
+      ]
+    }
+  ],
+  "releaseActionGroups": [
+    {
+      "sortOrder": 1,
+      "description": "Release for statements",
+      "channelCodes": [
+        "Statement"
+      ],
+      "id": "statement",
+      "name": "Statement"
+    },
+    {
+      "sortOrder": 2,
+      "description": "Release for contracting or payments",
+      "channelCodes": [
+        "Payment",
+        "Contracting"
+      ],
+      "id": "funding",
+      "name": "Funding"
+    }
+  ],
+  "specToSpecChannelCode": null,
+  "errorDetectors": [
+    "FundingLineValueProfileMismatchErrorDetector",
+    "PostPaymentOutOfScopeProviderErrorDetector",
+    "ProviderNotFundedErrorDetector",
+    "NoApplicableProfilingUpdateVariationErrorDetector"
+  ],
+  "variations": [
+    {
+      "name": "TemplateUpdated",
+      "order": 0
+    },
+    {
+      "name": "FundingSchemaUpdated",
+      "order": 1
+    },
+    {
+      "name": "ProviderMetadata",
+      "order": 2
+    },
+    {
+      "name": "FundingUpdated",
+      "order": 3
+    },
+    {
+      "name": "ProfilingUpdated",
+      "order": 4
+    },
+    {
+      "name": "CalculationValuesUpdated",
+      "order": 5
+    },
+    {
+      "name": "MidYearClosureReProfiling",
+      "order": 6
+    },
+    {
+      "name": "ReProfiling",
+      "order": 7
+    },
+    {
+      "name": "MidYearReProfiling",
+      "order": 8
+    },
+    {
+      "name": "ClosedProviderReProfiling",
+      "order": 9
+    }
+
+  ],
+  "releaseManagementVariations": [
+    {
+      "name": "TemplateUpdated",
+      "order": 0
+    },
+    {
+      "name": "FundingSchemaUpdated",
+      "order": 1
+    },
+    {
+      "name": "ProviderMetadata",
+      "order": 2
+    },
+    {
+      "name": "FundingUpdated",
+      "order": 3
+    },
+    {
+      "name": "ProfilingUpdated",
+      "order": 4
+    },
+    {
+      "name": "CalculationValuesUpdated",
+      "order": 5
+    }
+  ],
+  "defaultTemplateVersion": null,
+  "updateCoreProviderVersion": "ToLatest",
+  "enableUserEditableCustomProfiles": true,
+  "enableUserEditableRuleBasedProfiles": true,
+  "enableConverterDataMerge": false,
+  "runCalculationEngineAfterCoreProviderUpdate": false,
+  "successorCheck": true,
+  "enableCarryForward": false,
+  "useFDSData": true,
+  "enableProfilingBasedOnOpenDate": true
+}

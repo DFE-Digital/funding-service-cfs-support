@@ -1,0 +1,19 @@
+{
+    "id": "PublishingReportsJob",
+    "messageBusQueue": "",
+    "messageBusTopic": "",
+    "supersedeExistingRunningJobOnEnqueue": false,
+    "requireSpecificationId": true,
+    "requireEntityId": false,
+    "requireMessageBody": false,
+    "requireMessageProperties": [
+        "specification-id",
+        "user-id",
+        "user-name"
+    ],
+    "itemCountIsPercentage": true,
+    "timeout": "01:30:00",
+    "completionOutcomeTemplateSuccess": "",
+    "completionOutcomeTemplateFailure": "",
+    "copyOutcomeFromLogWhenSingleLogReported": false
+}

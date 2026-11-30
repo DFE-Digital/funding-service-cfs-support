@@ -1,0 +1,103 @@
+description: LA Recoupment Data
+fundingStreamId: LAREC
+version: '1'
+tableDefinitions:
+- id: '1784301'
+  name: LA Recoupment Data
+  description: LA Recoupment Data
+  fieldDefinitions:
+  - id: '1784302'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1784303'
+    name: Provider Name
+    identifierFieldType:
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Name of the provider
+  - id: '1784304'
+    name: Opening Date
+    identifierFieldType: 
+    matchExpression: 
+    type: DateTime
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider date of opening
+  - id: '1784305'
+    name: Post MFG Budget
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Post Minimum Funding Guarantee budget
+  - id: '1784306'
+    name: Post De Delegation Budget
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Post De Delegation budget
+  - id: '1784307'
+    name: Growth Adjustment
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Growth Adjustment
+  - id: '1784308'
+    name: NFF NNDR Allocation
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: National Funding Formula – National Non Domestic Rates
+  - id: '1784309'
+    name: De Delegation Amount
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: De Delegation Amount
+  - id: '1784310'
+    name: In year FS opener
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: In year FS opener
+id: '1784300'
+name: LA Recoupment Data
+validateProviders: Yes
+validateProvidersByYearRange: 2
+converterEligible: No

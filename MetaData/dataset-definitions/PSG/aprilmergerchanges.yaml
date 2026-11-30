@@ -1,0 +1,53 @@
+description: Changes to Pupil Number and April Allocation for Mergers
+fundingStreamId: PSG
+version: '1'
+tableDefinitions:
+- id: '1490101'
+  name: April Merger Changes
+  description: Changes to Pupil Number and April Allocation for Mergers
+  fieldDefinitions:
+  - id: '1490102'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 	
+    description: Provider details
+    type: Integer
+    required: Yes
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1490103'
+    name: URN
+    identifierFieldType: URN
+    matchExpression: 
+    description: URN
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '1490104'
+    name: Pupils 
+    identifierFieldType:  
+    matchExpression: 
+    description: Total Pupils following merger
+    type: NullableOfDecimal
+    required: No
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1490105'
+    name: April Allocation
+    identifierFieldType:  
+    matchExpression: 
+    description: April Allocation following merger
+    type: NullableOfInteger
+    required: No
+    minimum: 
+    maximum: 
+    mustMatch:
+id: '1490100'
+name: April Merger Changes
+validateProviders: Yes
+validateProvidersByYearRange: 2
+converterEligible: No

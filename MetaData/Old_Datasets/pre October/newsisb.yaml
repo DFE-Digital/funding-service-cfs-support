@@ -1,0 +1,738 @@
+description: News ISB
+tableDefinitions:
+- id: '1213000'
+  name: News ISB
+  description: News ISB
+  fieldDefinitions:
+  - id: '1213001'
+    name: UPIN 
+    identifierFieldType: UPIN    
+    matchExpression: 
+    description: UPIN 
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1213002'
+    name: URN
+    identifierFieldType:  
+    matchExpression: 
+    description: URN
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1213003'
+    name: LAESTAB
+    identifierFieldType:  
+    matchExpression: 
+    description: Local authority establishement number
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1213004'
+    name: Provider_Name
+    identifierFieldType:  
+    matchExpression: 
+    description:  Name of the provider
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1213005'
+    name: Basic Entitlement Primary
+    identifierFieldType:  
+    matchExpression: 
+    description: Basic Entitlement Primary
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '1213006'
+    name: Basic Entitlement KS3
+    identifierFieldType: 
+    matchExpression: 
+    description: Basic Entitlement KS3
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1213007'
+    name: Basic Entitlement KS4
+    identifierFieldType:  
+    matchExpression: 
+    description: Basic Entitlement KS4
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1213008'
+    name: Free School Meals Primary
+    identifierFieldType:  
+    matchExpression: 
+    description: Free School Meals Primary
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1213009'
+    name: Free School Meals Secondary
+    identifierFieldType:  
+    matchExpression: 
+    description: Free School Meals Secondary
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1213010'
+    name: Free School Meals Ever 6 (Primary)
+    identifierFieldType:  
+    matchExpression: 
+    description: Free School Meals Ever 6 (Primary)
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1213011'
+    name: Free School Meals Ever 6 (Secondary)
+    identifierFieldType:  
+    matchExpression: 
+    description: Free School Meals Ever 6 (Secondary)
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1213012'
+    name: IDACI (P F)
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI (P F)
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1213013'
+    name: IDACI (P E)
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI (P E)
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1213014'
+    name: IDACI (P D)
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI (P D)
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1213015'
+    name: IDACI (P C)
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI (P C)
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1213016'
+    name: IDACI (P B)
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI (P B)
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1213017'
+    name: IDACI (P A)
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI (P A)
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1213018'
+    name: IDACI (S F)
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI (S F)
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1213019'
+    name: IDACI (S E)
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI (S E)
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1213020'
+    name: IDACI (S D)
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI (S D)
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1213021'
+    name: IDACI (S C)
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI (S C)
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1213022'
+    name: IDACI (S B)
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI (S B)
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1213023'
+    name: IDACI (S A)
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI (S A)
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1213024'
+    name: EAL P
+    identifierFieldType:  
+    matchExpression: 
+    description: EAL P
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1213025'
+    name: EAL S
+    identifierFieldType:  
+    matchExpression: 
+    description: EAL S
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1213026'
+    name: LAC
+    identifierFieldType:  
+    matchExpression: 
+    description: LAC
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1213027'
+    name: Low Attainment P
+    identifierFieldType:  
+    matchExpression: 
+    description: Low Attainment P
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:  
+  - id: '1213028'
+    name: Low Attainment S
+    identifierFieldType:  
+    matchExpression: 
+    description: Low Attainment S
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1213029'
+    name: Mobility P
+    identifierFieldType:  
+    matchExpression: 
+    description: Mobility P
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1213030'
+    name: Mobility S
+    identifierFieldType:  
+    matchExpression: 
+    description: Mobility S
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1213031'
+    name: Lump Sum
+    identifierFieldType:  
+    matchExpression: 
+    description: Lump Sum
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1213032'
+    name: Sparsity Funding
+    identifierFieldType:  
+    matchExpression: 
+    description: Sparsity Funding
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1213033'
+    name: London Fringe
+    identifierFieldType:  
+    matchExpression: 
+    description: London Fringe
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+  - id: '1213034'
+    name: Split Sites
+    identifierFieldType:  
+    matchExpression: 
+    description: Split Sites
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1213035'
+    name: Rates
+    identifierFieldType:  
+    matchExpression: 
+    description: Rates
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1213036'
+    name: PFI
+    identifierFieldType:  
+    matchExpression: 
+    description: PFI
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1213037'
+    name: 18-19 Approved Exceptional  Circumstance 1:Reserved for Additional lump sum for schools amalgamated during  FY17-18
+    identifierFieldType:  
+    matchExpression: 
+    description: 18-19 Approved Exceptional  Circumstance 1:Reserved for Additional lump sum for schools amalgamated during  FY17-18
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1213038'
+    name: 18-19 Approved Exceptional  Circumstance 2:Reserved for additional sparsity lump sum
+    identifierFieldType:  
+    matchExpression: 
+    description: 18-19 Approved Exceptional  Circumstance 2:Reserved for additional sparsity lump sum
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1213039'
+    name: 18-19 Approved Exceptional Circumstance 3:Reserved for additional funding under the minimum per pupil level of funding factor
+    identifierFieldType:  
+    matchExpression: 
+    description: 18-19 Approved Exceptional Circumstance 3:Reserved for additional funding under the minimum per pupil level of funding factor
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1213040'
+    name: 18-19 Approved Exceptional  Circumstance 4
+    identifierFieldType:  
+    matchExpression: 
+    description: 18-19 Approved Exceptional  Circumstance 4
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1213041'
+    name: 18-19 Approved Exceptional  Circumstance 5
+    identifierFieldType:  
+    matchExpression: 
+    description: 18-19 Approved Exceptional  Circumstance 5
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1213042'
+    name: 18-19 Approved Exceptional  Circumstance 6
+    identifierFieldType:  
+    matchExpression: 
+    description: 18-19 Approved Exceptional  Circumstance 6
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1213043'
+    name: 18-19 Approved Exceptional Circumstance 7
+    identifierFieldType:  
+    matchExpression: 
+    description: 18-19 Approved Exceptional Circumstance 7
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1213044'
+    name: Basic Entitlement Total
+    identifierFieldType:  
+    matchExpression: 
+    description: Basic Entitlement Total
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+  - id: '1213045'
+    name: AEN Total
+    identifierFieldType:  
+    matchExpression: 
+    description: AEN Total
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1213046'
+    name: School Factors total
+    identifierFieldType:  
+    matchExpression: 
+    description: School Factors total
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1213047'
+    name: Notional SEN Budget
+    identifierFieldType:  
+    matchExpression: 
+    description: Notional SEN Budget
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1213048'
+    name: Total Allocation
+    identifierFieldType:  
+    matchExpression: 
+    description: Total Allocation
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+  - id: '1213049'
+    name: Primary Funding
+    identifierFieldType:  
+    matchExpression: 
+    description: Primary Funding
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1213050'
+    name: Secondary Funding
+    identifierFieldType:  
+    matchExpression: 
+    description: Secondary Funding
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1213051'
+    name: Minimum per pupil funding:adjusted total allocation (excluding selected premises costs)
+    identifierFieldType:  
+    matchExpression: 
+    description: Minimum per pupil funding:adjusted total allocation (excluding selected premises costs)
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1213052'
+    name: Minimum per pupil funding:minimum per pupil rate
+    identifierFieldType:  
+    matchExpression: 
+    description: Minimum per pupil funding:minimum per pupil rate
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1213053'
+    name: Minimum per pupil funding:minimum funding level
+    identifierFieldType:  
+    matchExpression: 
+    description: Minimum per pupil funding:minimum funding level
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1213054'
+    name: Minimum per pupil funding:additional funding to meet the primary minimum funding level
+    identifierFieldType:  
+    matchExpression: 
+    description: Minimum per pupil funding:additional funding to meet the primary minimum funding level
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1213055'
+    name: Minimum per pupil funding:additional funding to meet the secondary minimum funding level
+    identifierFieldType:  
+    matchExpression: 
+    description: Minimum per pupil funding:additional funding to meet the secondary minimum funding level
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1213056'
+    name: Total allocation including minimum funding level adjustment
+    identifierFieldType:  
+    matchExpression: 
+    description: Total allocation including minimum funding level adjustment
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1213057'
+    name: Minimum per pupil funding:18-19 MFG budget using minumum funding level
+    identifierFieldType:  
+    matchExpression: 
+    description: Minimum per pupil funding:18-19 MFG budget using minumum funding level
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1213058'
+    name: Minimum per pupil funding:minimum allocation after capping/scaling
+    identifierFieldType:  
+    matchExpression: 
+    description: Minimum per pupil funding:minimum allocation after capping/scaling
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1213059'
+    name: 18-19 MFG Budget
+    identifierFieldType:  
+    matchExpression: 
+    description: 18-19 MFG Budget
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1213060'
+    name: 18-19 MFG Unit Value
+    identifierFieldType:  
+    matchExpression: 
+    description: 18-19 MFG Unit Value
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1213061'
+    name: 17-18 MFG Unit Value
+    identifierFieldType:  
+    matchExpression: 
+    description: 17-18 MFG Unit Value
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1213062'
+    name: MFG % change
+    identifierFieldType:  
+    matchExpression: 
+    description: MFG % change
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1213063'
+    name: MFG Value adjustment
+    identifierFieldType:  
+    matchExpression: 
+    description: MFG Value adjustment
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1213064'
+    name: 18-19 MFG Adjustment
+    identifierFieldType:  
+    matchExpression: 
+    description: 18-19 MFG Adjustment
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1213065'
+    name: 18-19 Post MFG Budget
+    identifierFieldType:  
+    matchExpression: 
+    description: 18-19 Post MFG Budget
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1213066'
+    name: Minimum per pupil funding:post MFG minimum funding per pupil rate
+    identifierFieldType:  
+    matchExpression: 
+    description: Minimum per pupil funding:post MFG minimum funding per pupil rate
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1213067'
+    name: Minimum per pupil funding:per pupil rate is greater than or equal to the minimum entered on the Proforma sheet?
+    identifierFieldType:  
+    matchExpression: 
+    description: Minimum per pupil funding:per pupil rate is greater than or equal to the minimum entered on the Proforma sheet?
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+  - id: '1213068'
+    name: 18-19 Post MFG per pupil Budget
+    identifierFieldType:  
+    matchExpression: 
+    description: 18-19 Post MFG per pupil Budget 
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1213069'
+    name: Year on year % Change 
+    identifierFieldType:  
+    matchExpression: 
+    description: Year on year % Change 
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1213070'
+    name: De-delegation
+    identifierFieldType:  
+    matchExpression: 
+    description: De-delegation
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1213071'
+    name: Post De-delegation budget
+    identifierFieldType:  
+    matchExpression: 
+    description: Post De-delegation budget
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+  - id: '1213072'
+    name: Education functions for maintained schools
+    identifierFieldType:  
+    matchExpression: 
+    description: Education functions for maintained schools
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1213073'
+    name: Post De-delegation and Education functions budget
+    identifierFieldType:  
+    matchExpression: 
+    description: Post De-delegation and Education functions budget
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:                                                                                                           
+id: '1212999'
+name: News ISB

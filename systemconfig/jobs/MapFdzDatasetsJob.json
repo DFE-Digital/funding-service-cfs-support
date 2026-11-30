@@ -1,0 +1,21 @@
+{
+    "id": "MapFdzDatasetsJob",
+	"messageBusQueue": "map-fdz-datasets",
+	"messageBusTopic": "",
+	"supersedeExistingRunningJobOnEnqueue": false,
+	"requireSpecificationId": true,
+	"requireEntityId": false,
+	"requireMessageBody": false,
+	"requireMessageProperties": [
+		"specification-id"
+	],
+	"itemCountIsPercentage": true,
+	"timeout": "01:00:00",
+	"completionOutcomeTemplateSuccess": "",
+	"completionOutcomeTemplateFailure": "",
+	"copyOutcomeFromLogWhenSingleLogReported": false,
+	"sessionMessageProperty": "specification-id",
+	"preCompletionJobs": [
+		"CreateInstructAllocationJob"
+	]
+}

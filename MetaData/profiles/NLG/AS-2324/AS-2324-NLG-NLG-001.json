@@ -1,0 +1,144 @@
+{
+  "pattern": {
+    "profilePatternDisplayName": "Isles of Scilly Boarding Allowance",
+    "profilePatternDescription": "Isles of Scilly Boarding Allowance",
+    "fundingPeriodId": "AS-2324",
+    "fundingStreamId": "NLG",
+    "fundingLineId": "NLG-001",
+    "fundingStreamPeriodStartDate": "2023-08-01T00:00:00",
+    "fundingStreamPeriodEndDate": "2024-08-31T23:59:59",
+    "roundingStrategy": "MidpointTwoDecimalPlaces",
+    "profilePattern": [
+      {
+        "periodType": "CalendarMonth",
+        "period": "August",
+        "periodStartDate": "2023-08-01T00:00:00",
+        "periodEndDate": "2023-08-31T23:59:59",
+        "periodYear": 2023,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2324",
+        "periodPatternPercentage": 70
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "September",
+        "periodStartDate": "2023-09-01T00:00:00",
+        "periodEndDate": "2023-09-30T23:59:59",
+        "periodYear": 2023,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2324",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "October",
+        "periodStartDate": "2023-10-01T00:00:00",
+        "periodEndDate": "2023-10-31T23:59:59",
+        "periodYear": 2023,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2324",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "November",
+        "periodStartDate": "2023-11-01T00:00:00",
+        "periodEndDate": "2023-11-30T23:59:59",
+        "periodYear": 2023,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2324",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "December",
+        "periodStartDate": "2023-12-01T00:00:00",
+        "periodEndDate": "2023-12-31T23:59:59",
+        "periodYear": 2023,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2324",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "January",
+        "periodStartDate": "2024-01-01T00:00:00",
+        "periodEndDate": "2024-01-31T23:59:59",
+        "periodYear": 2024,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2324",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "February",
+        "periodStartDate": "2024-02-01T00:00:00",
+        "periodEndDate": "2024-02-28T23:59:59",
+        "periodYear": 2024,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2324",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "March",
+        "periodStartDate": "2024-03-01T00:00:00",
+        "periodEndDate": "2024-03-31T23:59:59",
+        "periodYear": 2024,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2324",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "April",
+        "periodStartDate": "2024-04-01T00:00:00",
+        "periodEndDate": "2024-04-30T23:59:59",
+        "periodYear": 2024,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2425",
+        "periodPatternPercentage": 30
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "May",
+        "periodStartDate": "2024-05-01T00:00:00",
+        "periodEndDate": "2024-05-31T23:59:59",
+        "periodYear": 2024,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2425",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "June",
+        "periodStartDate": "2024-06-01T00:00:00",
+        "periodEndDate": "2024-06-30T23:59:59",
+        "periodYear": 2024,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2425",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "July",
+        "periodStartDate": "2024-07-01T00:00:00",
+        "periodEndDate": "2024-07-31T23:59:59",
+        "periodYear": 2024,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2425",
+        "periodPatternPercentage": 0
+      }
+    ],
+    "reProfilingConfiguration": {
+      "reProfilingEnabled": true,
+      "increasedAmountStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "decreasedAmountStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "sameAmountStrategyKey": "ReProfileFlatDistributionWithZeroPercentProfilePatternPeriodHandling",
+      "initialFundingStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "initialFundingStrategyWithCatchupKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "initialClosureFundingStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "converterFundingStrategyKey": "ReProfileFlatDistributionWithZeroPercentProfilePatternPeriodHandling"
+    }
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "approvalMode": "All",
+  "paymentOrganisationSource": "PaymentOrganisationAsProvider",
+  "releaseChannels": [
+    {
+      "channelCode": "Payment",
+      "isVisible": true,
+      "organisationGroupings": [
+        {
+          "groupingReason": "Payment",
+          "organisationGroupTypeCode": "LocalAuthority",
+          "groupTypeIdentifier": "UKPRN",
+          "groupTypeClassification": "LegalEntity",
+          "providerTypeMatch": []
+        }
+      ]
+    },
+    {
+      "channelCode": "Statement",
+      "isVisible": true,
+      "organisationGroupings": [
+        {
+          "groupingReason": "Information",
+          "organisationGroupTypeCode": "LocalAuthority",
+          "groupTypeIdentifier": "LACode",
+          "groupTypeClassification": "GeographicalBoundary",
+          "providerTypeMatch": []
+        },
+        {
+          "groupingReason": "Information",
+          "organisationGroupTypeCode": "LocalGovernmentGroup",
+          "groupTypeIdentifier": "LocalAuthorityClassificationTypeCode",
+          "groupTypeClassification": "GeographicalBoundary",
+          "providerTypeMatch": []
+        },
+        {
+          "groupingReason": "Information",
+          "organisationGroupTypeCode": "GovernmentOfficeRegion",
+          "groupTypeIdentifier": "GovernmentOfficeRegionCode",
+          "groupTypeClassification": "GeographicalBoundary",
+          "providerTypeMatch": []
+        },
+        {
+          "groupingReason": "Information",
+          "organisationGroupTypeCode": "Country",
+          "groupTypeIdentifier": "CountryCode",
+          "groupTypeClassification": "GeographicalBoundary",
+          "providerTypeMatch": []
+        }
+      ]
+    }
+  ],
+  "releaseActionGroups": [
+    {
+      "sortOrder": 1,
+      "description": "Release for statements",
+      "channelCodes": [
+        "Statement"
+      ],
+      "id": "statement",
+      "name": "Statement"
+    },
+    {
+      "sortOrder": 2,
+      "description": "Release for payment",
+      "channelCodes": [
+        "Payment"
+      ],
+      "id": "payment",
+      "name": "Payment"
+    }
+  ],
+  "specToSpecChannelCode": "Payment",
+  "errorDetectors": [
+    "TrustIdMismatchErrorDetector",
+    "FundingLineValueProfileMismatchErrorDetector",
+    "PostPaymentOutOfScopeProviderErrorDetector",
+    "ProviderNotFundedErrorDetector",
+    "NoApplicableProfilingUpdateVariationErrorDetector"
+  ],
+  "variations": [
+    {
+      "name": "TemplateUpdated",
+      "order": 0
+    },
+    {
+      "name": "FundingSchemaUpdated",
+      "order": 1
+    },
+    {
+      "name": "ProviderMetadata",
+      "order": 2
+    },
+    {
+      "name": "FundingUpdated",
+      "order": 4
+    },
+    {
+      "name": "ProfilingUpdated",
+      "order": 5
+    },
+    {
+      "name": "ReProfiling",
+      "order": 6
+    }
+  ],
+  "releaseManagementVariations": [
+    {
+      "name": "TemplateUpdated",
+      "order": 0
+    },
+    {
+      "name": "FundingSchemaUpdated",
+      "order": 1
+    },
+    {
+      "name": "ProviderMetadata",
+      "order": 2
+    },
+    {
+      "name": "FundingUpdated",
+      "order": 3
+    },
+    {
+      "name": "ProfilingUpdated",
+      "order": 4
+    },
+    {
+      "name": "CalculationValuesUpdated",
+      "order": 5
+    },
+    {
+      "name": "IndicativeToLive",
+      "order": 6
+    }
+  ],
+  "defaultTemplateVersion": null,
+  "updateCoreProviderVersion": "Manual",
+  "runCalculationEngineAfterCoreProviderUpdate": true,
+  "enableUserEditableCustomProfiles": false,
+  "enableUserEditableRuleBasedProfiles": false,
+  "enableConverterDataMerge": false,
+  "enableCarryForward": false
+}

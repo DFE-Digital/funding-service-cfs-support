@@ -1,0 +1,213 @@
+description: Rates and baselines for DSG
+fundingStreamId: DSG
+version: '1'
+tableDefinitions:
+- id: '0001350'
+  name: Rates and baselines																		
+  description: Rates and baselines for DSG							
+  fieldDefinitions:
+  - id: '0001353'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    description: UKPRN
+    type: Integer
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001354'
+    name: PUF
+    identifierFieldType:
+    matchExpression: 
+    description: NFF Schools Block Primary Unit of Funding
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001355'
+    name: SUF
+    identifierFieldType:
+    matchExpression: 
+    description: NFF Schools Block Seconday Unit of Funding
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001356'
+    name: Schools Block Premises and Mobility Factor
+    identifierFieldType:
+    matchExpression: 
+    description: NFF Schools Block Premises and Mobility Factor
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001357'
+    name: CSSB Unit of Funding
+    identifierFieldType:
+    matchExpression: 
+    description: NFF CSSB Unit of Funding
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch:
+  - id: '0001358'
+    name: CSSB Historic Commitments
+    identifierFieldType:
+    matchExpression: 
+    description: NFF CSSB Historic Commitments
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001359'
+    name: Early Years 3-4 Year Old Rate
+    identifierFieldType:
+    matchExpression: 
+    description: Early Years 3-4 Year Old Rate
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001360'
+    name: Early Years 2 Year Old Rate
+    identifierFieldType:
+    matchExpression: 
+    description: Early Years 2 Year Old Rate
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001361'
+    name: Early Years NMSS Rate
+    identifierFieldType:
+    matchExpression: 
+    description: Early Years NMSS Rate
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001362'
+    name: High Needs Baseline
+    identifierFieldType:
+    matchExpression: 
+    description: High Needs Baseline
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001363'
+    name: High Needs Basic Entitlement Rate Inc ACA
+    identifierFieldType:
+    matchExpression: 
+    description: High Needs Basic Entitlement Rate Inc ACA
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001364'
+    name: Baseline Schools Block
+    identifierFieldType:
+    matchExpression: 
+    description: Previous Year Schools Block Baseline
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001365'
+    name: Baseline Schools Block Pupil Numbers
+    identifierFieldType:
+    matchExpression: 
+    description: Previous Year Schools Block Pupil Numbers
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001366'
+    name: Baseline Schools Block Per Pupil Rate
+    identifierFieldType:
+    matchExpression: 
+    description: Previous Year Schools Block Per Pupil Rate
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001367'
+    name: Schools Block Protected Funding Proportion
+    identifierFieldType:
+    matchExpression: 
+    description: NFF Schools Block Protected Funding
+    type: NullableOfDecimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001368'
+    name: CSSB Baseline Pupil Number
+    identifierFieldType:
+    matchExpression: 
+    description: Previous Year CSSB Pupil Number
+    type: NullableOfDecimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001369'
+    name: CSSB Centrally Employed Teacher Funding
+    identifierFieldType:
+    matchExpression: 
+    description: Centrally Employed Teacher Funding for Teachers Pay and Pension Grants
+    type: NullableOfDecimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001370'
+    name: High Needs Hospital AP and Teachers Pay and Pensions Funding
+    identifierFieldType:
+    matchExpression: 
+    description: High Needs Hospital AP TPG and TPECG Funding
+    type: NullableOfDecimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001371'
+    name: SB Baseline Primary Pupils
+    identifierFieldType:
+    matchExpression: 
+    description: Baseline Primary
+    type: NullableOfDecimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001372'
+    name: SB Baseline Secondary Pupils
+    identifierFieldType:
+    matchExpression: 
+    description: Baseline Secondary
+    type: NullableOfDecimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+id: '0001349'
+name: Rates and baselines
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: No

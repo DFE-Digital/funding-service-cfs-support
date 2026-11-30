@@ -1,0 +1,103 @@
+description: Further data to support additional calcs for Adult Skills Fund funding lines including Tailored learning and Rate Changes.
+fundingStreamId: ALL
+version: '1'
+tableDefinitions:
+- id: '3770101'
+  name: ALL Data for Mas
+  description: Further data to support additional calcs for Adult Skills Fund funding lines including Tailored learning and Rate Changes.
+  fieldDefinitions:
+  - id: '3770102'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '3770103'
+    name: Provider Name
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3770104'
+    name: Contract Name
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3770105'
+    name: Funding Period
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3770106'
+    name: Status
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3770107'
+    name: Allocation AugToMar
+    identifierFieldType:
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: All Allocation for AugToMar
+  - id: '3770108'
+    name: Allocation AprToJul
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: All Allocation for AprToJul
+  - id: '3770109'
+    name: CreatedBy
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3770110'
+    name: CreatedDate
+    identifierFieldType: 
+    matchExpression: 
+    type: DateTime
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+id: '3770100'
+name: ALL Data for Mas
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: No

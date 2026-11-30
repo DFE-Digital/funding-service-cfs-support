@@ -1,0 +1,368 @@
+description: LA Averages
+tableDefinitions:
+- id: '1212000'
+  name: LA Averages
+  description: LA Averages
+  fieldDefinitions:
+  - id: '1212001'
+    name: LA_Code
+    identifierFieldType:  
+    matchExpression: 
+    description: LA_Code
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:  
+  - id: '1212002'
+    name: Primary FSM Proportion
+    identifierFieldType:  
+    matchExpression: 
+    description: Primary FSM Proportion
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1212003'
+    name: Primary Ever 6 Proportion
+    identifierFieldType:  
+    matchExpression: 
+    description: Primary Ever 6 Proportion
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1212004'
+    name: Secondary FSM Proportion
+    identifierFieldType:  
+    matchExpression: 
+    description: Secondary FSM Proportion
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '1212005'
+    name: Secondary Ever 6 Proportion
+    identifierFieldType: 
+    matchExpression: 
+    description: Secondary Ever 6 Proportion
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1212006'
+    name: IDACI Primary Proportion Band G 
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Primary Proportion Band G
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1212007'
+    name: IDACI Primary Proportion Band F
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Primary Proportion Band F
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1212008'
+    name: IDACI Primary Proportion Band E
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Primary Proportion Band E
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1212009'
+    name: IDACI Primary Proportion Band D
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Primary Proportion Band D
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1212010'
+    name: IDACI Primary Proportion Band C
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Primary Proportion Band C
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1212011'
+    name: IDACI Primary Proportion Band B
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Primary Proportion Band B
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1212012'
+    name: IDACI Primary Proportion Band A
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Primary Proportion Band A
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1212013'
+    name: IDACI Secondary Proportion Band G
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Secondary Proportion Band G
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1212014'
+    name: IDACI Secondary Proportion Band F
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Secondary Proportion Band F
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1212015'
+    name: IDACI Secondary Proportion Band E
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Secondary Proportion Band E
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1212016'
+    name: IDACI Secondary Proportion Band D
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Secondary Proportion Band D
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1212017'
+    name: IDACI Secondary Proportion Band C
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Secondary Proportion Band C
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1212018'
+    name: IDACI Secondary Proportion Band B
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Secondary Proportion Band B
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1212019'
+    name: IDACI Secondary Proportion Band A
+    identifierFieldType:  
+    matchExpression: 
+    description: IDACI Secondary Proportion Band A
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1212020'
+    name: EAL 1 Primary Proportion
+    identifierFieldType:  
+    matchExpression: 
+    description: EAL 1 Primary Proportion
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1212021'
+    name: EAL 2 Primary Proportion
+    identifierFieldType:  
+    matchExpression: 
+    description: EAL 2 Primary Proportion
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1212022'
+    name: EAL 3 Primary Proportion
+    identifierFieldType:  
+    matchExpression: 
+    description: EAL 3 Primary Proportion
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1212023'
+    name: EAL 1 Secondary Proportion 
+    identifierFieldType:  
+    matchExpression: 
+    description: EAL 1 Secondary Proportion 
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1212024'
+    name: EAL 2 Secondary Proportion
+    identifierFieldType:  
+    matchExpression: 
+    description: EAL 2 Secondary Proportion
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+  - id: '1212025'
+    name: EAL 3 Secondary Proportion
+    identifierFieldType:  
+    matchExpression: 
+    description: EAL 3 Secondary Proportion
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1212026'
+    name: LAC  X Proportion
+    identifierFieldType:  
+    matchExpression: 
+    description: LAC  X Proportion
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1212027'
+    name: Low Attainment Proportion under new EYFSP
+    identifierFieldType:  
+    matchExpression: 
+    description: Low Attainment Proportion under new EYFSP
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1212028'
+    name: Low Attainment under old EYFSP Proportion 73
+    identifierFieldType:  
+    matchExpression: 
+    description: Low Attainment under old EYFSP Proportion 73
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:  
+  - id: '1212029'
+    name: Low Attainment under old EYFSP Proportion 78
+    identifierFieldType:  
+    matchExpression: 
+    description: Low Attainment under old EYFSP Proportion 78
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1212030'
+    name: Low Attainent Secondary Proportion - Y7
+    identifierFieldType:  
+    matchExpression: 
+    description: Low Attainent Secondary Proportion - Y7
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1212031'
+    name: Low Attainment Secondary Proportion - Y8
+    identifierFieldType:  
+    matchExpression: 
+    description: Low Attainment Secondary Proportion - Y8
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:    
+  - id: '1212032'
+    name: Low Attainment Secondary Proportion - Y9-11
+    identifierFieldType:  
+    matchExpression: 
+    description: Low Attainment Secondary Proportion - Y9-11
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1212033'
+    name: Low Attainment Secondary Proportion
+    identifierFieldType:  
+    matchExpression: 
+    description: Low Attainment Secondary Proportion
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1212034'
+    name: Mobility Primary Proportion
+    identifierFieldType:  
+    matchExpression: 
+    description: Mobility Primary Proportion
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+  - id: '1212035'
+    name: Mobility Secondary Proportion
+    identifierFieldType:  
+    matchExpression: 
+    description: Mobility Secondary Proportion
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1212036'
+    name: Authority
+    identifierFieldType:  Authority
+    matchExpression: 
+    description: Authority
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:                                                                                            
+id: '1211999'
+name: LA Averages

@@ -1,0 +1,41 @@
+description: This dataset covers College Collaboration Fund
+fundingStreamId: CCF
+tableDefinitions:
+- id: '1783501'
+  name: 16-19 College Collaboration Fund
+  description: This dataset covers College Collaboration Fund
+  fieldDefinitions:
+  - id: '1783502'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '1783503'
+    name: UPIN
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '1783504'
+    name: NFF College Collaboration Fund
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Lump sum amount
+id: '1783500'
+name: 16-19 College Collaboration Fund
+validateProviders: No
+validateProvidersByYearRange: 0

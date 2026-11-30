@@ -1,0 +1,119 @@
+{
+  "approvalMode": "Batches",
+  "providerSource": "FDZ",
+  "paymentOrganisationSource": "PaymentOrganisationFields",
+  "allowedPublishedFundingStreamsIdsToReference": [
+    "GAG",
+    "1619"
+  ],
+  "releaseChannels": [
+    {
+      "channelCode": "Payment",
+      "isVisible": true,
+      "organisationGroupings": [
+        {
+          "groupingReason": "Payment",
+          "organisationGroupTypeCode": "AcademyTrust",
+          "groupTypeIdentifier": "UKPRN",
+          "groupTypeClassification": "LegalEntity",
+          "providerTypeMatch": []
+
+        }
+      ],
+      "providerStatus": [
+        "Open",
+        "Open, but proposed to close",
+        "Closed"
+      ]
+    }
+  ],
+  "releaseActionGroups": [
+    {
+      "sortOrder": 1,
+      "description": "Release for payment",
+      "channelCodes": [
+        "Payment"
+      ],
+      "id": "payment",
+      "name": "Payment"
+    }
+  ],
+  "specToSpecChannelCode": "Payment",
+  "errorDetectors": [
+    "FundingLineValueProfileMismatchErrorDetector",
+    "PostPaymentOutOfScopeProviderErrorDetector",
+    "ProviderNotFundedErrorDetector",
+	"NoApplicableProfilingUpdateVariationErrorDetector"
+  ],
+  "variations": [
+    {
+      "name": "ProviderMetadata",
+      "order": 0
+    },
+    {
+      "name": "FundingUpdated",
+      "order": 1
+    },
+    {
+      "name": "ProfilingUpdated",
+      "order": 2
+    },
+    {
+      "name": "CalculationValuesUpdated",
+      "order": 3
+    },
+    {
+      "name": "ConverterReProfiling",
+      "order": 4
+    },
+    {
+      "name": "MidYearClosureReProfiling",
+      "order": 5
+    },
+    {
+      "name": "ReProfiling",
+      "order": 6
+    },
+    {
+      "name": "MidYearReProfiling",
+      "order": 7
+    }
+  ],
+  "releaseManagementVariations": [
+    {
+      "name": "TemplateUpdated",
+      "order": 0
+    },
+    {
+      "name": "FundingSchemaUpdated",
+      "order": 1
+    },
+    {
+      "name": "ProviderMetadata",
+      "order": 2
+    },
+    {
+      "name": "FundingUpdated",
+      "order": 3
+    },
+    {
+      "name": "ProfilingUpdated",
+      "order": 4
+    },
+    {
+      "name": "CalculationValuesUpdated",
+      "order": 5
+    },
+    {
+      "name": "IndicativeToLive",
+      "order": 6
+    }
+  ],
+  "defaultTemplateVersion": null,
+  "updateCoreProviderVersion": "ToLatest",
+  "runCalculationEngineAfterCoreProviderUpdate": true,
+  "enableUserEditableCustomProfiles": true,
+  "enableUserEditableRuleBasedProfiles": true,
+  "enableConverterDataMerge": false,
+  "enableCarryForward": false
+}

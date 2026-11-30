@@ -1,0 +1,6 @@
+{
+    "repositoryType": "Profiling",
+    "baseRequestUnits": 400,
+    "maxRequestUnits": 50000,
+    "jobRequestUnitConfigs": []
+}

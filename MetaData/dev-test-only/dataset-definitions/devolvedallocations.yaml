@@ -1,0 +1,173 @@
+description: Data to support the devolved calculations within the ASF allocation
+fundingStreamId: ASF
+version: '1'
+tableDefinitions:
+- id: '1880201'
+  name: Devolved Allocations
+  description: Data to support the devolved calculations within the ASF allocation
+  fieldDefinitions:
+  - id: '1880202'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '1880203'
+    name: AEB Total ESFA Qual Delivery ILR
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Part of devolved allocations data
+  - id: '1880204'
+    name: AEB Of Which Devolved
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Part of devolved allocations data
+  - id: '1880205'
+    name: FCFJ Total ESFA Qual Delivery ILR
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Part of devolved allocations data
+  - id: '1880206'
+    name: FCFJ Of Which Devolved
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Part of devolved allocations data
+  - id: '1880207'
+    name: Tailored Lng Nonreg FF Devolved
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Part of devolved allocations data
+  - id: '1880208'
+    name: Tailored Lng Total FF nonreg delivery 
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Part of devolved allocations data
+  - id: '1880209'
+    name: Comm Lng Devolved
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Part of devolved allocations data
+  - id: '1880210'
+    name: Comm Lng Total
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Part of devolved allocations data
+  - id: '1880211'
+    name: Tailored lng delivery total
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Part of devolved allocations data
+  - id: '1880212'
+    name: Tailored lng delivery total Devolved
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Part of devolved allocations data
+  - id: '1880213'
+    name: Adult Skills qualifications
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Part of Continuing learners data
+  - id: '1880214'
+    name: Nonreg NE4 cont lnrs funding 
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Part of Continuing learners data
+  - id: '1880215'
+    name: Comm Lng NE4 cont lnrs funding
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Part of Continuing learners data
+  - id: '1880216'
+    name: ASF Total Devolved Cont Lnrs
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Part of Continuing learners data
+  - id: '1880217'
+    name: FCFJ Devolved Cont Lnrs
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Part of Continuing learners data
+id: '1880200'
+name: Devolved Allocations
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: No

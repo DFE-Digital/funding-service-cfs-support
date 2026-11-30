@@ -1,0 +1,23 @@
+{
+    "repositoryType": "Calculations",
+    "baseRequestUnits": 400,
+    "maxRequestUnits": 50000,
+    "jobRequestUnitConfigs": [
+        {
+            "jobDefinitionId": "DeleteCalculationResultsJob",
+            "jobRequestUnits": 50000
+        },
+        {
+            "jobDefinitionId": "DeleteCalculationsJob",
+            "jobRequestUnits": 50000
+        },
+        {
+            "jobDefinitionId": "AssignTemplateCalculationsJob",
+            "jobRequestUnits": 3400
+        },
+		{
+            "jobDefinitionId": "ApproveAllCalculationsJob",
+            "jobRequestUnits": 3400
+		}
+    ]
+}

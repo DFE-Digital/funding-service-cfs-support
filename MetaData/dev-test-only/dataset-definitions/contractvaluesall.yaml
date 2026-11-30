@@ -1,0 +1,100 @@
+description: This dataset covers the contract values for 3 years
+fundingStreamId: ALL
+version: '1'
+tableDefinitions:
+- id: '1880901'
+  name: Contract Values ALL
+  description: This dataset covers the contract values for 3 years
+  fieldDefinitions:
+  - id: '1880902'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Unique identifier linked to provider table
+  - id: '1880903'
+    name: CV Loans facility Curr Yr minus2
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: From EDSK MAS Contracts data
+  - id: '1880904'
+    name: CV Loans facility Curr Yr minus1
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: From EDSK MAS Contracts data
+  - id: '1880905'
+    name: CV Loans facility Curr Yr
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: From EDSK MAS Contracts data
+  - id: '1880906'
+    name: CV Loans facility Curr Yr post pmp2
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: From EDSK MAS Contracts data
+  - id: '1880907'
+    name: CV Loans bursary Curr Yr minus2
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: From EDSK MAS Contracts data
+  - id: '1880908'
+    name: CV Loans bursary Curr Yr minus1
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: From EDSK MAS Contracts data
+  - id: '1880909'
+    name: CV Loans bursary Curr Yr
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    isAggregable: true
+    description: From EDSK MAS Contracts data
+id: '1880900'
+name: Contract Values ALL
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: No

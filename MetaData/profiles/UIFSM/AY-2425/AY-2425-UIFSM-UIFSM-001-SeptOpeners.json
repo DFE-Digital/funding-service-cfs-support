@@ -1,0 +1,31 @@
+{
+  "pattern": {
+    "profilePatternDisplayName": "Universal infant free school meals September openers",
+    "profilePatternDescription": "Universal infant free school meals September openers",
+    "fundingPeriodId": "AY-2425",
+    "fundingStreamId": "UIFSM",
+    "fundingLineId": "UIFSM-001",
+    "profilePatternKey": "UIFSMSeptOpeners",
+    "fundingStreamPeriodStartDate": "2024-04-01T00:00:00",
+    "fundingStreamPeriodEndDate": "2025-04-30T23:59:59",
+    "roundingStrategy": "MidpointTwoDecimalPlaces",
+    "reProfilingConfiguration": {
+      "reProfilingEnabled": true,
+      "increasedAmountStrategyKey": "ReProfileDsgFundingLine",
+      "decreasedAmountStrategyKey": "ReProfileDsgFundingLine",
+      "sameAmountStrategyKey": "ReProfileFlatDistributionWithZeroPercentProfilePatternPeriodHandling"
+    },
+    "profilePattern": [
+      {
+        "periodType": "CalendarMonth",
+        "period": "October",
+        "periodStartDate": "2024-10-01T00:00:00",
+        "periodEndDate": "2024-10-31T00:00:00",
+        "periodYear": 2024,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2425",
+        "periodPatternPercentage": 100
+      }
+    ]
+  }
+}

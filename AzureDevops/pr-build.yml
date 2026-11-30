@@ -1,0 +1,16 @@
+﻿pool:
+  vmImage: ubuntu-latest
+
+stages:
+- stage: Test
+  jobs:
+    - job: ValidateJsonFiles
+      displayName: Validate json files are valid
+      steps:
+      - task: powershell@2
+        displayName: 'Test json files are valid'
+        inputs:
+          targetType: filePath
+          filePath: "$(System.DefaultWorkingDirectory)/Validate-JsonFiles.ps1"
+          arguments:  -BaseDir $(System.DefaultWorkingDirectory) -Verbose
+          pwsh: true

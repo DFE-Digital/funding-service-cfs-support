@@ -1,0 +1,114 @@
+{
+  "approvalMode": "Batches",
+  "paymentOrganisationSource": "PaymentOrganisationFields",
+  "providerSource": "FDZ",
+  "releaseChannels": [
+    {
+      "channelCode": "Contracting",
+      "isVisible": true,
+      "organisationGroupings": [
+        {
+          "groupTypeIdentifier": "UKPRN",
+          "groupingReason": "Contracting",
+          "groupTypeClassification": "LegalEntity",
+          "organisationGroupTypeCode": "Provider",
+          "providerTypeMatch": []
+        }
+      ]
+    }
+  ],
+  "releaseActionGroups": [
+    {
+      "sortOrder": 1,
+      "description": "Release for contract",
+      "channelCodes": [
+        "Contracting"
+      ],
+      "id": "contracting",
+      "name": "Contract"
+    }
+  ],
+  "errorDetectors": [
+    "FundingLineValueProfileMismatchErrorDetector",
+    "PostPaymentOutOfScopeProviderErrorDetector",
+    "ProviderNotFundedErrorDetector",
+	"NoApplicableProfilingUpdateVariationErrorDetector"
+  ],
+  "variations": [
+    {
+      "name": "TemplateUpdated",
+      "order": 0
+    },
+    {
+      "name": "FundingSchemaUpdated",
+      "order": 1
+    },
+    {
+      "name": "ProfilingUpdated",
+      "order": 2
+    },
+    {
+      "name": "CalculationValuesUpdated",
+      "order": 3
+    },
+    {
+      "name": "ProviderMetadata",
+      "order": 4
+    },
+    {
+      "name": "FundingUpdated",
+      "order": 5
+    },
+    {
+      "name": "ConverterReProfiling",
+      "order": 6
+    },
+    {
+      "name": "MidYearReProfiling",
+      "order": 7
+    },
+    {
+      "name": "MidYearClosureReProfiling",
+      "order": 8
+    },
+    {
+      "name": "DistributionProfile",
+      "order": 9
+    }
+  ],
+  "releaseManagementVariations": [
+    {
+      "name": "TemplateUpdated",
+      "order": 0
+    },
+    {
+      "name": "FundingSchemaUpdated",
+      "order": 1
+    },
+    {
+      "name": "ProviderMetadata",
+      "order": 2
+    },
+    {
+      "name": "FundingUpdated",
+      "order": 3
+    },
+    {
+      "name": "ProfilingUpdated",
+      "order": 4
+    },
+    {
+      "name": "CalculationValuesUpdated",
+      "order": 5
+    },
+    {
+      "name": "IndicativeToLive",
+      "order": 6
+    }
+  ],
+  "specToSpecChannelCode": "Contracting",
+  "defaultTemplateVersion": null,
+  "enableUserEditableCustomProfiles": true,
+  "enableUserEditableRuleBasedProfiles": true,
+  "enableCarryForward": false
+}

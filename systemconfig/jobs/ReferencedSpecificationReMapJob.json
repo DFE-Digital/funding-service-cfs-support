@@ -1,0 +1,19 @@
+{
+  "id": "ReferencedSpecificationReMapJob",
+  "messageBusQueue": "referenced-specification-remap",
+  "messageBusTopic": "",
+  "supersedeExistingRunningJobOnEnqueue": false,
+  "requireSpecificationId": true,
+  "requireEntityId": false,
+  "requireMessageBody": false,
+  "requireMessageProperties": [
+    "specification-id",
+    "dataset-specification-relationship-id"
+  ],
+  "sessionMessageProperty": "specification-id",
+  "itemCountIsPercentage": false,
+  "timeout": "00:10:00",
+  "completionOutcomeTemplateSuccess": "",
+  "completionOutcomeTemplateFailure": "",
+  "copyOutcomeFromLogWhenSingleLogReported": false
+}

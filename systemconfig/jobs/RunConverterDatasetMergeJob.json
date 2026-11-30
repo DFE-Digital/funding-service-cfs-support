@@ -1,0 +1,18 @@
+{
+    "id": "RunConverterDatasetMergeJob",
+    "messageBusQueue": "datasets-converter-dataset-merge",
+    "messageBusTopic": "",
+    "supersedeExistingRunningJobOnEnqueue": false,
+    "requireSpecificationId": false,
+    "requireEntityId": false,
+    "requireMessageBody": true,
+    "requireMessageProperties": [
+        "dataset-relationship-id"
+    ],
+    "sessionMessageProperty": "dataset-relationship-id",
+    "itemCountIsPercentage": false,
+    "timeout": "01:00:00",
+    "completionOutcomeTemplateSuccess": "",
+    "completionOutcomeTemplateFailure": "",
+    "copyOutcomeFromLogWhenSingleLogReported": false
+}

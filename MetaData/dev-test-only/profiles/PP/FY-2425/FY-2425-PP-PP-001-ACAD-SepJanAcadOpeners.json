@@ -1,0 +1,79 @@
+{
+  "pattern": {
+    "profilePatternDisplayName": "Total pupil premium allocation - Sept to Jan Academy openers",
+    "profilePatternDescription": "Pupil premium for Academies and Free schools - September to January Academy openers",
+    "fundingPeriodId": "FY-2425",
+    "fundingStreamId": "PP",
+    "fundingLineId": "PP-001",
+    "profilePatternKey": "SeptJanAcadOpeners",
+    "fundingStreamPeriodStartDate": "2024-04-01T00:00:00",
+    "fundingStreamPeriodEndDate": "2025-04-30T23:59:59",
+    "roundingStrategy": "RoundDown",
+    "reProfilingConfiguration": {
+      "reProfilingEnabled": true,
+      "increasedAmountStrategyKey": "ReProfileDsgFundingLine",
+      "decreasedAmountStrategyKey": "ReProfileDsgFundingLine",
+      "sameAmountStrategyKey": "ReProfileFlatDistributionForRemainingPeriods",
+      "initialFundingStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "initialFundingStrategyWithCatchupKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "initialClosureFundingStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "converterFundingStrategyKey": "ReProfileFlatDistributionForRemainingPeriods"
+    },
+    "profilePattern": [
+      {
+        "periodType": "CalendarMonth",
+        "period": "July",
+        "periodStartDate": "2024-07-01T00:00:00",
+        "periodEndDate": "2024-07-14T23:59:59",
+        "periodYear": 2024,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2425",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "October",
+        "periodStartDate": "2024-10-01T00:00:00",
+        "periodEndDate": "2024-10-31T23:59:59",
+        "periodYear": 2024,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2425",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "January",
+        "periodStartDate": "2025-01-01T00:00:00",
+        "periodEndDate": "2025-01-31T23:59:59",
+        "periodYear": 2025,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2425",
+        "periodPatternPercentage": 0
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "April",
+        "periodStartDate": "2025-04-01T00:00:00",
+        "periodEndDate": "2025-04-30T23:59:59",
+        "periodYear": 2025,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2526",
+        "periodPatternPercentage": 100
+      }
+    ],
+    "profilePatternOpenDateConfiguration": [
+      {
+        "openDateStart": "2024-09-02T00:00:00",
+        "openDateEnd": "2025-01-01T23:59:59",
+        "providerType": "Academies",
+        "openReason" : ["Academy Converter","New Provision"]
+      },
+      {
+        "openDateStart": "2024-09-02T00:00:00",
+        "openDateEnd": "2025-01-01T23:59:59",
+        "providerType": "Free schools",
+        "openReason" : ["Academy Free School","Free Special School","New Provision"]
+      }
+    ]
+  }
+}

@@ -1,0 +1,733 @@
+description: Early Years Census Data Year 2
+fundingStreamId: DSG
+version: '1'
+tableDefinitions:
+- id: '0001550'
+  name: Early Years School Census Year 2
+  description: Early Years Census Data Year 2
+  fieldDefinitions:
+  - id: '0001553'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    description: UKPRN
+    type: Integer
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001554'
+    name: Nursery Universal Entitlement 2YO
+    identifierFieldType:
+    matchExpression: 
+    description: Schools Block Recoupment
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001555'
+    name: Nursery Universal Entitlement 3YO
+    identifierFieldType:
+    matchExpression: 
+    description: Nursery, universal entitlement for 3 year olds capped at 15 hours
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001556'
+    name: Nursery Universal Entitlement Rising 4
+    identifierFieldType:
+    matchExpression: 
+    description: Nursery, universal entitlement for rising 4 year olds capped at 15 hours
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001557'
+    name: Nursery Universal Entitlement 4YO
+    identifierFieldType:
+    matchExpression: 
+    description: Nursery, universal entitlement for 4 year olds capped at 15 hours
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch:
+  - id: '0001558'
+    name: Primary Universal Entitlement 2YO
+    identifierFieldType:
+    matchExpression: 
+    description: Primary, universal entitlement for 2 year olds capped at 15 hours
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001559'
+    name: Primary Universal Entitlement 3YO
+    identifierFieldType:
+    matchExpression: 
+    description: Primary, universal entitlement for 3 year olds capped at 15 hours
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001560'
+    name: Primary Universal Entitlement Rising 4
+    identifierFieldType:
+    matchExpression: 
+    description: Primary, universal entitlement for rising 4 year olds capped at 15 hours
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001561'
+    name: Primary Universal Entitlement 4YO
+    identifierFieldType:
+    matchExpression: 
+    description: Primary, universal entitlement for 4 year olds capped at 15 hours
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001562'
+    name: Secondary Universal Entitlement 2YO
+    identifierFieldType:
+    matchExpression: 
+    description: Secondary, universal entitlement for 2 year olds capped at 15 hours
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001563'
+    name: Secondary Universal Entitlement 3YO
+    identifierFieldType:
+    matchExpression: 
+    description: Secondary, universal entitlement for 3 year olds capped at 15 hours
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001564'
+    name: Secondary Universal Entitlement Rising 4
+    identifierFieldType:
+    matchExpression: 
+    description: Secondary, universal entitlement for rising 4 year olds capped at 15 hours
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001565'
+    name: Secondary Universal Entitlement 4YO
+    identifierFieldType:
+    matchExpression: 	
+    description: Secondary, universal entitlement for 4 year olds capped at 15 hours
+    type: Decimal
+    required: true 
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '0001566'
+    name: All Through Universal Entitlement 2YO
+    identifierFieldType:  
+    matchExpression: 
+    description: All Through, universal entitlement for 2 year olds capped at 15 hours
+    type: Decimal
+    required: true
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '0001567'
+    name: All Through Universal Entitlement 3YO
+    identifierFieldType:  
+    matchExpression: 
+    description: All Through, universal entitlement for 3 year olds capped at 15 hours
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001568'
+    name: All Through Universal Entitlement Rising 4
+    identifierFieldType:
+    matchExpression: 
+    description: All Through, universal entitlement for rising 4 year olds capped at 15 hours
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001569'
+    name: All Through Universal Entitlement 4YO
+    identifierFieldType:
+    matchExpression: 
+    description: All Through, universal entitlement for 4 year olds capped at 15 hours
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001570'
+    name: Academies Universal Entitlement 2YO
+    identifierFieldType:
+    matchExpression: 
+    description: Academies, universal entitlement for 2 year olds capped at 15 hours
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001571'
+    name: Academies Universal Entitlement 3YO
+    identifierFieldType:
+    matchExpression: 
+    description: Academies, universal entitlement for 3 year olds capped at 15 hours
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch:
+  - id: '0001572'
+    name: Academies Universal Entitlement Rising 4
+    identifierFieldType:
+    matchExpression: 
+    description: Academies, universal entitlement for rising 4 year olds capped at 15 hours
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001573'
+    name: Academies Universal Entitlement 4YO
+    identifierFieldType:
+    matchExpression: 
+    description: Academies, universal entitlement for 4 year olds capped at 15 hours capped at 15 hours
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001574'
+    name: Nursery Additional Hours 3YO
+    identifierFieldType:
+    matchExpression: 
+    description: Nursery, Additional Hours for 3 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001575'
+    name: Nursery Additional Hours Rising 4
+    identifierFieldType:
+    matchExpression: 
+    description: Nursery, Additional Hours for rising 4 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001576'
+    name: Nursery Additional Hours 4YO
+    identifierFieldType:
+    matchExpression: 
+    description: Nursery, Additional Hours for 4 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001577'
+    name: Primary Additional Hours 3YO
+    identifierFieldType:
+    matchExpression: 
+    description: Primary, Additional Hours for 3 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001578'
+    name: Primary Additional Hours Rising 4
+    identifierFieldType:
+    matchExpression: 
+    description: Primary, Additional Hours for rising 4 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001579'
+    name: Primary Additional Hours 4YO
+    identifierFieldType:
+    matchExpression: 	
+    description: Primary, Additional Hours for 4 year olds
+    type: Decimal
+    required: true 
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '0001580'
+    name: Secondary Additional Hours 3YO
+    identifierFieldType:  
+    matchExpression: 
+    description: Secondary, Additional Hours for 3 year olds
+    type: Decimal
+    required: true
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '0001581'
+    name: Secondary Additional Hours Rising 4
+    identifierFieldType: 
+    matchExpression: 
+    description: Secondary, Additional Hours for rising 4 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001582'
+    name: Secondary Additional Hours 4YO
+    identifierFieldType:
+    matchExpression: 
+    description: Secondary, Additional Hours for 4 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001583'
+    name: All Through Additional Hours 3YO
+    identifierFieldType:
+    matchExpression: 
+    description: All Through, Additional Hours for 3 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001584'
+    name: All Through Additional Hours Rising 4
+    identifierFieldType:
+    matchExpression: 
+    description: All Through, Additional Hours for rising 4 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001585'
+    name: All Through Additional Hours 4YO
+    identifierFieldType:
+    matchExpression: 
+    description: All Through, Additional Hours for 4 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch:
+  - id: '0001586'
+    name: Academies Additional Hours 3YO
+    identifierFieldType:
+    matchExpression: 
+    description: Academies, Additional Hours for 3 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001587'
+    name: Academies Additional Hours Rising 4
+    identifierFieldType:
+    matchExpression: 
+    description: Academies, Additional Hours for rising 4 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001588'
+    name: Academies Additional Hours 4YO
+    identifierFieldType:
+    matchExpression: 
+    description: Academies, Additional Hours for 4 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001589'
+    name: Nursery Universal Entitlement PP 3YO
+    identifierFieldType:
+    matchExpression: 
+    description: Nursery, Universal Entitlement Pupil Premium for 3 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001590'
+    name: Nursery Universal Entitlement PP Rising 4
+    identifierFieldType:
+    matchExpression: 
+    description: Nursery, Universal Entitlement Pupil Premium for rising 4 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001591'
+    name: Nursery Universal Entitlement PP 4YO
+    identifierFieldType:
+    matchExpression: 
+    description: Nursery, Universal Entitlement Pupil Premium for 4 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001592'
+    name: Primary Universal Entitlement PP 3YO
+    identifierFieldType:
+    matchExpression: 
+    description: Primary, Universal Entitlement Pupil Premium for 3 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch:
+  - id: '0001593'
+    name: Primary Universal Entitlement PP Rising 4
+    identifierFieldType:
+    matchExpression: 
+    description: Primary, Universal Entitlement Pupil Premium for rising 4 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001594'
+    name: Primary Universal Entitlement PP 4YO
+    identifierFieldType:
+    matchExpression: 
+    description: Primary, Universal Entitlement Pupil Premium for 4 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001595'
+    name: Secondary Universal Entitlement PP 3YO
+    identifierFieldType:
+    matchExpression: 	
+    description: Secondary, Universal Entitlement Pupil Premium for 3 year olds
+    type: Decimal
+    required: true 
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '0001596'
+    name: Secondary Universal Entitlement PP Rising 4
+    identifierFieldType:  
+    matchExpression: 
+    description: Secondary, Universal Entitlement Pupil Premium for rising 4 year olds
+    type: Decimal
+    required: true
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '0001597'
+    name: Secondary Universal Entitlement PP 4YO
+    identifierFieldType:  
+    matchExpression: 
+    description: Secondary, Universal Entitlement Pupil Premium for 4 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001598'
+    name: All Through Universal Entitlement PP 3YO
+    identifierFieldType:
+    matchExpression: 
+    description: All Through, Universal Entitlement Pupil Premium for 3 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001599'
+    name: All Through Universal Entitlement PP Rising 4
+    identifierFieldType:
+    matchExpression: 
+    description: All Through, Universal Entitlement Pupil Premium for rising 4 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001600'
+    name: All Through Universal Entitlement PP 4YO
+    identifierFieldType:
+    matchExpression: 
+    description: All Through, Universal Entitlement Pupil Premium for 4 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001601'
+    name: Special Schools Universal Entitlement PP 3YO
+    identifierFieldType:
+    matchExpression: 
+    description: Special Schools, Universal Entitlement Pupil Premium for 3 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch:
+  - id: '0001602'
+    name: Special Schools Universal Entitlement PP Rising 4
+    identifierFieldType:
+    matchExpression: 
+    description: Special Schools, Universal Entitlement Pupil Premium for rising 4 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001603'
+    name: Special Schools Universal Entitlement PP 4YO
+    identifierFieldType:
+    matchExpression: 
+    description: Special Schools, Universal Entitlement Pupil Premium for 4 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001604'
+    name: Main Academies Universal Entitlement PP 3YO
+    identifierFieldType:
+    matchExpression: 
+    description: Main Academies, Universal Entitlement Pupil Premium for 3 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001605'
+    name: Main Academies Universal Entitlement PP Rising 4
+    identifierFieldType:
+    matchExpression: 
+    description: Main Academies, Universal Entitlement Pupil Premium for rising 4 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001606'
+    name: Main Academies Universal Entitlement PP 4YO
+    identifierFieldType:
+    matchExpression: 
+    description: Main Academies, Universal Entitlement Pupil Premium for 4 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001607'
+    name: Nursery Additional Hours PP 3YO
+    identifierFieldType:
+    matchExpression: 
+    description: Nursery, Universal Entitlement Pupil Premium for 3 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001608'
+    name: Nursery Additional Hours PP Rising 4
+    identifierFieldType:
+    matchExpression: 
+    description: Nursery, Universal Entitlement Pupil Premium for rising 4 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001609'
+    name: Nursery Additional Hours PP 4YO
+    identifierFieldType:
+    matchExpression: 	
+    description: Nursery, Universal Entitlement Pupil Premium for 4 year olds
+    type: Decimal
+    required: true 
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '0001610'
+    name: Primary Additional Hours PP 3YO
+    identifierFieldType:  
+    matchExpression: 
+    description: Primary, Universal Entitlement Pupil Premium for 3 year olds
+    type: Decimal
+    required: true
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '0001611'
+    name: Primary Additional Hours PP Rising 4
+    identifierFieldType: 
+    matchExpression: 
+    description: Primary, Universal Entitlement Pupil Premium for rising 4 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001612'
+    name: Primary Additional Hours PP 4YO
+    identifierFieldType:
+    matchExpression: 
+    description: Primary, Universal Entitlement Pupil Premium for 4 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001613'
+    name: Secondary Additional Hours PP 3YO
+    identifierFieldType:
+    matchExpression: 
+    description: Secondary, Universal Entitlement Pupil Premium for 3 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001614'
+    name: Secondary Additional Hours PP Rising 4
+    identifierFieldType:
+    matchExpression: 
+    description: Secondary, Universal Entitlement Pupil Premium for rising 4 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001615'
+    name: Secondary Additional Hours PP 4YO
+    identifierFieldType:
+    matchExpression: 
+    description: Secondary, Universal Entitlement Pupil Premium for 4 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch:
+  - id: '0001616'
+    name: All Through Additional Hours PP 3YO
+    identifierFieldType:
+    matchExpression: 
+    description: All Through, Universal Entitlement Pupil Premium for 3 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001617'
+    name: All Through Additional Hours PP Rising 4
+    identifierFieldType:
+    matchExpression: 
+    description: All Through, Universal Entitlement Pupil Premium for rising 4 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001618'
+    name: All Through Additional Hours PP 4YO
+    identifierFieldType:
+    matchExpression: 
+    description: All Through, Universal Entitlement Pupil Premium for 4 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001619'
+    name: Special Schools Additional Hours PP 3YO
+    identifierFieldType:
+    matchExpression: 
+    description: Special Schools, Universal Entitlement Pupil Premium for 3 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001620'
+    name: Special Schools Additional Hours PP Rising 4
+    identifierFieldType:
+    matchExpression: 
+    description: Special Schools, Universal Entitlement Pupil Premium for rising 4 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001621'
+    name: Special Schools Additional Hours PP 4YO
+    identifierFieldType:
+    matchExpression: 
+    description: Special Schools, Universal Entitlement Pupil Premium for 4 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001622'
+    name: Main Academies Additional Hours PP 3YO
+    identifierFieldType:
+    matchExpression: 
+    description: Main Academies, Universal Entitlement Pupil Premium for 3 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch:
+  - id: '0001623'
+    name: Main Academies Additional Hours PP Rising 4
+    identifierFieldType:
+    matchExpression: 
+    description: Main Academies, Universal Entitlement Pupil Premium for rising 4 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001624'
+    name: Main Academies Additional Hours PP 4YO
+    identifierFieldType:
+    matchExpression: 
+    description: Main Academies, Universal Entitlement Pupil Premium for 4 year olds
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch:	
+id: '0001549'
+name: Early Years School Census Year 2
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: No

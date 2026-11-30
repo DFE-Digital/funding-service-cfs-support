@@ -1,0 +1,63 @@
+description: Funding Agreements data relating to the current academic year
+fundingStreamId: GAG
+version: '1'
+tableDefinitions:
+- id: '1781201'
+  name: Funding Agreements Current Year
+  description: Funding Agreements data relating to the current academic year
+  fieldDefinitions:
+  - id: '1781202'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Unique reference number
+  - id: '1781203'
+    name: Adjustments
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Current year adjustment to basis of funding
+  - id: '1781204'
+    name: Pre 16 Capacity
+    identifierFieldType: 
+    matchExpression: 
+    type: Integer
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment to the funding agreement pre 16 capacity
+  - id: '1781205'
+    name: Post 16 Capacity
+    identifierFieldType: 
+    matchExpression: 
+    type: Integer
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment to the funding agreement post 16 capacity
+  - id: '1781206'
+    name: FA Basis of Funding
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Basis of funding as shown in the ESFA funding agreement
+id: '1781200'
+name: Funding Agreements Current Year
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: Yes

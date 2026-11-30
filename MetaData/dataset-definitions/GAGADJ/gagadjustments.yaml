@@ -1,0 +1,51 @@
+description: GAG Adjustments
+fundingStreamId: GAGADJ
+tableDefinitions:
+- id: '1783401'
+  name: GAG Adj
+  description: GAG Adjustments
+  fieldDefinitions:
+  - id: '1783402'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '1783403'
+    name: GAG Adjustments
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: GAG Adjustments value
+  - id: '1783404'
+    name: GAG Advance and Abatements
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: GAG Advance and Abatements value
+  - id: '1783405'
+    name: LA transfer deficit
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: LA transfer deficit value
+id: '1783400'
+name: GAG Adj
+validateProviders: No
+validateProvidersByYearRange: 0

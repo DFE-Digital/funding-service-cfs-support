@@ -1,0 +1,144 @@
+{
+  "pattern": {
+    "profilePatternDisplayName": "NMF Pre-16 Funding (NMSS)",
+    "profilePatternDescription": "NMF Pre-16 Funding (NMSS)",
+    "fundingPeriodId": "AY-2728",
+    "fundingStreamId": "NMSS",
+    "fundingLineId": "NMSS-001",
+    "fundingStreamPeriodStartDate": "2027-08-01T00:00:00",
+    "fundingStreamPeriodEndDate": "2028-08-31T23:59:59",
+    "roundingStrategy": "MidpointTwoDecimalPlaces",
+    "profilePattern": [
+      {
+        "periodType": "CalendarMonth",
+        "period": "August",
+        "periodStartDate": "2027-08-01T00:00:00",
+        "periodEndDate": "2027-08-31T23:59:59",
+        "periodYear": 2027,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2728",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "September",
+        "periodStartDate": "2027-09-01T00:00:00",
+        "periodEndDate": "2027-09-30T23:59:59",
+        "periodYear": 2027,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2728",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "October",
+        "periodStartDate": "2027-10-01T00:00:00",
+        "periodEndDate": "2027-10-31T23:59:59",
+        "periodYear": 2027,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2728",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "November",
+        "periodStartDate": "2027-11-01T00:00:00",
+        "periodEndDate": "2027-11-30T23:59:59",
+        "periodYear": 2027,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2728",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "December",
+        "periodStartDate": "2027-12-01T00:00:00",
+        "periodEndDate": "2027-12-31T23:59:59",
+        "periodYear": 2027,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2728",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "January",
+        "periodStartDate": "2028-01-01T00:00:00",
+        "periodEndDate": "2028-01-31T23:59:59",
+        "periodYear": 2028,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2728",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "February",
+        "periodStartDate": "2028-02-01T00:00:00",
+        "periodEndDate": "2028-02-29T23:59:59",
+        "periodYear": 2028,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2728",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "March",
+        "periodStartDate": "2028-03-01T00:00:00",
+        "periodEndDate": "2028-03-31T23:59:59",
+        "periodYear": 2028,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2728",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "April",
+        "periodStartDate": "2028-04-01T00:00:00",
+        "periodEndDate": "2028-04-30T23:59:59",
+        "periodYear": 2028,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2728",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "May",
+        "periodStartDate": "2028-05-01T00:00:00",
+        "periodEndDate": "2028-05-31T23:59:59",
+        "periodYear": 2028,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2728",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "June",
+        "periodStartDate": "2028-06-01T00:00:00",
+        "periodEndDate": "2028-06-30T23:59:59",
+        "periodYear": 2028,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2728",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "July",
+        "periodStartDate": "2028-07-01T00:00:00",
+        "periodEndDate": "2028-07-31T23:59:59",
+        "periodYear": 2028,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2728",
+        "periodPatternPercentage": 8.33337
+      }
+    ],
+    "reProfilingConfiguration": {
+      "reProfilingEnabled": true,
+      "increasedAmountStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "decreasedAmountStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "sameAmountStrategyKey": "ReProfileFlatDistributionForRemainingPeriods",
+      "initialFundingStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "initialFundingStrategyWithCatchupKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "initialClosureFundingStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "converterFundingStrategyKey": "ReProfileFlatDistributionForRemainingPeriods"
+    }
+  }
+}

@@ -1,0 +1,443 @@
+description: Pupil characteristics data taken from the school census
+fundingStreamId: GAG
+version: '1'
+tableDefinitions:
+- id: '1781101'
+  name: Census Pupil Characteristics
+  description: Pupil characteristics data taken from the school census
+  fieldDefinitions:
+  - id: '1781102'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Unique reference number
+  - id: '1781103'
+    name: Phase
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Phase of education
+  - id: '1781104'
+    name: London Fringe
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: London Fringe uplift multiplier
+  - id: '1781105'
+    name: Number of Primary year groups for all schools
+    identifierFieldType: 
+    matchExpression: 
+    type: Integer
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Number of primary year groups present in the autumn Census
+  - id: '1781106'
+    name: Number of Secondary year groups for all schools
+    identifierFieldType: 
+    matchExpression: 
+    type: Integer
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Number of secondary year groups present in the autumn Census
+  - id: '1781107'
+    name: Number of KS3 year groups for all schools
+    identifierFieldType: 
+    matchExpression: 
+    type: Integer
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Number of Key Stage 3 year groups present in the autumn Census
+  - id: '1781108'
+    name: Number of KS4 year groups for all schools
+    identifierFieldType: 
+    matchExpression: 
+    type: Integer
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Number of Key Stage 4 year groups present in the autumn Census
+  - id: '1781109'
+    name: Primary FSM proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The proportion of primary school pupils recorded as eligible for free school meals based on the autumn census
+  - id: '1781110'
+    name: Primary Ever 6 proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The proportion of primary school pupils on roll in the Spring census that were recorded as eligible for free school meals in any census over the previous 6 years
+  - id: '1781111'
+    name: Secondary FSM proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The proportion of secondary school pupils recorded as eligible for free school meals on autumn census
+  - id: '1781112'
+    name: Secondary Ever 6 proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The proportion of secondary school pupils on roll in the Spring census that were recorded as eligible for free school meals in any census over the previous 6 years
+  - id: '1781113'
+    name: IDACI Primary proportion Band G
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The proportion of primary school pupils with an IDACI score of less than 0.2 on the Autumn census
+  - id: '1781114'
+    name: IDACI Primary proportion Band F
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The proportion of primary school pupils with an IDACI score between 0.2 and 0.25 on the Autumn census
+  - id: '1781115'
+    name: IDACI Primary proportion Band E
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The proportion of primary school pupils with an IDACI score between 0.25 and 0.3 on the Autumn census
+  - id: '1781116'
+    name: IDACI Primary proportion Band D
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The proportion of primary school pupils with an IDACI score between 0.3 and 0.35 on the Autumn census
+  - id: '1781117'
+    name: IDACI Primary proportion Band C
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The proportion of primary school pupils with an IDACI score between 0.35 and 0.4 on the Autumn census
+  - id: '1781118'
+    name: IDACI Primary proportion Band B
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The proportion of primary school pupils with an IDACI score between 0.4 and 0.5 on the Autumn census
+  - id: '1781119'
+    name: IDACI Primary proportion Band A
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The proportion of primary school pupils with an IDACI score between 0.5 and 1 on the Autumn census
+  - id: '1781120'
+    name: IDACI Secondary proportion Band G
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The proportion of secondary school pupils with an IDACI score of less than 0.2 on the Autumn census
+  - id: '1781121'
+    name: IDACI Secondary proportion Band F
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The proportion of secondary school pupils with an IDACI score between 0.2 and 0.25 on the Autumn census
+  - id: '1781122'
+    name: IDACI Secondary proportion Band E
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The proportion of secondary school pupils with an IDACI score between 0.25 and 0.3 on the Autumn census
+  - id: '1781123'
+    name: IDACI Secondary proportion Band D
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The proportion of secondary school pupils with an IDACI score between 0.3 and 0.35 on the Autumn census
+  - id: '1781124'
+    name: IDACI Secondary proportion Band C
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The proportion of secondary school pupils with an IDACI score between 0.35 and 0.4 on the Autumn census
+  - id: '1781125'
+    name: IDACI Secondary proportion Band B
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The proportion of secondary school pupils with an IDACI score between 0.4 and 0.5 on the Autumn census
+  - id: '1781126'
+    name: IDACI Secondary proportion Band A
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The proportion of secondary school pupils with an IDACI score between 0.5 and 1 on the Autumn census
+  - id: '1781127'
+    name: EAL 1 Primary proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The proportion of primary school pupils with english as an additional language recorded on the Autumn census as being in the school system for 1 year
+  - id: '1781128'
+    name: EAL 2 Primary proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The proportion of primary school pupils with english as an additional language recorded on the Autumn census as being in the school system for 2 years
+  - id: '1781129'
+    name: EAL 3 Primary proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The proportion of primary school pupils with english as an additional language recorded on the Autumn census as being in the school system for 3 years
+  - id: '1781130'
+    name: EAL 1 Secondary proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The proportion of secondary school pupils with english as an additional language recorded on the Autumn census as being in the school system for 1 year
+  - id: '1781131'
+    name: EAL 2 Secondary proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The proportion of secondary school pupils with english as an additional language recorded on the Autumn census as being in the school system for 2 years
+  - id: '1781132'
+    name: EAL 3 Secondary proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The proportion of secondary school pupils with english as an additional language recorded on the Autumn census as being in the school system for 3 years
+  - id: '1781133'
+    name: LAC X proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The proportion of children on roll in the Spring census who have been looked after for one day or more as at 31 March
+  - id: '1781134'
+    name: Low attainment Primary proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The proportion of pupils in years 1 to 6 on the Autumn school census who did not achieve a good level of development under the EYFSP
+  - id: '1781135'
+    name: Low attainment Secondary proportion Y7
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The proportion of pupils in year 7 on the Autumn census recorded as below the expected standard on their key stage 2 tests
+  - id: '1781136'
+    name: Low attainment Secondary proportion Y8
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The proportion of pupils in year 8 on the Autumn census recorded as below the expected standard based on their key stage 2 tests
+  - id: '1781137'
+    name: Low attainment Secondary proportion Y9
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The proportion of pupils in year 9 on the Autumn census recorded as below the expected standard on their key stage 2 tests
+  - id: '1781138'
+    name: Low attainment Secondary proportion Y10
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The proportion of pupils in year 10 on the Autumn census recorded as below the expected standard on their key stage 2 tests
+  - id: '1781139'
+    name: Low attainment Secondary proportion Y11
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The proportion of pupils in year 11 on the Autumn census recorded as below the expected standard on their key stage 2 tests
+  - id: '1781140'
+    name: Mobility Primary proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of primary pupils on roll whose first census entry at their current establishment was in the previous 3 academic years and whose first entry was not in an Autumn census
+  - id: '1781141'
+    name: Mobility Secondary proportion
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of secondary pupils on roll whose first census entry at their current establishment was in the previous 3 academic years and whose first entry was not in an Autumn census
+  - id: '1781142'
+    name: Primary sparsity average distance to 2nd school
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The average distance to a pupil's second nearest school for those pupils attending the primary establishment which is closest to them
+  - id: '1781143'
+    name: Secondary sparsity average distance to 2nd school
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The average distance to a pupil's second nearest school for those pupils attending the secondary establishment which is closest to them
+  - id: '1781144'
+    name: Prior Year ACA
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: The relevant year Area Cost Adjustment multiplier
+id: '1781100'
+name: Census Pupil Characteristics
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: Yes

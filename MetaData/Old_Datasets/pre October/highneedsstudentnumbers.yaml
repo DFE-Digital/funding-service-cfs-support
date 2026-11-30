@@ -1,0 +1,228 @@
+description: High Needs Student Numbers
+tableDefinitions:
+- id: '1100000'
+  name: High Needs
+  description: High Needs
+  fieldDefinitions:
+  - id: '1100001'
+    name: Rid
+    identifierFieldType: 
+    matchExpression: 
+    description: Rid is the unique reference from The Store
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1100002'
+    name: Parent Rid
+    identifierFieldType: 
+    matchExpression: 
+    description: The Rid of the parent provider (from The Store)
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1100003'
+    name: UPIN
+    identifierFieldType: UPIN
+    matchExpression: 
+    description: The UPIN identifier for the provider
+    type: String
+    required: true
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1100004'
+    name: Provider Name
+    identifierFieldType: 
+    matchExpression: 
+    description: The name of the provider
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1100005'
+    name: Provider Type
+    identifierFieldType: 
+    matchExpression: 
+    description: Describes the high level type of provider
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1100006'
+    name: Provider SubType
+    identifierFieldType: 
+    matchExpression: 
+    description: Describes the sub type of the provider
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1100007'
+    name: Date Opened
+    identifierFieldType: 
+    matchExpression: 
+    description: The date the provider opened or will open
+    type: DateTime
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1100008'
+    name: URN
+    identifierFieldType: 
+    matchExpression: 
+    description: The URN identifier for the provider
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1100009'
+    name: Establishment Number
+    identifierFieldType: 
+    matchExpression: 
+    description: The estblishment number for the provider
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1100010'
+    name: Local Authority
+    identifierFieldType: 
+    matchExpression: 
+    description: The local authority assosciated with the provider
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1100011'
+    name: High Needs Students 16-19
+    identifierFieldType: 
+    matchExpression: 
+    description: Current year high needs students aged 16-19
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1100012'
+    name: High Needs Students 19-24
+    identifierFieldType: 
+    matchExpression: 
+    description: Current year high needs students aged 19-24
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1100013'
+    name: R04 High Needs Students 16-19
+    identifierFieldType: 
+    matchExpression: 
+    description: Count of high needs students aged 16-19 from the ILR R04 collection
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1100014'
+    name: R04 High Needs Students 19-24
+    identifierFieldType: 
+    matchExpression: 
+    description: Count of high needs students aged 19-24 from the ILR R04 collection
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1100015'
+    name: R14 High Needs Students 16-19
+    identifierFieldType: 
+    matchExpression: 
+    description: Count of high needs students aged 16-19 from the ILR R14 collection
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1100016'
+    name: R14 High Needs Students 19-24
+    identifierFieldType: 
+    matchExpression: 
+    description: Count of high needs students aged 19-24 from the ILR R14 collection
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1100017'
+    name: Sp SSF High Needs
+    identifierFieldType: 
+    matchExpression: 
+    description: Description to be provided as part of the schema
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1100017'
+    name: SSF High Needs
+    identifierFieldType: 
+    matchExpression: 
+    description: Description to be provided as part of the schema
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1100018'
+    name: R46 High Needs Students 1619
+    identifierFieldType: 
+    matchExpression: 
+    description: Count of high needs students aged 16-19 from the ILR R46 collection
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1100019'
+    name: R46 High Needs Students 1924
+    identifierFieldType: 
+    matchExpression: 
+    description: Count of high needs students aged 16-19 from the ILR R46 collection
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1100020'
+    name: R06 High Needs Students
+    identifierFieldType: 
+    matchExpression: 
+    description: Description to be provided as part of the schema
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1100021'
+    name: Place Value
+    identifierFieldType: 
+    matchExpression: 
+    description: Description to be provided as part of the schema
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+id: '1000000'
+name: High Needs Student Numbers

@@ -1,0 +1,113 @@
+description: This dataset covers the variables and funding flags for adult funded providers
+fundingStreamId: ASF
+version: '1'
+tableDefinitions:
+- id: '1880001'
+  name: Provider funding data
+  description: This dataset covers the variables and funding flags for adult funded providers
+  fieldDefinitions:
+  - id: '1880002'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Data from providers in scope
+  - id: '1880003'
+    name: UKPRN (merger)
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Data from providers in scope, may not be required as predecessor in provider table
+  - id: '1880004'
+    name: Flag Mergers 1 continuing, 2 terminating
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: May not be needed as mergers managed in provider level data
+  - id: '1880005'
+    name: Allocation type
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Grant or Contract For Services From providers in scope.
+  - id: '1880006'
+    name: ASF Grant Contract Status
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1880007'
+    name: ASF CFS Contract Status
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1880008'
+    name: Loans Contract Status
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1880009'
+    name: Apps Contract Status
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1880010'
+    name: Track record flag
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfBoolean
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1880011'
+    name: Exceptions flag
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfBoolean
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+id: '1880000'
+name: Provider funding data
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: No

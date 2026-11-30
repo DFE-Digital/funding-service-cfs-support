@@ -1,0 +1,148 @@
+description: Census student data 
+tableDefinitions:
+- id: '1218000'
+  name: Census student data 
+  description: Census student data 
+  fieldDefinitions:
+  - id: '1218001'
+    name: UPIN    
+    identifierFieldType: UPIN    
+    matchExpression: 
+    description: UPIN    
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1218002'
+    name: Provider Name
+    identifierFieldType:  
+    matchExpression: 
+    description: Name of the provider
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '1218003'
+    name: Provider Type
+    identifierFieldType:  
+    matchExpression: 
+    description: Provider Type
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '1218004'
+    name: Provider Subtype
+    identifierFieldType:  
+    matchExpression: 
+    description: Provider Subtype
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1218005'
+    name: Establishment Number
+    identifierFieldType:  
+    matchExpression: 
+    description: Establishment Number
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1218006'
+    name: Local Authority
+    identifierFieldType:  
+    matchExpression: 
+    description: Local Authority
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+  - id: '1218007'
+    name: 1617 S05 Band 1 Total
+    identifierFieldType: 
+    matchExpression: 
+    description: 1617 S05 Band 1 Total
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1218008'
+    name: 1617 S05 Band 2 Total
+    identifierFieldType:  
+    matchExpression: 
+    description: 1617 S05 Band 2 Total
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1218009'
+    name: 1617 S05 Band 3 Total
+    identifierFieldType:  
+    matchExpression: 
+    description: 1617 S05 Band 3 Total
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1218010'
+    name: 1617 S05 Band 4a Total
+    identifierFieldType:  
+    matchExpression: 
+    description: 1617 S05 Band 4a Total
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1218011'
+    name: 1617 S05 Band 4b Total
+    identifierFieldType:  
+    matchExpression: 
+    description: 1617 S05 Band 4b Total
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:  
+  - id: '1218012'
+    name: 1617 S05 Band 5 Total
+    identifierFieldType: 
+    matchExpression: 
+    description: 1617 S05 Band 5 Total
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1218013'
+    name: 1617 S05 Band 1 FTEs
+    identifierFieldType:  
+    matchExpression: 
+    description: 1617 S05 Band 1 FTEs
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1218014'
+    name: 1718 S02 TOTAL students for lagged
+    identifierFieldType:  
+    matchExpression: 
+    description: 1718 S02 TOTAL students for lagged
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:                                                                                    
+id: '1217999'
+name: Census student data

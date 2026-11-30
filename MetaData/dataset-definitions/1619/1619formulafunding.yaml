@@ -1,0 +1,233 @@
+description: This dataset covers all non programme funding formula data
+fundingStreamId: 1619
+version: '1'
+tableDefinitions:
+- id: '1780401'
+  name: 16-19 Formula Funding
+  description: This dataset covers all non programme funding formula data
+  fieldDefinitions:
+  - id: '1780402'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '1780403'
+    name: UPIN
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '1780404'
+    name: Bursary Lump Sum
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Funding amount which applies to institutions that are in receipt of ESF NEET funding or not in receipt of programme funding but potentially have eligible 16 to 19 students.
+  - id: '1780405'
+    name: Bursary Lump Sum Reason
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1780406'
+    name: Residential Bursary Funding
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Funding amount to help institutions contribute to the costs of accommodation for students they assess as facing financial barriers to accessing their specialist provision.
+  - id: '1780407'
+    name: Residential Student Support 
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Funding amount to help with the costs of accommodation for students who need to move away from home to study because the same or similar substantial Level 2 or Level 3 qualification within their study programme is not available locally.
+  - id: '1780408'
+    name: Bursary reduction for Free Meals
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Adjustment to the discretionary bursary allocation to take account of double funding where a provider is also in receipt of additional funding to support the cost of free meals for students.
+  - id: '1780409'
+    name: Comment Learner Support
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1780410'
+    name: Unspent Bursary Recovery
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Bursary funding cannot be carried forward for more than one year. We will recover the unspent funds.
+  - id: '1780411'
+    name: Comment Unspent Bursary Recovery
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1780412'
+    name: Free Meals Lump Sum
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Funding amount which applies to institutions that are in receipt of ESF NEET funding with eligible 16 to 19 students.
+  - id: '1780413'
+    name: Free Meals Lump Sum Reason
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1780414'
+    name: Captia 16-19 Teachers Pension Scheme
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Capita data used to calculate the 16-19 teachers pension scheme
+  - id: '1780415'
+    name: Bursary Baseline
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Bursary baseline data based on 19/20.
+  - id: '1780416'
+    name: Offset HVC programme funding
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: HVC funding to offset against 21/22 funding
+  - id: '1780417'
+    name: 16-19 Tuition Fund
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Funding to mitigate the disruption to learning arising from coronavirus (COVID-19) where a provider has opted in
+  - id: '1780418'
+    name: Unspent 16-19 Tuition Fund Recovery
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider notifies ESFA of unspent funds at the end of the academic year
+  - id: '1780421'
+    name: Actual RSS Expenditure Current AY
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation for RSS.
+  - id: '1780422'
+    name: Total RBF Spent On Accommodation Support
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation for RBF.
+  - id: '1780423'
+    name: Total RBF Spent On Travel Costs To And From Off Site Accommodation
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation for RBF.
+  - id: '1780424'
+    name: Total RBF Spent On Administration
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation for RBF.
+  - id: '1780425'
+    name: RBF Approval For Growth
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reconciliation for RBF.
+id: '1780400'
+name: 16-19 Formula Funding
+validateProviders: Yes
+validateProvidersByYearRange: 2
+converterEligible: Yes

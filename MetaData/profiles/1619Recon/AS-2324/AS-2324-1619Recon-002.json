@@ -1,0 +1,25 @@
+{
+	"pattern": {
+		"profilePatternDisplayName": "1619 Reconcilliation RBF Recon",
+		"profilePatternDescription": "1619 Reconcilliation RBF Recon",
+		"fundingPeriodId": "AS-2324",
+		"fundingStreamId": "1619Recon",
+		"fundingLineId": "1619Recon-002",
+		"profilePatternKey": null,
+		"fundingStreamPeriodStartDate": "2023-08-01T00:00:00",
+		"fundingStreamPeriodEndDate": "2024-08-31T23:59:59",
+		"roundingStrategy": "RoundDown",
+		"profilePattern": [
+			{
+				"periodType": "CalendarMonth",
+				"period": "September",
+				"periodStartDate": "2023-09-01T00:00:00",
+				"periodEndDate": "2023-09-30T23:59:59",
+				"periodYear": 2023,
+				"occurrence": 1,
+				"distributionPeriod": "FY-2324",
+				"periodPatternPercentage": 100
+			}
+		]
+	}
+}

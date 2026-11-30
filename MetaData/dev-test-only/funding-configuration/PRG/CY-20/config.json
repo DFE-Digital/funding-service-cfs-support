@@ -1,0 +1,39 @@
+{
+  "approvalMode": "Batches",
+  "paymentOrganisationSource": "PaymentOrganisationFields",
+  "providerSource": "FDZ",
+  "variations": [
+    {
+      "name": "ProviderMetadata",
+      "order": 0
+    },
+    {
+      "name": "Closure",
+      "order": 1
+    },
+    {
+      "name": "ClosureWithSuccessor",
+      "order": 2
+    },
+    {
+      "name": "DsgTotalAllocationChange",
+      "order": 3
+    },
+    {
+      "name": "FundingUpdated",
+      "order": 4
+    },
+    {
+      "name": "ProfilingUpdated",
+      "order": 5
+    },
+    {
+      "name": "PupilNumberSuccessor",
+      "order": 6
+    }
+  ],
+  "defaultTemplateVersion": null,
+  "enableUserEditableCustomProfiles": true,
+  "enableUserEditableRuleBasedProfiles": true,
+  "enableCarryForward": false
+}

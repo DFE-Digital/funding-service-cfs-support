@@ -1,0 +1,153 @@
+description: Further data to support additional calcs for Adult Skills Fund funding lines including Tailored learning and Rate Changes.
+fundingStreamId: ASF
+version: '1'
+tableDefinitions:
+- id: '1880101'
+  name: Additional Allocations Data
+  description: Further data to support additional calcs for Adult Skills Fund funding lines including Tailored learning and Rate Changes.
+  fieldDefinitions:
+  - id: '1880102'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '1880103'
+    name: FF nonreg inc lng supp Cur Yr minus2
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Tailored Learning Data
+  - id: '1880104'
+    name: CL allocation Cur Yr minus2
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: May not be needed as mergers managed in provider level data
+  - id: '1880105'
+    name: lnr supp and exc lng supp Cur Yr minus2
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Tailored Learning Data
+  - id: '1880106'
+    name: Total Cur Yr minus2
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Tailored Learning Data
+  - id: '1880107'
+    name: FF nonreg inc lng supp Cur Yr minus1
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Tailored Learning Data
+  - id: '1880108'
+    name: CL allocation Cur Yr minus1
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Tailored Learning Data
+  - id: '1880109'
+    name: Lnr supp element for non reg
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Tailored Learning Data
+  - id: '1880110'
+    name: EAS Exc Lng supp Cur Yr minus1
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Tailored Learning Data
+  - id: '1880111'
+    name: Total Cur yr minus1
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Tailored Learning Data
+  - id: '1880112'
+    name: Sum of nonreg and support
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Tailored Learning Data
+  - id: '1880113'
+    name: Which year is higher?
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Tailored Learning Data
+  - id: '1880114'
+    name: Rate Change Impact ASF
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate change impact data
+  - id: '1880115'
+    name: Rate Change Impact FCFJ
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate change impact data
+id: '1880100'
+name: Additional Allocations Data
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: No

@@ -1,0 +1,83 @@
+description: Number of high needs places agreed with the local authority
+fundingStreamId: GAG
+version: '1'
+tableDefinitions:
+- id: '1781401'
+  name: High Needs Number Counts
+  description: Number of high needs places agreed with the local authority
+  fieldDefinitions:
+  - id: '1781402'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Unique reference number
+  - id: '1781403'
+    name: Total Pre-16 HN places
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Number of pre 16 high needs places
+  - id: '1781404'
+    name: Total Pre-16 AP places
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Number of pre 16 alternative provision places
+  - id: '1781405'
+    name: Hospital Provision funding
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Amount of funding for hospital provision
+  - id: '1781406'
+    name: Hospital Provision places
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Number of places for hospital provision
+  - id: '1781407'
+    name: High Needs Funding
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Field used to identify providers with high needs funding for allocations QA exercise.
+  - id: '1781408'
+    name: High Needs GAG Hold
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Field to identify which providers can be released for allocations
+id: '1781400'
+name: High Needs Number Counts
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: Yes

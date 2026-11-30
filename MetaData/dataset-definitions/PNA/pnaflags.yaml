@@ -1,0 +1,133 @@
+description: Flags are used in order to inform the system what the PNA calculation should and should not include. It also informs the system what should be pushed through to Business Central.
+fundingStreamId: PNA
+version: '1'
+tableDefinitions:
+- id: '1784501'
+  name: PNA Flags
+  description: Flags are used in order to inform the system what the PNA calculation should and should not include. It also informs the system what should be pushed through to Business Central.
+  fieldDefinitions:
+  - id: '1784502'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1784503'
+    name: LAESTAB
+    identifierFieldType:
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1784504'
+    name: Provider Name
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1784505'
+    name: Academy in scope for PNA
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfBoolean
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: To identify whether academy is in scope for PNA
+  - id: '1784506'
+    name: Census to be used
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: To identify which census data is to be used. Oct is standard. Jan and May are only used in exceptional cases
+  - id: '1784507'
+    name: Guaranteed numbers to be used
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfBoolean
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: This shows whether a Local Authority has guaranteed pupil numbers
+  - id: '1784508'
+    name: Basic Growth Funding paid by LA
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfBoolean
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: This confirms whether a Local Authority has provided basic need growth funding to an academy
+  - id: '1784509'
+    name: Adjustment to be applied
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfBoolean
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: If 'Yes' the adjustment will be pushed through to Business Central for payment/recovery. Only for academies in scope for the current academic year PNA.
+  - id: '1784510'
+    name: Positive PNA to be applied
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfBoolean
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: If 'Yes' the adjustment will be pushed through to Business Central for payment/recovery. Only for academies in scope for the current academic year PNA.
+  - id: '1784511'
+    name: Adjustment profile
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: How the negative adjustment is to be recovered i.e. CAT A; CAT B; Other
+  - id: '1784512'
+    name: Adjustment profile comments
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Open field for comments
+  - id: '1784513'
+    name: Historic PNA Recovery to be applied
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfBoolean
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Where PNA relates to historic PNA but is not in scope for the current years PNA. This will push the amount through to Business Central for recovery.
+id: '1784500'
+name: PNA Flags
+validateProviders: Yes
+validateProvidersByYearRange: 2
+converterEligible: No

@@ -1,0 +1,123 @@
+description: Further data to support additional calcs for Adult.
+fundingStreamId: ALL
+version: '1'
+tableDefinitions:
+- id: '3760101'
+  name: ALL Data for Merger
+  description: Further data to support additional calcs for Adult Skills.
+  fieldDefinitions:
+  - id: '3760102'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '3760103'
+    name: Provider Name
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3760104'
+    name: Trust UKPRN
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3760105'
+    name: EffectiveDate
+    identifierFieldType: 
+    matchExpression: 
+    type: DateTime
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: EffectiveDate for All
+  - id: '3760106'
+    name: Trust Name
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3760107'
+    name: New UKPRN
+    identifierFieldType:
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3760108'
+    name: Reason
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3760109'
+    name: Notes
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3760110'
+    name: SourceFile
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3760111'
+    name: CreatedBy
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+  - id: '3760112'
+    name: CreatedDate
+    identifierFieldType: 
+    matchExpression: 
+    type: DateTime
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description:
+id: '3760100'
+name: ALL Data for Merger
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: No

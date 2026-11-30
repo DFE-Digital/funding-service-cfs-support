@@ -1,0 +1,32 @@
+{
+  "pattern": {
+    "profilePatternDisplayName": "National Pattern",
+    "fundingPeriodId": "AY-2",
+    "fundingStreamId": "PSG",
+    "fundingLineId": "TotalAllocation",
+    "fundingStreamPeriodStartDate": "2020-09-01T00:00:00",
+    "fundingStreamPeriodEndDate": "2021-08-31T23:59:59",
+    "profilePattern": [
+      {
+        "periodType": "CalendarMonth",
+        "period": "October",
+        "periodStartDate": "2020-09-01T00:00:00",
+        "periodEndDate": "2021-03-31T23:59:59",
+        "periodYear": 2020,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2021",
+        "periodPatternPercentage": 58.3333333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "April",
+        "periodStartDate": "2021-04-01T00:00:00",
+        "periodEndDate": "2021-08-31T23:59:59",
+        "periodYear": 2021,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2122",
+        "periodPatternPercentage": 41.6666667
+      }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+name: $(rev:.r)
+
+pool:
+  vmImage: ubuntu-latest
+
+trigger:
+  batch: true
+  branches:
+    include:
+      - master
+      - providers
+      - fdps
+      - releases/*
+  paths:
+    include:
+      - /MetaData
+
+variables:
+- name: BuildConfiguration
+  value: 'release'
+- name: BuildPlatform 
+  value: 'any cpu'
+ 
+steps:
+- task: PublishBuildArtifacts@1
+  displayName: 'Publish Metadata Artifact'
+  inputs:
+    PathtoPublish: MetaData
+    ArtifactName: metadata
+
+- task: CopyFiles@2
+  displayName: 'Copy Files to: $(Build.ArtifactStagingDirectory)/Scripts'
+  inputs:
+    SourceFolder: '$(System.DefaultWorkingDirectory)'
+    Contents: |
+     deployMetadata.ps1
+     deploy-funding-templates.ps1
+     deploy-funding-dates.ps1
+    TargetFolder: '$(Build.ArtifactStagingDirectory)/Scripts'
+
+- task: PublishBuildArtifacts@1
+  displayName: 'Publish Artifact: scripts'
+  inputs:
+    PathtoPublish: '$(Build.ArtifactStagingDirectory)/Scripts'
+    ArtifactName: scripts
+
+- task: PublishBuildArtifacts@1
+  displayName: 'Publish Artifact: FundingConfig script'
+  inputs:
+    PathtoPublish: 'deploy-funding-configs.ps1'
+    ArtifactName: 'scripts-fundingconfiguration'
+  condition: and(succeeded(), ne(variables['Build.Reason'], 'PullRequest'))
+
+- task: PublishBuildArtifacts@1
+  displayName: 'Publish Artifact: FundingConfig script FDPS'
+  inputs:
+    PathtoPublish: 'deploy-funding-configs.ps1'
+    ArtifactName: 'scripts-fundingconfiguration'
+  condition: and(succeeded(), eq(variables['Build.SourceBranch'], 'refs/heads/fdps'))
+
+- task: PublishBuildArtifacts@1
+  displayName: 'Publish Artifact: Deploy Metadata - Azure AD Auth'
+  inputs:
+    PathtoPublish: deployMetadataAzureAd.ps1
+    ArtifactName: 'scripts-deployMetadataAd'
+  condition: and(succeeded(), ne(variables['Build.Reason'], 'PullRequest'))
+
+- task: PublishBuildArtifacts@1
+  displayName: 'Publish Artifact: Deploy Metadata - Azure AD Auth FDPS'
+  inputs:
+    PathtoPublish: deployMetadataAzureAd.ps1
+    ArtifactName: 'scripts-deployMetadataAd'
+  condition: and(succeeded(), eq(variables['Build.SourceBranch'], 'refs/heads/fdps'))  

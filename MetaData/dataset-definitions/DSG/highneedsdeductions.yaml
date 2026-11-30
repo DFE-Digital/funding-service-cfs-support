@@ -1,0 +1,513 @@
+description: Places used in High Needs Deductions
+fundingStreamId: DSG
+version: '1'
+tableDefinitions:
+- id: '0001500'
+  name: High Needs Deductions
+  description: Places used in High Needs Deductions
+  fieldDefinitions:
+  - id: '0001501'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 	
+    description: UKPRN
+    type: Integer
+    required: true 
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '0001502'
+    name: Mainstream Academies Pre 16 SEN Places 6k Year 1
+    identifierFieldType:  
+    matchExpression: 
+    description: Mainstream Academies Pre 16 SEN Places 6k Year 1
+    type: Decimal
+    required: true
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '0001503'
+    name: Mainstream Academies Pre 16 SEN Places 6k Year 2
+    identifierFieldType:  
+    matchExpression: 
+    description: Mainstream Academies Pre 16 SEN Places 6k Year 2
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001504'
+    name: Mainstream Academies Pre 16 SEN 6k Deduction
+    identifierFieldType:
+    matchExpression: 
+    description: Mainstream Academies Pre 16 SEN 6k Deduction
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001505'
+    name: Mainstream Academies Pre 16 SEN Places 10k Year 1
+    identifierFieldType:
+    matchExpression: 
+    description: Mainstream Academies Pre 16 SEN Places 10k Year 1
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001506'
+    name: Mainstream Academies Pre 16 SEN Places 10k Year 2
+    identifierFieldType:
+    matchExpression: 
+    description: Mainstream Academies Pre 16 SEN Places 10k Year 2
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001507'
+    name: Mainstream Academies Pre 16 SEN 10k Deduction
+    identifierFieldType:
+    matchExpression: 
+    description: Mainstream Academies Pre 16 SEN 10k Deduction
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch:
+  - id: '0001508'
+    name: Mainstream Academies Post 16 SEN Places Year 1
+    identifierFieldType:
+    matchExpression: 
+    description: Mainstream Academies Post 16 SEN Places Year 1
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001509'
+    name: Mainstream Academies Post 16 SEN Places Year 2
+    identifierFieldType:
+    matchExpression: 
+    description: Mainstream Academies Post 16 SEN Places Year 2
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001510'
+    name: Mainstream Academies Post 16 SEN Deduction
+    identifierFieldType:
+    matchExpression: 
+    description: Mainstream Academies Post 16 SEN Deduction
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001511'
+    name: Mainstream Academies Pre 16 AP Places Year 1
+    identifierFieldType:
+    matchExpression: 
+    description: Mainstream Academies Pre 16 AP Places Year 1
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001512'
+    name: Mainstream Academies Pre 16 AP Places Year 2
+    identifierFieldType:
+    matchExpression: 
+    description: Mainstream Academies Pre 16 AP Places Year 2
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001513'
+    name: Mainstream Academies Pre 16 AP Deduction
+    identifierFieldType:
+    matchExpression: 
+    description: Mainstream Academies Pre 16 AP Deduction
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001514'
+    name: Special Academies Pre 16 SEN Places Year 1
+    identifierFieldType:
+    matchExpression: 
+    description: Special Academies Pre 16 SEN Places Year 1
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001515'
+    name: Special Academies Pre 16 SEN Places Year 2
+    identifierFieldType:
+    matchExpression: 
+    description: Special Academies Pre 16 SEN Places Year 2
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001516'
+    name: Special Academies Pre 16 SEN Deduction
+    identifierFieldType:
+    matchExpression: 
+    description: Special Academies Pre 16 SEN Deduction
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001517'
+    name: Special Academies Post 16 SEN Places Year 1
+    identifierFieldType:
+    matchExpression: 
+    description: Special Academies Post 16 SEN Places Year 1
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch:
+  - id: '0001518'
+    name: Special Academies Post 16 SEN Places Year 2
+    identifierFieldType:
+    matchExpression: 
+    description: Special Academies Post 16 SEN Places Year 2
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001519'
+    name: Special Academies Post 16 SEN Deduction
+    identifierFieldType:
+    matchExpression: 
+    description: Special Academies Post 16 SEN Deduction
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001520'
+    name: Special Academies Pre 16 AP Places Year 1
+    identifierFieldType:
+    matchExpression: 
+    description: Special Academies Pre 16 AP Places Year 1
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001521'
+    name: Special Academies Pre 16 AP Places Year 2
+    identifierFieldType:
+    matchExpression: 
+    description: Special Academies Pre 16 AP Places Year 2
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001522'
+    name: Special Academies Pre 16 AP Deduction
+    identifierFieldType:
+    matchExpression: 
+    description: Special Academies Pre 16 AP Deduction
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001523'
+    name: Special Free Schools Pre 16 SEN Places Year 1
+    identifierFieldType:
+    matchExpression: 
+    description: Special Free Schools Pre 16 SEN Places Year 1
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001524'
+    name: Special Free Schools Pre 16 SEN Places Year 2
+    identifierFieldType:
+    matchExpression: 
+    description: Special Free Schools Pre 16 SEN Places Year 2
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch:
+  - id: '0001525'
+    name: Special Free Schools Pre 16 SEN Deduction
+    identifierFieldType:
+    matchExpression: 
+    description: Special Free Schools Pre 16 SEN Deduction
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001526'
+    name: Special Free Schools Post 16 SEN Places Year 1
+    identifierFieldType:
+    matchExpression: 
+    description: Special Free Schools Post 16 SEN Places Year 1
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001527'
+    name: Special Free Schools Post 16 SEN Places Year 2
+    identifierFieldType:
+    matchExpression: 
+    description: Special Free Schools Post 16 SEN Places Year 2
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch:
+  - id: '0001528'
+    name: Special Free Schools Post 16 SEN Deduction
+    identifierFieldType:
+    matchExpression: 
+    description: Special Free Schools Post 16 SEN Deduction
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001529'
+    name: Special Free Schools Pre 16 AP Places Year 1
+    identifierFieldType:
+    matchExpression: 
+    description: Special Free Schools Pre 16 AP Places Year 1
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001530'
+    name: Special Free Schools Pre 16 AP Places Year 2
+    identifierFieldType:
+    matchExpression: 
+    description: Special Free Schools Pre 16 AP Places Year 2
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001531'
+    name: Special Free Schools Pre 16 AP Deduction
+    identifierFieldType:
+    matchExpression: 
+    description: Special Free Schools Pre 16 AP Deduction
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001532'
+    name: AP Academies and Free Schools Pre 16 SEN Places Year 1
+    identifierFieldType:
+    matchExpression: 
+    description: AP Academies and Free Schools Pre 16 SEN Places Year 1
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001533'
+    name: AP Academies and Free Schools Pre 16 SEN Places Year 2
+    identifierFieldType:
+    matchExpression: 
+    description: AP Academies and Free Schools Pre 16 SEN Places Year 2
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001534'
+    name: AP Academies and Free Schools Pre 16 SEN Deduction
+    identifierFieldType:
+    matchExpression: 
+    description: AP Academies and Free Schools Pre 16 SEN Deduction
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001548'
+    name: AP Academies and Free Schools Post 16 SEN Places Year 1
+    identifierFieldType:
+    matchExpression: 
+    description: AP Academies and Free Schools Post 16 SEN Places Year 1
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001549'
+    name: AP Academies and Free Schools Post 16 SEN Places Year 2
+    identifierFieldType:
+    matchExpression: 
+    description: AP Academies and Free Schools Post 16 SEN Places Year 2
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001550'
+    name: AP Academies and Free Schools Post 16 SEN Deduction
+    identifierFieldType:
+    matchExpression: 
+    description: AP Academies and Free Schools Post 16 SEN Deduction
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001535'
+    name: AP Academies and Free Schools Pre 16 AP Places Year 1
+    identifierFieldType:
+    matchExpression: 
+    description: SAP Academies and Free Schools Pre 16 AP Places Year 1
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001536'
+    name: AP Academies and Free Schools Pre 16 AP Places Year 2
+    identifierFieldType:
+    matchExpression: 
+    description: AP Academies and Free Schools Pre 16 AP Places Year 2
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001537'
+    name: AP Academies and Free Schools Pre 16 AP Deduction
+    identifierFieldType:
+    matchExpression: 
+    description: AP Academies and Free Schools Pre 16 AP Deduction
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch:
+  - id: '0001538'
+    name: Hospital Academies Funding Year 1
+    identifierFieldType:
+    matchExpression: 
+    description: Hospital Academies Funding Year 1
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001539'
+    name: Hospital Academies Funding Year 2
+    identifierFieldType:
+    matchExpression: 
+    description: Hospital Academies Funding Year 2
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001540'
+    name: Hospital Academies Deduction
+    identifierFieldType:
+    matchExpression: 
+    description: Hospital Academies Deduction
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001541'
+    name: 16-19 Academies and Free Schools Post 16 SEN Places Year 1
+    identifierFieldType:
+    matchExpression: 
+    description: 16-19 Academies and Free Schools Post 16 SEN Places Year 1
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001542'
+    name: 16-19 Academies and Free Schools Post 16 SEN Places Year 2
+    identifierFieldType:
+    matchExpression: 
+    description: 16-19 Academies and Free Schools Post 16 SEN Places Year 2
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001543'
+    name: 16-19 Academies and Free Schools Post 16 SEN Deduction
+    identifierFieldType:
+    matchExpression: 
+    description: 16-19 Academies and Free Schools Post 16 SEN Deduction
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001544'
+    name: FE and ILP Places Year 1
+    identifierFieldType:
+    matchExpression: 
+    description: FE and ILP Places Year 1
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch:
+  - id: '0001545'
+    name: FE and ILP Places Year 2
+    identifierFieldType:
+    matchExpression: 
+    description: FE and ILP Places Year 2
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch:
+  - id: '0001546'
+    name: FE and ILP Deduction
+    identifierFieldType:
+    matchExpression: 
+    description: FE and ILP Deduction
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch:
+  - id: '0001547'
+    name: Total High Needs Deduction
+    identifierFieldType:
+    matchExpression: 
+    description: Total High Needs Deduction
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch:
+id: '0001499'
+name: High Needs Deductions
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: No

@@ -1,0 +1,63 @@
+academicYear:
+  id: 1718
+  name: 1718
+fundingStream:
+  id: YPLRD
+  name: Academies 16-18
+description: TODO - add description for YP 201718 Academies 16-18
+policies:
+- description: TODO - add description for ACAD Programme Funding
+  calculations:
+  - description: TODO - add description for F4_1b Programme Funding ACAD
+    allocationLine:
+      id: YPD13
+      name: Academies Total Programme funding
+    name: F4_1b Programme Funding ACAD
+  subPolicies: &o0 []
+  name: ACAD Programme Funding
+- description: TODO - add description for ACAD High Needs
+  calculations:
+  - description: TODO - add description for F4_2a High Needs ACAD
+    allocationLine:
+      id: YPD15
+      name: Academies High Needs Element 2
+    name: F4_2a High Needs ACAD
+  subPolicies: *o0
+  name: ACAD High Needs
+- description: TODO - add description for ACAD Learner Support
+  calculations:
+  - description: TODO - add description for F4_3b Bursary Fund ACAD
+    allocationLine:
+      id: YPD12
+      name: Academies Bursary Funding
+    name: F4_3b Bursary Fund ACAD
+  subPolicies: *o0
+  name: ACAD Learner Support
+- description: TODO - add description for ACAD Free Meals Funding
+  calculations:
+  - description: TODO - add description for F4_3f Free Meals Funding ACAD
+    allocationLine:
+      id: YPD16
+      name: Academies Free Meals
+    name: F4_3f Free Meals Funding ACAD
+  subPolicies: *o0
+  name: ACAD Free Meals Funding
+- description: TODO - add description for FPF ACAD
+  calculations:
+  - description: TODO - add description for F4_5b Formula Protection Funding ACAD
+    allocationLine:
+      id: YPD14
+      name: Academies Formula Protection Funding
+    name: F4_5b Formula Protection Funding ACAD
+  subPolicies: *o0
+  name: FPF ACAD
+- description: TODO - add description for S02 1617 ACAD
+  calculations:
+  - description: TODO - add description for V2_8f 1617 S02 inc academies on estimates ACAD
+    allocationLine:
+      id: YPD13
+      name: Academies Total Programme funding
+    name: V2_8f 1617 S02 inc academies on estimates ACAD
+  subPolicies: *o0
+  name: S02 1617 ACAD
+name: YP 201718 Academies 16-18

@@ -1,0 +1,15 @@
+{
+    "repositoryType": "Jobs",
+    "baseRequestUnits": 5000,
+    "maxRequestUnits": 50000,
+    "jobRequestUnitConfigs": [
+        {
+            "jobDefinitionId": "DeleteJobsJob",
+            "jobRequestUnits": 50000
+        },
+		{
+			"jobDefinitionId": "MergeSpecificationInformationForProviderJob",
+			"jobRequestUnits": 100
+		}
+    ]
+}

@@ -1,0 +1,11 @@
+id: 7509
+name: ModelDataLocalAuthorityData
+description: Local Authority Data
+tableDefinitions:
+- id: 7510
+  name: Proforma
+  description: Proforma
+  fieldDefinitions:
+  - id: 7510
+    name: Proforma
+    description: Proforma

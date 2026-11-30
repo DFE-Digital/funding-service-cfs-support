@@ -1,0 +1,1113 @@
+description: 
+fundingStreamId: GAG
+version: '1'
+tableDefinitions:
+- id: '1782201'
+  name: APT Proforma
+  description: 
+  fieldDefinitions:
+  - id: '1782202'
+    name: LACode
+    identifierFieldType: LACode
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Unique reference number
+  - id: '1782203'
+    name: Primary minimum per pupil funding level
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Primary minimum per pupil funding rate
+  - id: '1782204'
+    name: Secondary (KS3 only) minimum per pupil funding level
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Key Stage 3 minimum per pupil funding rate
+  - id: '1782205'
+    name: Secondary (KS4 only) minimum per pupil funding level
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Key Stage 4 minimum per pupil funding rate
+  - id: '1782206'
+    name: Reception Uplift YesNo
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Does reception uplift apply?
+  - id: '1782207'
+    name: Basic entitlement Primary amount per pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of basic pupil led funding for Primary school pupils
+  - id: '1782208'
+    name: Basic entitlement Primary notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of Primary basic entitlement attributable to notional SEN
+  - id: '1782209'
+    name: Basic entitlement KS3 amount per pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of basic pupil led funding for KS3 pupils
+  - id: '1782210'
+    name: Basic entitlement KS3 notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of KS3 basic entitlement attributable to notional SEN
+  - id: '1782211'
+    name: Basic entitlement KS4 amount per pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of basic pupil led funding for KS4 pupils
+  - id: '1782212'
+    name: Basic entitlement KS4 notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of KS4 basic entitlement attributable to notional SEN
+  - id: '1782213'
+    name: FSM Primary amount per pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Primary school pupils eligible for free school meals
+  - id: '1782214'
+    name: FSM Primary notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of Primary FSM per pupil funding attributable to notional SEN
+  - id: '1782215'
+    name: FSM Secondary amount per pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Secondary school pupils eligible for free school meals
+  - id: '1782216'
+    name: FSM Secondary notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of Secondary FSM per pupil funding attributable to notional SEN
+  - id: '1782299'
+    name: FSM6 Primary amount per pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Primary school pupils eligible for free school meals at any point in previous 6 years
+  - id: '1782550'
+    name: FSM6 Primary notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of Primary FSM6 per pupil funding attributable to notional SEN
+  - id: '1782551'
+    name: FSM6 Secondary amount per pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Secondary school pupils eligible for free school meals in previous 6 years
+  - id: '1782552'
+    name: FSM6 Secondary notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of Secondary FSM6 per pupil funding attributable to notional SEN
+  - id: '1782217'
+    name: IDACI Primary BF amount per pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Primary pupils in IDACI band F
+  - id: '1782218'
+    name: IDACI Secondary BF amount per pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Secondary pupils in IDACI band F
+  - id: '1782219'
+    name: IDACI Primary BE amount per pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Primary pupils in IDACI band E
+  - id: '1782220'
+    name: IDACI Secondary BE amount per pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Secondary pupils in IDACI band E
+  - id: '1782221'
+    name: IDACI Primary BD amount per pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Primary pupils in IDACI band D
+  - id: '1782222'
+    name: IDACI Secondary BD amount per pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Secondary pupils in IDACI band D
+  - id: '1782223'
+    name: IDACI Primary BC amount per pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Primary pupils in IDACI band C
+  - id: '1782224'
+    name: IDACI Secondary BC amount per pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Secondary pupils in IDACI band C
+  - id: '1782225'
+    name: IDACI Primary BB amount per pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Primary pupils in IDACI band B
+  - id: '1782226'
+    name: IDACI Secondary BB amount per pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Secondary pupils in IDACI band B
+  - id: '1782227'
+    name: IDACI Primary BA amount per pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Primary pupils in IDACI band A
+  - id: '1782228'
+    name: IDACI Secondary BA amount per pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Secondary pupils in IDACI band A
+  - id: '1782229'
+    name: IDACI BF Primary notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of funding for Primary pupils in IDACI band F attributable to notional SEN
+  - id: '1782230'
+    name: IDACI BF Secondary notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of funding for Secondary pupils in IDACI band F attributable to notional SEN
+  - id: '1782231'
+    name: IDACI BE Primary notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of funding for Primary pupils in IDACI band E attributable to notional SEN
+  - id: '1782232'
+    name: IDACI BE Secondary notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of funding for Secondary pupils in IDACI band E attributable to notional SEN
+  - id: '1782233'
+    name: IDACI BD Primary notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of funding for Primary pupils in IDACI band D attributable to notional SEN
+  - id: '1782234'
+    name: IDACI BD Secondary notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of funding for Secondary pupils in IDACI band D attributable to notional SEN
+  - id: '1782235'
+    name: IDACI BC Primary notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of funding for Primary pupils in IDACI band C attributable to notional SEN
+  - id: '1782236'
+    name: IDACI BC Secondary notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of funding for Secondary pupils in IDACI band C attributable to notional SEN
+  - id: '1782237'
+    name: IDACI BB Primary notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of funding for Primary pupils in IDACI band B attributable to notional SEN
+  - id: '1782238'
+    name: IDACI BB Secondary notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of funding for Secondary pupils in IDACI band B attributable to notional SEN
+  - id: '1782239'
+    name: IDACI BA Primary notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of funding for Primary pupils in IDACI band A attributable to notional SEN
+  - id: '1782240'
+    name: IDACI BA Secondary notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of funding for Secondary pupils in IDACI band A attributable to notional SEN
+  - id: '1782553'
+    name: Looked after children amount per pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for children looked after in the care of the local authority
+  - id: '1782241'
+    name: Looked after children notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of looked after children funding attributable to notional SEN
+  - id: '1782242'
+    name: EAL Primary 1/2/3/NA
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Local authority's chosen EAL indicator for Primary pupils
+  - id: '1782243'
+    name: EAL Primary amount per pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Primary pupils with english as an additional language
+  - id: '1782244'
+    name: EAL Primary notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of Primary EAL funding attributable to notional SEN
+  - id: '1782245'
+    name: EAL Secondary 1/2/3/NA
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Local authority's chosen indicator for Secondary pupils
+  - id: '1782246'
+    name: EAL Secondary amount per pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Secondary pupils with english as an additional language
+  - id: '1782247'
+    name: EAL Secondary notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of Secondary  EAL funding attributable to notional SEN
+  - id: '1782248'
+    name: Mobility Primary amount per pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Primary pupils who meet the mobility criteria
+  - id: '1782249'
+    name: Mobility Secondary amount per pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Secondary pupils who meet the mobility criteria
+  - id: '1782250'
+    name: Mobility Primary notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of Primary mobility funding attributable to notional SEN
+  - id: '1782251'
+    name: Mobility Secondary notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of Secondary mobility funding attributable to notional SEN
+  - id: '1782252'
+    name: Prior attainment Primary amount per pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Primary pupils (year 1 to 6) identified as not meeting the expected level of development in EYFSP
+  - id: '1782253'
+    name: Prior attainment Primary notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of Primary prior attainment funding attributable to notional SEN
+  - id: '1782254'
+    name: Secondary low attainment (year 7) weighting
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Weighting applied for year 7 pupils not meeting the expected standard in one or more subject in the key stage 2 tests
+  - id: '1782255'
+    name: Secondary low attainment (year 8) weighting
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Weighting applied for year 8 pupils not meeting the expected standard in one or more subjects in the key stage 2 tests
+  - id: '1782256'
+    name: Secondary low attainment (year 9) weighting
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Weighting applied for year 9 pupils not meeting the expected standard in one or more subjects in the keys stage 2 tests
+  - id: '1782257'
+    name: Secondary low attainment (year 10) weighting
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Weighting applied for year 10 pupils not meeting the expected standard in one or more subjects in the keys stage 2 tests
+  - id: '1782258'
+    name: Secondary low attainment (year 11) weighting
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Weighting applied for year 11 pupils not meeting the expected standard in one or more subjects in the keys stage 2 tests
+  - id: '1782259'
+    name: Prior attainment Secondary amount per pupil
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Rate of funding for Secondary pupils not meeting the expected standard in key stage 2 tests
+  - id: '1782260'
+    name: Prior attainment Secondary notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of Secondary prior attainment funding attributable to notional SEN
+  - id: '1782261'
+    name: Primary lump sum
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Lump sum funding amount for Primary schools as set by the local authority
+  - id: '1782262'
+    name: Secondary lump sum
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Lump sum funding amount for Secondary schools as set by the local authority
+  - id: '1782263'
+    name: Primary lump sum notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of Primary lump sum funding attributable to notional SEN
+  - id: '1782264'
+    name: Secondary lump sum notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of Seconday lump sum funding attributable to notional SEN
+  - id: '1782265'
+    name: Sparsity Primary lump sum
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Lump sum funding amount for small Primary schools where pupils attending would need to travel a significant distance to get to an alternative school
+  - id: '1782266'
+    name: Sparsity Secondary lump sum
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Lump sum funding amount for small Secondary schools where pupils attending would need to travel a significant distance to get to an alternative school
+  - id: '1782267'
+    name: Sparsity Middle School lump sum
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Lump sum funding amount for small Middle schools where pupils attending would need to travel a significant distance to get to an alternative school
+  - id: '1782268'
+    name: Sparsity All-Through lump sum
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Lump sum funding amount for small All-Through schools where pupils attending would need to travel a significant distance to get to an alternative school
+  - id: '1782269'
+    name: Primary sparsity notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of Primary sparsity funding attributable to notional SEN
+  - id: '1782270'
+    name: Secondary sparsity notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of Secondary sparsity funding attributable to notional SEN
+  - id: '1782271'
+    name: Primary distance threshold
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Threshold applied to Primary schools to identify significant distance for sparsity funding
+  - id: '1782272'
+    name: Secondary distance threshold
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Threshold applied to Secondary schools to identify significant distance for sparsity funding
+  - id: '1782273'
+    name: Middle school distance threshold
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Threshold applied to Middle schools to identify significant distance for sparsity funding
+  - id: '1782274'
+    name: All-Through school distance threshold
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Threshold applied to All-Through schools to identify significant distance for sparsity funding
+  - id: '1782275'
+    name: Primary pupil number average year group threshold
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Threshold applied to Primary schools year group size to identify small schools for sparsity funding
+  - id: '1782276'
+    name: Secondary pupil number average year group threshold
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Threshold applied to Secondary schools year group size to identify small schools for sparsity funding
+  - id: '1782277'
+    name: Middle school pupil number average year group threshold
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Threshold applied to Middle schools year group size to identify small schools for sparsity funding
+  - id: '1782278'
+    name: All-Through school pupil number average year group threshold
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Threshold applied to All-Through schools year group size to identify small schools for sparsity funding
+  - id: '1782279'
+    name: Fixed, tapered or NFF sparsity Primary lump sum
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Determines which methodology is used to calculate Primary sparsity funding
+  - id: '1782280'
+    name: Fixed, tapered or NFF sparsity Secondary lump sum
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Determines which methodology is used to calculate Secondary sparsity funding
+  - id: '1782281'
+    name: Fixed, tapered or NFF sparsity Middle school lump sum
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Determines which methodology is used to calculate Middle schools sparsity funding
+  - id: '1782282'
+    name: Fixed, tapered or NFF sparsity All-Through lump sum
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Determines which methodology is used to calculate All-Through schools sparsity funding
+  - id: '1782283'
+    name: Split sites notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of split sites funding attributable to notional SEN
+  - id: '1782284'
+    name: PFI notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of PFI funding attributable to notional SEN
+  - id: '1782285'
+    name: Additional lump sum for schools amalgamated during prior year Primary notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of additional funding for Primary schools amalgamated in the previous year attributable to notional SEN
+  - id: '1782286'
+    name: Additional lump sum for schools amalgamated during prior year Secondary notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of additional funding for Secondary schools amalgamated in the previosu year attributable to notional SEN
+  - id: '1782287'
+    name: Additonal sparsity lump sum for small schools notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of additional sparsity funding for small schools attributable to notional SEN
+  - id: '1782288'
+    name: Exceptional circumstance 3 notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of exceptional circumstance 3 attributable to notional SEN
+  - id: '1782289'
+    name: Exceptional circumstance 4 notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of exceptional circumstance 4 attributable to notional SEN
+  - id: '1782290'
+    name: Exceptional circumstance 5 notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of exceptional circumstance 5 attributable to notional SEN
+  - id: '1782291'
+    name: Exceptional circumstance 6 notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of exceptional circumstance 6 attributable to notional SEN
+  - id: '1782292'
+    name: Exceptional circumstance 7 notional SEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of exceptional circumstance 7 attributable to notional SEN
+  - id: '1782293'
+    name: Additional funding to meet minimum per pupil funding NSEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of additional funding to meet per pupil minimum attributable to notional SEN
+  - id: '1782294'
+    name: Local MFG rate
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: MFG rate as set by the local authority
+  - id: '1782295'
+    name: Applying capping and scaling factors?
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Are capping and scaling factors to be applied?
+  - id: '1782296'
+    name: Capping factor
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Percentage the academy's overall gain is capped at
+  - id: '1782297'
+    name: Scaling factor
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Percentage by which gains in funding, above the capping factor are to be scaled back
+  - id: '1782298'
+    name: MFG net total funding (MFG + deduction from capping and scaling) NSEN
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Proportion of net MFG funding attributable to notional SEN
+  - id: '1782554'
+    name: Prior year per pupil technical adjustment
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Determines whether technical adjustments in the previous year are applied on a per pupil basis
+  - id: '1782555'
+    name: Current year per pupil technical adjustment
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Determines whether technical adjustments in the current year are applied on a per pupil basis
+  - id: '1782556'
+    name: Apply primary distance taper
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Yes/No field to determine whether the primary taper should be applied
+  - id: '1782557'
+    name: Apply secondary distance taper
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Yes/No field to determine whether the secondary taper should be applied
+  - id: '1782558'
+    name: Apply middle school distance taper
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Yes/No field to determine whether the middle school taper should be applied
+  - id: '1782559'
+    name: Apply all-through distance taper
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Yes/No field to determine whether the all-through taper should be applied
+  - id: '1782560'
+    name: Passed Validation
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Field used to determine whether provider has passed validation checks needs for allocations
+  - id: '1782561'
+    name: Political Ratification Received
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Field used to determine whether political ratification has been received for allocations
+id: '1782200'
+name: APT Proforma
+validateProviders: Yes
+validateProvidersByYearRange: 2
+converterEligible: No

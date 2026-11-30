@@ -1,0 +1,166 @@
+{
+  "pattern": {
+    "profilePatternDisplayName": "ILP Reconcilliation Period 2023-24 a",
+    "profilePatternDescription": "ILP Reconcilliation Period 2023-24 a",
+    "fundingPeriodId": "IL-2425",
+    "fundingStreamId": "ILPREC",
+    "fundingLineId": "ILPREC-002",
+    "profilePatternKey": null,
+    "fundingStreamPeriodStartDate": "2023-04-01T00:00:00",
+    "fundingStreamPeriodEndDate": "2025-04-30T23:59:59",
+    "roundingStrategy": "RoundDown",
+    "profilePatternType": "Calculation",
+    "profilePattern": [
+      {
+        "periodType": "CalendarMonth",
+        "period": "January",
+        "periodStartDate": "2025-01-01T00:00:00",
+        "periodEndDate": "2025-01-31T23:59:59",
+        "periodYear": 2025,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2425",
+        "periodPatternCalculationId": 11
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "February",
+        "periodStartDate": "2025-02-01T00:00:00",
+        "periodEndDate": "2025-02-28T23:59:59",
+        "periodYear": 2025,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2425",
+        "periodPatternCalculationId": 12
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "March",
+        "periodStartDate": "2025-03-01T00:00:00",
+        "periodEndDate": "2025-03-31T23:59:59",
+        "periodYear": 2025,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2425",
+        "periodPatternCalculationId": 13
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "April",
+        "periodStartDate": "2025-04-01T00:00:00",
+        "periodEndDate": "2025-04-30T23:59:59",
+        "periodYear": 2025,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2526",
+        "periodPatternCalculationId": 14
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "May",
+        "periodStartDate": "2025-05-01T00:00:00",
+        "periodEndDate": "2025-05-31T23:59:59",
+        "periodYear": 2025,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2526",
+        "periodPatternCalculationId": 15
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "June",
+        "periodStartDate": "2025-06-01T00:00:00",
+        "periodEndDate": "2025-06-30T23:59:59",
+        "periodYear": 2025,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2526",
+        "periodPatternCalculationId": 16
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "July",
+        "periodStartDate": "2025-07-01T00:00:00",
+        "periodEndDate": "2025-07-31T23:59:59",
+        "periodYear": 2025,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2526",
+        "periodPatternCalculationId": 17
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "August",
+        "periodStartDate": "2025-08-01T00:00:00",
+        "periodEndDate": "2025-08-31T23:59:59",
+        "periodYear": 2025,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2526",
+        "periodPatternCalculationId": 18
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "September",
+        "periodStartDate": "2025-09-01T00:00:00",
+        "periodEndDate": "2025-09-30T23:59:59",
+        "periodYear": 2025,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2526",
+        "periodPatternCalculationId": 19
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "October",
+        "periodStartDate": "2025-10-01T00:00:00",
+        "periodEndDate": "2025-10-31T23:59:59",
+        "periodYear": 2025,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2526",
+        "periodPatternCalculationId": 20
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "November",
+        "periodStartDate": "2025-11-01T00:00:00",
+        "periodEndDate": "2025-11-30T23:59:59",
+        "periodYear": 2025,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2526",
+        "periodPatternCalculationId": 21
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "December",
+        "periodStartDate": "2025-12-01T00:00:00",
+        "periodEndDate": "2025-12-31T23:59:59",
+        "periodYear": 2025,
+        "occurrence": 1,
+        "distributionPeriod": "FY-2526",
+        "periodPatternCalculationId": 22
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "January",
+        "periodStartDate": "2026-01-01T00:00:00",
+        "periodEndDate": "2026-01-31T23:59:59",
+        "periodYear": 2026,
+        "occurrence": 2,
+        "distributionPeriod": "FY-2526",
+        "periodPatternCalculationId": 23
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "February",
+        "periodStartDate": "2026-02-01T00:00:00",
+        "periodEndDate": "2026-02-28T23:59:59",
+        "periodYear": 2026,
+        "occurrence": 2,
+        "distributionPeriod": "FY-2526",
+        "periodPatternCalculationId": 24
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "March",
+        "periodStartDate": "2026-03-01T00:00:00",
+        "periodEndDate": "2026-03-31T23:59:59",
+        "periodYear": 2026,
+        "occurrence": 2,
+        "distributionPeriod": "FY-2526",
+        "periodPatternCalculationId": 437
+      }
+    ]
+  }
+}

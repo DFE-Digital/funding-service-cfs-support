@@ -1,0 +1,11 @@
+id: 8922
+name: LA2
+description: LA2
+tableDefinitions:
+- id: 8923
+  name: LA2
+  description: LA2
+  fieldDefinitions:
+  - id: 8923
+    name: LA2
+    description: LA2

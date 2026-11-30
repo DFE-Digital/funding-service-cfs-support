@@ -1,0 +1,144 @@
+{
+  "pattern": {
+    "profilePatternDisplayName": "LA Transfer deficits",
+    "profilePatternDescription": "LA Transfer deficits",
+    "fundingPeriodId": "AC-2425",
+    "fundingStreamId": "GAGADJ",
+    "fundingLineId": "GAGADJ-003",
+    "fundingStreamPeriodStartDate": "2024-09-01T00:00:00",
+    "fundingStreamPeriodEndDate": "2025-08-31T23:59:59",
+    "roundingStrategy": "MidpointTwoDecimalPlaces",
+    "reProfilingConfiguration": {
+      "reProfilingEnabled": true,
+      "increasedAmountStrategyKey": "ReProfileFlatDistributionForRemainingPeriods",
+      "decreasedAmountStrategyKey": "ReProfileFlatDistributionForRemainingPeriods",
+      "sameAmountStrategyKey": "ReProfileFlatDistributionForRemainingPeriods",
+      "initialFundingStrategyKey": "ReProfileFlatDistributionForRemainingPeriods",
+      "initialFundingStrategyWithCatchupKey": "ReProfileFlatDistributionForRemainingPeriods",
+      "initialClosureFundingStrategyKey": "ReProfileFutureDistributionPeriodsWithAdjustments",
+      "converterFundingStrategyKey": "ReProfileFlatDistributionForRemainingPeriods"
+    },
+    "profilePattern": [
+      {
+        "periodType": "CalendarMonth",
+        "period": "September",
+        "periodStartDate": "2024-09-01T00:00:00",
+        "periodEndDate": "2024-09-30T23:59:59",
+        "periodYear": 2024,
+        "occurrence": 1,
+        "distributionPeriod": "AC-2425",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "October",
+        "periodStartDate": "2024-10-01T00:00:00",
+        "periodEndDate": "2024-10-31T23:59:59",
+        "periodYear": 2024,
+        "occurrence": 1,
+        "distributionPeriod": "AC-2425",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "November",
+        "periodStartDate": "2024-11-01T00:00:00",
+        "periodEndDate": "2024-11-30T23:59:59",
+        "periodYear": 2024,
+        "occurrence": 1,
+        "distributionPeriod": "AC-2425",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "December",
+        "periodStartDate": "2024-12-01T00:00:00",
+        "periodEndDate": "2024-12-31T23:59:59",
+        "periodYear": 2024,
+        "occurrence": 1,
+        "distributionPeriod": "AC-2425",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "January",
+        "periodStartDate": "2025-01-01T00:00:00",
+        "periodEndDate": "2025-01-31T23:59:59",
+        "periodYear": 2025,
+        "occurrence": 1,
+        "distributionPeriod": "AC-2425",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "February",
+        "periodStartDate": "2025-02-01T00:00:00",
+        "periodEndDate": "2025-02-28T23:59:59",
+        "periodYear": 2025,
+        "occurrence": 1,
+        "distributionPeriod": "AC-2425",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "March",
+        "periodStartDate": "2025-03-01T00:00:00",
+        "periodEndDate": "2025-03-31T23:59:59",
+        "periodYear": 2025,
+        "occurrence": 1,
+        "distributionPeriod": "AC-2425",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "April",
+        "periodStartDate": "2025-04-01T00:00:00",
+        "periodEndDate": "2025-04-30T23:59:59",
+        "periodYear": 2025,
+        "occurrence": 1,
+        "distributionPeriod": "AC-2425",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "May",
+        "periodStartDate": "2025-05-01T00:00:00",
+        "periodEndDate": "2025-05-31T23:59:59",
+        "periodYear": 2025,
+        "occurrence": 1,
+        "distributionPeriod": "AC-2425",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "June",
+        "periodStartDate": "2025-06-01T00:00:00",
+        "periodEndDate": "2025-06-30T23:59:59",
+        "periodYear": 2025,
+        "occurrence": 1,
+        "distributionPeriod": "AC-2425",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "July",
+        "periodStartDate": "2025-07-01T00:00:00",
+        "periodEndDate": "2025-07-31T23:59:59",
+        "periodYear": 2025,
+        "occurrence": 1,
+        "distributionPeriod": "AC-2425",
+        "periodPatternPercentage": 8.33333
+      },
+      {
+        "periodType": "CalendarMonth",
+        "period": "August",
+        "periodStartDate": "2025-08-01T00:00:00",
+        "periodEndDate": "2025-08-31T23:59:59",
+        "periodYear": 2025,
+        "occurrence": 1,
+        "distributionPeriod": "AC-2425",
+        "periodPatternPercentage": 8.33337
+      }
+    ]
+  }
+}

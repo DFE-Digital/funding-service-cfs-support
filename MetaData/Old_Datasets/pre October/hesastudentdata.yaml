@@ -1,0 +1,128 @@
+description: HESA student data 
+tableDefinitions:
+- id: '1219000'
+  name: Hesa student data 
+  description: Hesa student data  
+  fieldDefinitions:
+  - id: '1219001'
+    name: UPIN    
+    identifierFieldType: UPIN    
+    matchExpression: 
+    description: UPIN    
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1219002'
+    name: Provider Name
+    identifierFieldType:  
+    matchExpression: 
+    description: Name of the provider
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '1219003'
+    name: Provider Type
+    identifierFieldType:  
+    matchExpression: 
+    description: Provider Type
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '1219004'
+    name: Provider Subtype
+    identifierFieldType:  
+    matchExpression: 
+    description: Provider Subtype
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1219005'
+    name: Local Authority
+    identifierFieldType:  
+    matchExpression: 
+    description: Local Authority
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+  - id: '1219006'
+    name: 1617 HESA Band 1 Total
+    identifierFieldType: 
+    matchExpression: 
+    description: 1617 HESA Band 1 Total
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1219007'
+    name: 1617 HESA Band 2 Total
+    identifierFieldType:  
+    matchExpression: 
+    description: 1617 HESA Band 2 Total
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1219008'
+    name: 1617 HESA Band 3 Total
+    identifierFieldType:  
+    matchExpression: 
+    description: 1617 HESA Band 3 Total
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1219009'
+    name: 1617 HESA Band 4a Total 
+    identifierFieldType:  
+    matchExpression: 
+    description: 1617 HESA Band 4a Total 
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1219010'
+    name: 1617 HESA Band 4b Total
+    identifierFieldType:  
+    matchExpression: 
+    description: 1617 HESA Band 4b Total
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:  
+  - id: '1219011'
+    name: 1617 HESA Band 5 Total
+    identifierFieldType: 
+    matchExpression: 
+    description: 1617 HESA Band 5 Total
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1219012'
+    name: 1617 HESA Band 1 FTEs
+    identifierFieldType:  
+    matchExpression: 
+    description: 1617 S05 Band 1 FTEs
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:                                                            
+id: '1218999'
+name: HESA student data

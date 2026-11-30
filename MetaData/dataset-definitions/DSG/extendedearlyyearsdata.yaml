@@ -1,0 +1,103 @@
+description: This is part time equivalent (PTE) data for 2,3 and 4 years old pupils
+fundingStreamId: DSG
+version: '1'
+tableDefinitions:
+- id: '0001901'
+  name: Extended Early Years Data												
+  description: This is part time equivalent (PTE) data for 2,3 and 4 years old pupils
+  fieldDefinitions:
+  - id: '0001902'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    description: UKPRN
+    type: Integer
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001903'
+    name: Estimated number for 2 year old entitlement for working parents
+    identifierFieldType:
+    matchExpression: 
+    description: Estimated number for 2 year old entitlement for working parents
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001904'
+    name: Hourly rate for under 2s entitlement 
+    identifierFieldType:
+    matchExpression: 
+    description: Hourly rate for under 2s entitlement 
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001905'
+    name: Estimated number for under 2s entitlement
+    identifierFieldType:
+    matchExpression: 
+    description: Estimated number for under 2s entitlement
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001907'
+    name: Estimated number for 2 year old disadvantaged early years pupil premium funding
+    identifierFieldType:
+    matchExpression: 
+    description: Estimated number for 2 year old disadvantaged early years pupil premium funding
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001908'
+    name: Estimated number for under 2s early years pupil premium funding
+    identifierFieldType:
+    matchExpression: 
+    description: Estimated number for under 2s early years pupil premium funding
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001909'
+    name: Estimated number for 3 and 4 year old for disability access funding
+    identifierFieldType:
+    matchExpression: 
+    description: Estimated number for 3 and 4 year old for disability access funding
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001910'
+    name: Estimated number for 2 year old for disability access funding
+    identifierFieldType:
+    matchExpression: 
+    description: Estimated number for 2 year old for disability access funding
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '0001911'
+    name: Estimated number for under 2s disability access funding
+    identifierFieldType:
+    matchExpression: 
+    description: Estimated number for under 2s disability access funding
+    type: Decimal
+    required: true
+    minimum:
+    maximum:
+    mustMatch: 
+id: '0001900'
+name: Extended Early Years Data
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: No

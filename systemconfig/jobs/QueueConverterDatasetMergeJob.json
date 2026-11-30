@@ -1,0 +1,19 @@
+{
+    "id": "QueueConverterDatasetMergeJob",
+    "messageBusQueue": "datasets-specification-converter-datasets-merge",
+    "messageBusTopic": "",
+    "supersedeExistingRunningJobOnEnqueue": false,
+    "requireSpecificationId": true,
+    "requireEntityId": false,
+    "requireMessageBody": true,
+    "requireMessageProperties": ["specification-id"],
+    "sessionMessageProperty": "specification-id",
+    "itemCountIsPercentage": false,
+    "timeout": "00:10:00",
+    "completionOutcomeTemplateSuccess": "",
+    "completionOutcomeTemplateFailure": "",
+    "copyOutcomeFromLogWhenSingleLogReported": false,
+	"preCompletionJobs": [
+		"ConverterWizardActivityCsvGenerationJob"
+	]
+}

@@ -1,0 +1,158 @@
+description: ILR Student data
+tableDefinitions:
+- id: '1217000'
+  name: ILR Student data
+  description: ILR Student data
+  fieldDefinitions:
+  - id: '1217001'
+    name: UPIN    
+    identifierFieldType: UPIN    
+    matchExpression: 
+    description: UPIN    
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1217002'
+    name: Provider Name
+    identifierFieldType:  
+    matchExpression: 
+    description: Name of the provider
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '1217003'
+    name: Provider Type
+    identifierFieldType:  
+    matchExpression: 
+    description: Provider Type
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:
+  - id: '1217004'
+    name: Provider Subtype
+    identifierFieldType:  
+    matchExpression: 
+    description: Provider Subtype
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1217005'
+    name: Local Authority
+    identifierFieldType:  
+    matchExpression: 
+    description: Local Authority
+    type: String
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:     
+  - id: '1217006'
+    name: 1617 R04 TOTAL students for ratio
+    identifierFieldType: 
+    matchExpression: 
+    description: 1617 R04 TOTAL students for ratio
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1217007'
+    name: 1617 R14 Band 1 Total
+    identifierFieldType:  
+    matchExpression: 
+    description: 1617 R14 Band 1 Total
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1217008'
+    name: 1617 R14 Band 2 Total
+    identifierFieldType:  
+    matchExpression: 
+    description: 1617 R14 Band 2 Total
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1217009'
+    name: 1617 R14 Band 3 Total
+    identifierFieldType:  
+    matchExpression: 
+    description: 1617 R14 Band 3 Total
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1217010'
+    name: 1617 R14 Band 4a Total
+    identifierFieldType:  
+    matchExpression: 
+    description: 1617 R14 Band 4a Total
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:  
+  - id: '1217011'
+    name: 1617 R14 Band 4b Total
+    identifierFieldType: 
+    matchExpression: 
+    description: 1617 R14 Band 4b Total
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1217012'
+    name: 1617 R14 Band 5 Total
+    identifierFieldType:  
+    matchExpression: 
+    description: 1617 R14 Band 5 Total
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1217013'
+    name: 1617 R14 Band 1 FTEs
+    identifierFieldType:  
+    matchExpression: 
+    description: 1617 R14 Band 1 FTEs
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:   
+  - id: '1217014'
+    name: 1718 R04 TOTAL students for lagged
+    identifierFieldType:  
+    matchExpression: 
+    description: 1718 R04 TOTAL students for lagged
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1217015'
+    name: 1718 R06 Students
+    identifierFieldType:  
+    matchExpression: 
+    description: 1718 R06 Students
+    type: Decimal
+    required: false
+    minimum: 
+    maximum: 
+    mustMatch:                                                                                                 
+id: '1216999'
+name: ILR Student data

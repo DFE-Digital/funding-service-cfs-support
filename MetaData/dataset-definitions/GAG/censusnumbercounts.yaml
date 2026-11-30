@@ -1,0 +1,163 @@
+description: Number of pupils from School Census data
+fundingStreamId: GAG
+version: '1'
+tableDefinitions:
+- id: '1781501'
+  name: Census Number Counts
+  description: Number of pupils from School Census data
+  fieldDefinitions:
+  - id: '1781502'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Unique reference number
+  - id: '1781503'
+    name: NOR
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total number of pupils on roll
+  - id: '1781504'
+    name: NOR Primary
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total number of primary pupils on roll
+  - id: '1781505'
+    name: NOR KS3
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total number of Key Stage 3 pupils on roll
+  - id: '1781506'
+    name: NOR KS4
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total number of Key Stage 4 pupils on roll
+  - id: '1781507'
+    name: Reception Difference
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Difference between number of pupil on roll in reception on previous autumn census and spring census
+  - id: '1781508'
+    name: NOR Y7
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total number of Y7 pupils on roll
+  - id: '1781509'
+    name: NOR Y8
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total number of Y8 pupils on roll
+  - id: '1781510'
+    name: NOR Y9
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total number of Y9 pupils on roll
+  - id: '1781511'
+    name: NOR Y10
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total number of Y10 pupils on roll
+  - id: '1781512'
+    name: NOR Y11
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total number of Y11 pupils on roll
+  - id: '1781513'
+    name: NOR Y12
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total number of Y12 pupils on roll
+  - id: '1781514'
+    name: NOR Y13
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total number of Y13 pupils on roll
+  - id: '1781515'
+    name: NOR Y14
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total number of Y14 pupils on roll
+  - id: '1781516'
+    name: NOR Y1 to 6
+    identifierFieldType: 
+    matchExpression: 
+    type: Decimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Total number of pupils on roll in years 1 to 6
+id: '1781500'
+name: Census Number Counts
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: Yes

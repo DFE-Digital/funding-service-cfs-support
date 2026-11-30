@@ -1,0 +1,25 @@
+{
+	"pattern": {
+		"profilePatternDisplayName": "1619 Reconcilliation",
+		"profilePatternDescription": "1619 Reconcilliation",
+		"fundingPeriodId": "AS-2728",
+		"fundingStreamId": "1619Recon",
+		"fundingLineId": "1619Recon-001",
+		"profilePatternKey": null,
+		"fundingStreamPeriodStartDate": "2027-08-01T00:00:00",
+		"fundingStreamPeriodEndDate": "2028-08-31T23:59:59",
+		"roundingStrategy": "RoundDown",
+		"profilePattern": [
+			{
+				"periodType": "CalendarMonth",
+				"period": "September",
+				"periodStartDate": "2027-09-01T00:00:00",
+				"periodEndDate": "2027-09-30T23:59:59",
+				"periodYear": 2027,
+				"occurrence": 1,
+				"distributionPeriod": "FY-2728",
+				"periodPatternPercentage": 100
+			}
+		]
+	}
+}

@@ -1,0 +1,93 @@
+description: This dataset covers the variables and funding flags for adult funded providers
+fundingStreamId: ALL
+version: '1'
+tableDefinitions:
+- id: '1880701'
+  name: Provider funding data ALL
+  description: This dataset covers the variables and funding flags for adult funded providers
+  fieldDefinitions:
+  - id: '1880702'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Data from providers in scope
+  - id: '1880703'
+    name: UKPRN (merger)
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Data from providers in scope, may not be required as predecessor in provider table
+  - id: '1880704'
+    name: Flag Mergers 1 continuing, 2 terminating
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: May not be needed as mergers managed in provider level data. From providers in scope
+  - id: '1880705'
+    name: Allocation type
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Grant or Contract For Services. From providers in scope 
+  - id: '1880706'
+    name: Contract Status
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Issue hold or do not issue. From providers in scope 
+  - id: '1880707'
+    name: Track record flag
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfBoolean
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: yes or no. From providers in scope 
+  - id: '1880708'
+    name: Exceptions flag
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfBoolean
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: yes or no Manual update
+  - id: '1880709'
+    name: Manual Adjustment Flag
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Yes No or SDI
+id: '1880700'
+name: Provider funding data ALL
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: No

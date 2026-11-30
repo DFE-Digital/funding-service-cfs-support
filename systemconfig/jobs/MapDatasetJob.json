@@ -1,0 +1,19 @@
+{
+    "id": "MapDatasetJob",
+    "messageBusQueue": "dataset-events-datasets",
+    "messageBusTopic": "",
+    "supersedeExistingRunningJobOnEnqueue": false,
+    "requireSpecificationId": true,
+    "requireEntityId": false,
+    "requireMessageBody": true,
+    "sessionMessageProperty": "specification-id",
+    "requireMessageProperties": [
+        "specification-id",
+        "relationship-id"
+    ],
+    "itemCountIsPercentage": true,
+    "timeout": "00:15:00",
+    "completionOutcomeTemplateSuccess": "",
+    "completionOutcomeTemplateFailure": "",
+    "copyOutcomeFromLogWhenSingleLogReported": true
+}

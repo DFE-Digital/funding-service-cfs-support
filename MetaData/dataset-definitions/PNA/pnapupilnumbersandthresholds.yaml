@@ -1,0 +1,153 @@
+description: The pupil numbers and thresholds are required in order to calculate the per pupil rate, and the PNA outcome.
+fundingStreamId: PNA
+version: '1'
+tableDefinitions:
+- id: '1784601'
+  name: PNA Pupil Numbers and Thresholds
+  description: The pupil numbers and thresholds are required in order to calculate the per pupil rate, and the PNA outcome.
+  fieldDefinitions:
+  - id: '1784602'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1784603'
+    name: LAESTAB
+    identifierFieldType:
+    matchExpression: 
+    type: NullableOfInteger
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1784604'
+    name: Provider Name
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: 
+  - id: '1784605'
+    name: Pre16 Funded Numbers
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Pre16 (Reception - Year 11) estimate pupil numbers which academy has been funded on
+  - id: '1784606'
+    name: Post16 Funded Numbers
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Post16 (Year 12 - Year 14) estimate pupil numbers which academy has been funded on
+  - id: '1784607'
+    name: Pre16 Oct Pupil Count
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Pre16 (Reception - Year 11) actual pupil numbers from autumn (October) census data. This will also include any pupils recorded in 'Year Group X'
+  - id: '1784608'
+    name: Post16 Oct Pupil Count
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Post16 (Year 12 - Year 14) actual pupil numbers from autumn (October) census data. This will also include any pupils recorded in 'Year Group X'. See the Technical Specifications for more informaiton regarding Year Group X
+  - id: '1784609'
+    name: Pre16 Jan Pupil Count
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Pre16 (Reception - Year 11) actual pupil numbers from spring  (January) census data. This will also include any pupils recorded in 'Year Group X'. See the Technical Specifications for more informaiton regarding Year Group X
+  - id: '1784610'
+    name: Post16 Jan Pupil Count
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Post16 actual pupil numbers from spring (January) census data. This will also include any pupils recorded in 'Year Group X'
+  - id: '1784611'
+    name: Pre16 May Pupil Count
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Pre16 (Reception - Year 11) actual pupil numbers from summer (May) census data. This will also include any pupils recorded in 'Year Group X'. See the Technical Specifications for more informaiton regarding Year Group X
+  - id: '1784612'
+    name: Post16 May Pupil Count
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Post16 actual pupil numbers from summer (May) census data. This will also include any pupils recorded in 'Year Group X'
+  - id: '1784613'
+    name: Guaranteed Pupil Numbers
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Pupil numbers guaranteed by LA (found on the in-scope list)
+  - id: '1784614'
+    name: PNA Lower Threshold
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Lower threshold (if applicable) - as per Funding Agreement. Adjustment only for pupils outside threshold
+  - id: '1784615'
+    name: PNA Upper Threshold
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Upper threshold (if applicable) - as per Funding Agreement. Adjustment only for pupils outside threshold
+id: '1784600'
+name: PNA Pupil Numbers and Thresholds
+validateProviders: Yes
+validateProvidersByYearRange: 2
+converterEligible: No

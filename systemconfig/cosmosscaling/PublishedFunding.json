@@ -1,0 +1,75 @@
+{
+    "repositoryType": "PublishedFunding",
+    "baseRequestUnits": 9000,
+    "maxRequestUnits": 900000,
+    "jobRequestUnitConfigs": [
+        {
+            "jobDefinitionId": "ProviderGroupingDataBackfillingJob",
+            "jobRequestUnits": 250000
+        },
+        {
+            "jobDefinitionId": "ReprofilingOnDemandJob",
+            "jobRequestUnits": 250000
+        },
+        {
+            "jobDefinitionId": "RefreshFundingJob",
+            "jobRequestUnits": 250000
+        },
+		{
+			"jobDefinitionId": "ReleaseProvidersToChannelsJob",
+            "jobRequestUnits": 250000
+		},
+        {
+            "jobDefinitionId": "PublishAllProviderFundingJob",
+            "jobRequestUnits": 250000
+        },
+        {
+            "jobDefinitionId": "ApproveAllProviderFundingJob",
+            "jobRequestUnits": 250000
+        },
+        {
+            "jobDefinitionId": "PublishBatchProviderFundingJob",
+            "jobRequestUnits": 250000
+        },
+        {
+            "jobDefinitionId": "ApproveBatchProviderFundingJob",
+            "jobRequestUnits": 250000
+        },
+        {
+            "jobDefinitionId": "PublishIntegrityCheckJob",
+            "jobRequestUnits": 250000
+        },
+		{
+            "jobDefinitionId": "DeletePublishedProvidersJob",
+            "jobRequestUnits": 150000
+        },
+        {
+            "jobDefinitionId": "PublishedFundingUndoJob",
+            "jobRequestUnits": 150000
+        },
+        {
+            "jobDefinitionId": "RunSqlImportJob",
+            "jobRequestUnits": 150000
+        },
+        {
+            "jobDefinitionId": "BatchPublishedProviderValidationJob",
+            "jobRequestUnits": 150000
+        },
+        {
+            "jobDefinitionId": "GeneratePublishedProviderEstateCsvJob",
+            "jobRequestUnits": 150000
+        },
+        {
+            "jobDefinitionId": "GeneratePublishedFundingCsvJob",
+            "jobRequestUnits": 150000   
+        },
+        {
+            "jobDefinitionId": "GeneratePublishedProviderStateSummaryCsvJob",
+            "jobRequestUnits": 150000
+        },
+        {
+            "jobDefinitionId": "ReleaseManagementDataMigrationJob",
+            "jobRequestUnits": 900000   
+        }
+    ]
+}

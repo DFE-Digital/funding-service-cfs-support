@@ -1,0 +1,153 @@
+description: This dataset allows manual adjustments to be made to support business cases and ad-hoc requests
+fundingStreamId: ASF
+version: '1'
+tableDefinitions:
+- id: '1880501'
+  name: Manual Adjustments ASF
+  description: This dataset allows manual adjustments to be made to support business cases and ad-hoc requests
+  fieldDefinitions:
+  - id: '1880502'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 
+    type: Integer
+    required: Yes
+    minimum:
+    maximum:
+    mustMatch:
+    description: Provider Details
+  - id: '1880503'
+    name: Business Case Agreed
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfBoolean
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Yes or No
+  - id: '1880504'
+    name: Adj FCFJ
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Manual Adjustment
+  - id: '1880505'
+    name: Txt FCFJ reason
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reason for change above for audit purposes
+  - id: '1880506'
+    name: Adj FCFJ  Lnr Supp
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Manual Adjustment
+  - id: '1880507'
+    name: Txt FCFJ  Lnr Supp reason
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reason for change above for audit purposes
+  - id: '1880508'
+    name: Adj Adult Skills
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Manual Adjustment
+  - id: '1880509'
+    name: Txt Adult Skills reason
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reason for change above for audit purposes
+  - id: '1880510'
+    name: Adj Lnr supp
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Manual Adjustment
+  - id: '1880511'
+    name: Txt Lnr supp reason
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reason for change above for audit purposes
+  - id: '1880512'
+    name: Adj TL
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Manual Adjustment
+  - id: '1880513'
+    name: Txt Tl reason
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reason for change above for audit purposes
+  - id: '1880514'
+    name: Adj Innovation
+    identifierFieldType: 
+    matchExpression: 
+    type: NullableOfDecimal
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Manual Adjustment
+  - id: '1880515'
+    name: Txt Innovation reason
+    identifierFieldType: 
+    matchExpression: 
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch:
+    description: Reason for change above for audit purposes
+id: '1880500'
+name: Manual Adjustments ASF
+validateProviders: No
+validateProvidersByYearRange: 0
+converterEligible: No

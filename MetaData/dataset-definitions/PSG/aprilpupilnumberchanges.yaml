@@ -1,0 +1,43 @@
+description: Pupil Number Changes in April
+fundingStreamId: PSG
+version: '1'
+tableDefinitions:
+- id: '1490201'
+  name: April Pupil Number Changes
+  description: Pupil Number Changes in April
+  fieldDefinitions:
+  - id: '1490202'
+    name: UKPRN
+    identifierFieldType: UKPRN
+    matchExpression: 	
+    description: Provider details
+    type: Integer
+    required: Yes
+    minimum: 
+    maximum: 
+    mustMatch: 
+  - id: '1490203'
+    name: URN
+    identifierFieldType: URN
+    matchExpression: 
+    description: URN
+    type: String
+    required: No
+    minimum:
+    maximum:
+    mustMatch: 
+  - id: '1490204'
+    name: Pupils 
+    identifierFieldType:  
+    matchExpression: 
+    description: Total Pupils after school estate change
+    type: NullableOfInteger
+    required: No
+    minimum: 
+    maximum: 
+    mustMatch: 
+id: '1490200'
+name: April Pupil Number Changes
+validateProviders: Yes
+validateProvidersByYearRange: 2
+converterEligible: No

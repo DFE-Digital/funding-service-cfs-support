@@ -1,0 +1,18 @@
+{
+  "id": "GeneratePublishedFundingCsvJob",
+  "messageBusQueue": "publishing-generate-published-funding-csv",
+  "messageBusTopic": "",
+  "supersedeExistingRunningJobOnEnqueue": false,
+  "requireSpecificationId": true,
+  "requireEntityId": true,
+  "requireMessageBody": false,
+  "requireMessageProperties": [
+    "specification-id",
+    "job-type"
+  ],
+  "itemCountIsPercentage": false,
+  "timeout": "01:00:00",
+  "completionOutcomeTemplateSuccess": "",
+  "completionOutcomeTemplateFailure": "",
+  "copyOutcomeFromLogWhenSingleLogReported": false
+}
